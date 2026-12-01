@@ -381,20 +381,19 @@ text(s2, 660, 666, 520, 90, [[('✕  ', {'bold': True, 'color': DOWN}), ('Reativ
                              [('→ entram no plano de dezembro', {'bold': True, 'color': YEL})]], size=19, color=SOFT, line=1.15)
 
 col_title(s2, 1240, 580, '5', 'Gestão da equipe → 5 de 5 na Meta 3', False)
+base_y, pw2 = 712, 580 / 5
 for i, (nm, v) in enumerate(team):
-    y = 370 + i * 90
     first = i == 0
-    box(s2, 1240, y + 12, 48, 48, fill=YEL if first else RGBColor(0x26, 0x26, 0x26), shape=MSO_SHAPE.OVAL, name=f'Avatar {nm}')
-    text(s2, 1240, y + 12, 48, 48, nm[0], size=20, bold=True, color=BG if first else WHITE, align='c', anchor='m')
-    text(s2, 1306, y + 10, 230, 28, nm, size=21, bold=True)
-    text(s2, 1306, y + 10, 370, 28, f'R$ {v / 1000:.1f} mil'.replace('.', ','), size=20, bold=True, align='r')
-    box(s2, 1306, y + 48, 370, 6, fill=RGBColor(0x22, 0x22, 0x22), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5)
-    box(s2, 1306, y + 48, 370 * v / team[0][1], 6, fill=YEL if first else BAR, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5, name=f'Barra {nm}')
-    ck = box(s2, 1694, y + 20, 126, 32, fill=RGBColor(0x2A, 0x23, 0x08), line=RGBColor(0x8A, 0x70, 0x12), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5, lw=1)
-    text(s2, 1694, y + 20, 126, 32, '✓ Meta 3', size=15, bold=True, color=YEL, align='c', anchor='m')
-    if i < 4:
-        hline(s2, 1240, y + 76, 580, RGBColor(0x24, 0x24, 0x24), 1)
-text(s2, 1240, 828, 580, 56, [[('Acompanhamento diário e feedback individual:', {})], [('todos os 5 vendedores bateram a Meta 3.', {'bold': True, 'color': WHITE})]], size=20, color=SOFT, line=1.1)
+    h = 270 * v / team[0][1]
+    cx = 1240 + pw2 * (i + 0.5)
+    text(s2, cx - 70, base_y - h - 40, 140, 30, f'R$ {v / 1000:.1f} mil'.replace('.', ','), size=19, bold=True, color=YEL if first else WHITE, align='c')
+    b = box(s2, cx - 42, base_y - h, 84, h, fill=YEL if first else RGBColor(0xDC, 0xDC, 0xDC), shape=MSO_SHAPE.ROUND_2_SAME_RECTANGLE, name=f'Coluna {nm}')
+    b.adjustments[0] = 0.17
+    text(s2, cx - 70, base_y + 12, 140, 28, nm, size=19, bold=True, align='c')
+    box(s2, cx - 48, base_y + 46, 96, 30, fill=RGBColor(0x2A, 0x23, 0x08), line=RGBColor(0x8A, 0x70, 0x12), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5, lw=1)
+    text(s2, cx - 48, base_y + 46, 96, 30, '✓ Meta 3', size=15, bold=True, color=YEL, align='c', anchor='m')
+hline(s2, 1240, base_y, 580, LINE, 2)
+text(s2, 1240, 816, 580, 56, [[('Acompanhamento diário e feedback individual:', {})], [('todos os 5 vendedores bateram a Meta 3.', {'bold': True, 'color': WHITE})]], size=20, color=SOFT, line=1.1)
 
 message(s2, 922, [('O crescimento veio de gestão. ', {'bold': True}),
                   ('O que travou foi o seguro, e ele é o ', {'color': SOFT}),

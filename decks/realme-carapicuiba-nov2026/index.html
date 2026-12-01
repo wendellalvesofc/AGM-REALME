@@ -192,6 +192,19 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 @keyframes plateShine{0%{opacity:0;transform:translateX(0)}20%{opacity:.9}60%{opacity:0;transform:translateX(480px)}100%{opacity:0;transform:translateX(480px)}}
 .js .is-active .pillar-breath{animation:breath 4s ease-in-out infinite}
 @keyframes breath{0%,100%{opacity:1}50%{opacity:.72}}
+.pcols{display:flex;justify-content:space-between;align-items:flex-end;height:340px;margin-top:6px;border-bottom:2px solid var(--mira-line);padding-bottom:0}
+.pc{width:100px;display:flex;flex-direction:column;align-items:center;position:relative}
+.pv{font-size:19px;font-weight:800;color:var(--mira-text);margin-bottom:10px;white-space:nowrap}
+.pb{width:84px;border-radius:14px 14px 4px 4px;background:linear-gradient(180deg,#f2f2f2,#bdbdbd);position:relative;overflow:hidden;transform-origin:50% 100%}
+.pc.first .pb{background:linear-gradient(180deg,#ffd84d,#e0a800)}
+.pc.first .pv{color:var(--mira-primary)}
+.js .pb{transform:scaleY(0)}
+.js .is-active .pb{animation:grow 1.2s var(--ease) forwards}
+.pb i{position:absolute;left:0;right:0;height:90px;top:100%;background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.55),rgba(255,255,255,0));opacity:0}
+.js .is-active .pb i{animation:pbShine 3.6s ease-in-out infinite}
+@keyframes pbShine{0%{opacity:0;transform:translateY(0)}15%{opacity:1}60%{opacity:0;transform:translateY(-420px)}100%{opacity:0;transform:translateY(-420px)}}
+.pn{position:absolute;top:100%;margin-top:14px;font-size:19px;font-weight:800;white-space:nowrap}
+.pc .ck{position:absolute;top:100%;margin-top:46px;margin-left:0}
 .rank{margin-top:22px}
 .rk{display:flex;align-items:center;padding:13px 0;border-bottom:1px solid var(--mira-card-border)}
 .rk:last-child{border-bottom:0}
@@ -418,14 +431,14 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 
   <div class="col c3">
     <div class="col-title in" style="animation-delay:.4s"><span class="n n-ghost">5</span><span class="label">Gestão da equipe → 5 de 5 na Meta 3</span></div>
-    <div class="rank tnum">
-      <div class="rk first"><span class="av">G</span><div class="rk-b"><div class="rk-t"><b>Gabriela</b><span>R$ 74,4 mil</span></div><div class="rk-bar"><i style="--w:100%;transition-delay:0.90s"></i></div></div><span class="ck" style="animation-delay:1.60s">✓ Meta 3</span></div>
-      <div class="rk"><span class="av">F</span><div class="rk-b"><div class="rk-t"><b>Felipe</b><span>R$ 72,9 mil</span></div><div class="rk-bar"><i style="--w:97.9%;transition-delay:1.05s"></i></div></div><span class="ck" style="animation-delay:1.75s">✓ Meta 3</span></div>
-      <div class="rk"><span class="av">C</span><div class="rk-b"><div class="rk-t"><b>Carolaine</b><span>R$ 72,8 mil</span></div><div class="rk-bar"><i style="--w:97.77%;transition-delay:1.20s"></i></div></div><span class="ck" style="animation-delay:1.90s">✓ Meta 3</span></div>
-      <div class="rk"><span class="av">N</span><div class="rk-b"><div class="rk-t"><b>Nayara</b><span>R$ 72,1 mil</span></div><div class="rk-bar"><i style="--w:96.91%;transition-delay:1.35s"></i></div></div><span class="ck" style="animation-delay:2.05s">✓ Meta 3</span></div>
-      <div class="rk"><span class="av">A</span><div class="rk-b"><div class="rk-t"><b>Ana Paula</b><span>R$ 71,3 mil</span></div><div class="rk-bar"><i style="--w:95.86%;transition-delay:1.50s"></i></div></div><span class="ck" style="animation-delay:2.20s">✓ Meta 3</span></div>
+    <div class="pcols tnum">
+      <div class="pc first"><span class="pv">R$ 74,4 mil</span><div class="pb" style="height:270px;animation-delay:0.70s"><i style="animation-delay:3.00s"></i></div><b class="pn">Gabriela</b><span class="ck" style="animation-delay:1.60s">✓ Meta 3</span></div>
+      <div class="pc"><span class="pv">R$ 72,9 mil</span><div class="pb" style="height:264.3px;animation-delay:0.85s"><i style="animation-delay:3.35s"></i></div><b class="pn">Felipe</b><span class="ck" style="animation-delay:1.75s">✓ Meta 3</span></div>
+      <div class="pc"><span class="pv">R$ 72,8 mil</span><div class="pb" style="height:264px;animation-delay:1.00s"><i style="animation-delay:3.70s"></i></div><b class="pn">Carolaine</b><span class="ck" style="animation-delay:1.90s">✓ Meta 3</span></div>
+      <div class="pc"><span class="pv">R$ 72,1 mil</span><div class="pb" style="height:261.6px;animation-delay:1.15s"><i style="animation-delay:4.05s"></i></div><b class="pn">Nayara</b><span class="ck" style="animation-delay:2.05s">✓ Meta 3</span></div>
+      <div class="pc"><span class="pv">R$ 71,3 mil</span><div class="pb" style="height:258.8px;animation-delay:1.30s"><i style="animation-delay:4.40s"></i></div><b class="pn">Ana Paula</b><span class="ck" style="animation-delay:2.20s">✓ Meta 3</span></div>
     </div>
-    <div class="ctx-note in" style="animation-delay:1.9s;font-size:20px">Acompanhamento diário e feedback individual:<br><b>todos os 5 vendedores bateram a Meta 3.</b></div>
+    <div class="ctx-note in" style="animation-delay:1.9s;font-size:20px;margin-top:96px">Acompanhamento diário e feedback individual:<br><b>todos os 5 vendedores bateram a Meta 3.</b></div>
   </div>
 
   <div class="message in" style="top:922px;animation-delay:2.1s"><div class="bar"></div><p>O crescimento veio de gestão. <span>O que travou foi o seguro, e ele é o</span> <span class="y" style="font-weight:700">foco nº 1 de dezembro.</span></p></div>
