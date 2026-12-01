@@ -412,7 +412,7 @@ box(s3, 1220, 128, 600, 118, line=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius
     dash=MSO_LINE_DASH_STYLE.DASH, lw=1.5, name='Objetivo dezembro')
 text(s3, 1248, 150, 560, 24, 'META DESAFIO DE DEZEMBRO', size=16, bold=True, color=YEL, spacing=.2)
 text(s3, 1248, 178, 230, 56, 'R$ 400 mil', size=40, bold=True, anchor='m', name='Meta dezembro')
-text(s3, 1494, 178, 310, 56, [[('+10% vs novembro', {})], [('R$ 12,9 mil por dia', {})]], size=17, bold=True, color=SOFT, anchor='m', line=1.05)
+text(s3, 1494, 178, 310, 56, [[('+10% vs nov/26', {})], [('R$ 12,9 mil por dia', {})]], size=17, bold=True, color=SOFT, anchor='m', line=1.05)
 
 cards = [
     ('01', '● DIÁRIA', True, 'Performance comercial',
