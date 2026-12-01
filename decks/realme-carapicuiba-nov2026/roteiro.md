@@ -23,13 +23,14 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 
 ## Slide 3 · Como vou evoluir?
 - Três frentes para o pico do Natal: o que vou fazer, como vou medir e com que frequência.
-- **Performance (diária):** seguro em todo atendimento; na UME, seguro no boleto e acessório à parte. Partimos de ticket R$ 1.471,58 e 14 de 247 vendas com seguro.
+- **Foco nº 1 é o seguro:** 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).
+- **Como:** oferecer em todo atendimento falando do valor por mês (≈ R$ 28); na UME, seguro no boleto e acessório à parte; no cartão, parcelado; sem limite, o seguro de Tela, que é mais barato.
 - **Equipe (feedback semanal):** manter os 5 de 5 na Meta 3 com objetivos individuais e boas práticas.
 - **Natal (diária):** redes com provas sociais, reativação da base no WhatsApp, escala no pico (sexta 10h) e estoque sem ruptura.
 - Fechar com o objetivo de dezembro: **R$ ______**.
 
 ## Perguntas prováveis da regional
-- **Por que o Pitzi ficou tão abaixo?** O seguro deixou de ser mensal: agora é anual e consome o limite do cartão. Só a UME deixa financiar junto, e aí o acessório não entra no mesmo boleto. Em dezembro: oferta em todo atendimento e, na UME, seguro no boleto com acessório à parte.
+- **Por que o Pitzi ficou tão abaixo?** O seguro deixou de ser mensal: agora é anual e consome o limite do cartão. Só a UME deixa financiar junto, e aí o acessório não entra no mesmo boleto. Em dezembro a meta é simples: 1 seguro por dia, com a oferta adaptada à forma de pagamento.
 - **Por que o ticket caiu?** Vendemos mais aparelhos de menor valor (+43,6% em vendas). Venda agregada (acessórios e seguro) é a alavanca para recuperar.
 - **E os vendedores que caíram contra outubro?** A comparação individual não é justa este mês: Gabriela é nova e Felipe estava de férias em outubro. Em novembro, todos os 5 bateram a Meta 3.
 - **A venda de quem entra pela porta caiu?** Sim, Fachada −43,5%. O cliente migrou para o digital: o digital cresceu 31,5% e já é 54,8% do faturamento.

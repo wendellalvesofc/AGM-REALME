@@ -92,7 +92,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .message p span.y{color:var(--mira-primary);font-weight:700}
 
 /* ============ SLIDE 1 ============ */
-.hero{position:absolute;left:100px;top:300px;width:980px}
+.hero{position:absolute;left:100px;top:318px;width:980px}
 .hero-value{display:flex;align-items:flex-end;margin-top:14px;line-height:1}
 .hero-cur{font-size:64px;font-weight:700;color:var(--mira-primary);margin-right:18px;padding-bottom:20px}
 .odo{display:flex;font-size:150px;font-weight:800;letter-spacing:-.04em;height:1em;line-height:1}
@@ -102,8 +102,8 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .js .is-active .odo-strip{-webkit-transform:translateY(var(--ty));transform:translateY(var(--ty));transition-property:transform,-webkit-transform;transition-timing-function:var(--ease);transition-delay:.35s}
 .delta-pill{display:inline-block;margin-top:22px;font-weight:800;font-size:22px;padding:8px 16px;border-radius:30px;background:var(--mira-up-soft);color:var(--mira-up);white-space:nowrap}
 
-.kpis{position:absolute;left:100px;top:600px;display:flex}
-.kpi{padding-right:44px;margin-right:44px;border-right:1px solid var(--mira-line)}
+.kpis{position:absolute;left:100px;top:648px;display:flex}
+.kpi{padding-right:34px;margin-right:34px;border-right:1px solid var(--mira-line)}
 .kpi:last-child{border-right:0;margin-right:0;padding-right:0}
 .kpi .label{font-size:15px}
 .kpi .v{font-size:42px;font-weight:800;letter-spacing:-.02em;margin-top:10px;white-space:nowrap}
@@ -192,7 +192,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .chip{font-size:17px;font-weight:600;padding:8px 14px;border:1px solid var(--mira-line);border-radius:30px;color:var(--mira-text);background:var(--mira-bg);white-space:nowrap}
 .freq{display:inline-flex;align-items:center;font-size:14px;line-height:1;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;border:2px solid var(--mira-primary);border-radius:30px;background:var(--mira-primary);color:#0a0a0a;white-space:nowrap}
 .freq.alt{background:transparent;color:var(--mira-primary);border:2px solid var(--mira-primary)}
-.cards{position:absolute;left:100px;top:288px;width:1720px;height:690px;display:flex}
+.cards{position:absolute;left:100px;top:282px;width:1720px;height:574px;display:flex}
 .card{flex:1;margin-right:30px;position:relative;overflow:hidden;display:flex;flex-direction:column;background:var(--mira-card-bg);border:1px solid var(--mira-card-border);border-radius:18px;padding:30px 32px 28px}
 .card:last-child{margin-right:0}
 .card:before{content:'';position:absolute;left:0;top:0;right:0;height:4px;background:var(--mira-primary);opacity:.35}
@@ -201,11 +201,11 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 @keyframes sweep{0%{opacity:0;transform:translateX(-100%)}15%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translateX(300%)}}
 .card-top{display:flex;align-items:center;justify-content:space-between}
 .card .num{font-size:22px;font-weight:800;color:var(--mira-primary);letter-spacing:.1em}
-.card h3{font-size:36px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:14px}
-.sec{margin-top:24px}
+.card h3{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:14px}
+.sec{margin-top:20px}
 .sec .label,.start .label{font-size:14px;margin-bottom:10px}
 .card ul{list-style:none}
-.card li{font-size:20px;color:var(--mira-text-soft);line-height:1.45;padding-left:20px;position:relative}
+.card li{font-size:19px;color:var(--mira-text-soft);line-height:1.45;padding-left:20px;position:relative}
 .card li:before{content:'';position:absolute;left:0;top:14px;width:8px;height:2px;background:var(--mira-primary)}
 .chips{display:flex;flex-wrap:wrap}
 .chips .chip{margin:0 8px 8px 0;font-size:16px;padding:7px 12px}
@@ -218,6 +218,14 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;margin-right:8px}
 .js .is-active .pulse{animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.focus{position:absolute;left:100px;right:100px;top:878px;height:88px;display:flex;align-items:center;border-radius:16px;background:var(--mira-primary-soft);border:1px solid rgba(255,201,21,.35);padding:0 32px;overflow:hidden}
+.focus-tag{font-size:15px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#0a0a0a;background:var(--mira-primary);padding:8px 14px;border-radius:30px;white-space:nowrap;margin-right:28px}
+.focus-main{font-size:30px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+.focus-main b{color:var(--mira-primary);font-weight:800}
+.focus-math{margin-left:auto;font-size:17px;color:var(--mira-text-soft);text-align:right;line-height:1.35;white-space:nowrap}
+.focus-math b{color:var(--mira-text)}
+.js .is-active .focus-tag{animation:tagGlow 2.4s ease-in-out infinite 2s}
+@keyframes tagGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,201,21,0)}50%{box-shadow:0 0 0 8px rgba(255,201,21,.18)}}
 .resp{position:absolute;left:100px;bottom:30px;font-size:18px;color:var(--mira-text-soft)}
 .resp b{color:var(--mira-text)}
 
@@ -425,7 +433,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
     <div class="card in" style="animation-delay:.45s"><i class="sweep"></i>
       <div class="card-top"><span class="num">01</span><span class="freq"><i class="pulse"></i>Diária</span></div>
       <h3>Performance comercial</h3>
-      <div class="sec"><div class="label">O que vou fazer</div><ul><li>Oferecer seguro em todo atendimento</li><li>Na UME: seguro no boleto, acessório à parte</li><li>Elevar ticket médio e venda agregada</li></ul></div>
+      <div class="sec"><div class="label">O que vou fazer</div><ul><li>Seguro em todo atendimento, valor por mês</li><li>UME: seguro no boleto · cartão: parcelado</li><li>Pouco limite no cartão: seguro de Tela</li><li>Elevar ticket médio e venda agregada</li></ul></div>
       <div class="sec"><div class="label">Como vou medir</div><div class="chips"><span class="chip">Faturamento</span><span class="chip">Ticket médio</span><span class="chip">Acessórios por venda</span><span class="chip">Atingimento Pitzi</span></div></div>
       <div class="start tnum"><div class="label">Ponto de partida · novembro</div><div class="nums"><div><b>R$ 1.471,58</b><small>ticket médio</small></div><div><b>14 de 247</b><small>vendas com seguro</small></div></div></div>
     </div>
@@ -444,8 +452,9 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
       <div class="start tnum"><div class="label">Ponto de partida · novembro</div><div class="nums"><div><b>R$ 12,1 mil</b><small>faturamento por dia</small></div><div><b>Sexta, 10h</b><small>horário de pico</small></div></div></div>
     </div>
   </div>
+  <div class="focus in tnum" style="animation-delay:1.3s"><span class="focus-tag">Foco nº 1</span><div class="focus-main"><b>1 seguro por dia</b> leva o Pitzi à Meta 3</div><div class="focus-math"><b>≈ 30 seguros</b> no mês × R$ 336,63 de ticket médio<br>em novembro foram <b>14</b> · faltaram ≈ 16</div></div>
   <div class="resp in" style="animation-delay:1.6s">Responsável: <b>gerente da unidade</b> · Equipe completa: <b>5 vendedores</b></div>
-  <div class="source">Pontos de partida: PDV Nalu, 01–30/11/2026 · Meta 3 dos vendedores: informada pelo gerente</div>
+  <div class="source">PDV Nalu, 01–30/11/2026 · ticket médio de seguro = R$ 4.712,79 ÷ 14 · Meta 3 dos vendedores: informada pelo gerente</div>
 </section>
 
 </div>
@@ -485,7 +494,8 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
       'Não executei: reativação da base no WhatsApp e provas sociais. Entram em dezembro.']],
     ['Como vou evoluir?',[
       'Três frentes para o pico do Natal: o que vou fazer, como vou medir e com que frequência.',
-      '<b>Performance (diária):</b> seguro em todo atendimento; na UME, seguro no boleto e acessório à parte. Partimos de ticket R$ 1.471,58 e 14 de 247 vendas com seguro.',
+      '<b>Foco nº 1 é o seguro:</b> 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
+      '<b>Como:</b> oferecer em todo atendimento falando do valor por mês (≈ R$ 28); na UME, seguro no boleto e acessório à parte; no cartão, parcelado; sem limite, o seguro de Tela, que é mais barato.',
       '<b>Equipe (feedback semanal):</b> manter os 5 de 5 na Meta 3 com objetivos individuais e boas práticas.',
       '<b>Natal (diária):</b> redes com provas sociais, reativação da base no WhatsApp, escala no pico (sexta 10h) e estoque sem ruptura.',
       'Fechar com o objetivo de dezembro: <b>R$ ______</b>.']]
