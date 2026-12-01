@@ -336,7 +336,7 @@ notes(s1, ['Novembro fechou em R$ 363,5 mil, 13,9% acima de outubro.',
 
 # ================================================================ SLIDE 2
 s2 = prs.slides.add_slide(BLANK)
-base(s2, 2, 'L1 · Carapicuíba · Novembro 2026', '02 · Por que entreguei?', 'Crescemos no volume. O ticket é a alavanca.')
+base(s2, 2, 'L1 · Carapicuíba · Novembro 2026', '02 · Por que entreguei?', 'Ações que viraram resultado')
 
 
 def col_title(slide, x, w, sym, t, filled, col=YEL):
@@ -347,17 +347,18 @@ def col_title(slide, x, w, sym, t, filled, col=YEL):
     hline(slide, x, 338, w, LINE, 2)
 
 
-col_title(s2, 100, 500, '▲', 'O que impulsionou', True)
-drivers = [('+43,6%', UP, 'mais vendas', ' que outubro', '247 vendas no mês'),
-           ('54,8%', WHITE, 'pelo canal digital', '', 'Instagram + WhatsApp: 31,3%'),
-           ('164', WHITE, 'clientes novos', '', 'de 199 clientes no mês'),
-           ('5 de 5', WHITE, 'vendedores bateram', '', 'a Meta 3')]
+col_title(s2, 100, 500, '▲', 'O que eu fiz → resultado', True)
+drivers = [('2 de 3', WHITE, 'Acompanhamento diário', '', 'categorias na Meta 3'),
+           ('5 de 5', WHITE, 'Feedback individual', '', 'vendedores na Meta 3'),
+           ('+333%', UP, 'Financeira própria PayMobi', '', 'de 10 para 42 vendas'),
+           ('+31,5%', UP, 'Redes sociais', '', 'digital: 54,8% do faturamento'),
+           ('+18,3%', UP, 'Indicações', '', '37 vendas + 5 pelo WhatsApp')]
 for i, (b, bc, t1, t1b, t2) in enumerate(drivers):
-    y = 352 + i * 83
-    text(s2, 100, y + 14, 190, 54, b, size=44, bold=True, color=bc, anchor='m')
-    text(s2, 302, y + 14, 300, 54, [[(t1, {'bold': True, 'color': WHITE}), (t1b, {})], [(t2, {})]], size=19, color=SOFT, anchor='m', line=1.05)
-    if i < 3:
-        hline(s2, 100, y + 82, 500, RGBColor(0x24, 0x24, 0x24), 1)
+    y = 350 + i * 72
+    text(s2, 100, y + 10, 190, 54, b, size=42, bold=True, color=bc, anchor='m')
+    text(s2, 302, y + 10, 300, 54, [[(t1, {'bold': True, 'color': WHITE}), (t1b, {})], [(t2, {})]], size=19, color=SOFT, anchor='m', line=1.05)
+    if i < 4:
+        hline(s2, 100, y + 72, 500, RGBColor(0x24, 0x24, 0x24), 1)
 
 col_title(s2, 660, 520, '▼', 'O que ficou abaixo', False, DOWN)
 # medidor Pitzi (rosca nativa)
@@ -380,19 +381,17 @@ if hole is not None:
     hole.set('val', '78')
 text(s2, 824, 380, 356, 30, 'Pitzi / Seguro', size=24, bold=True)
 text(s2, 824, 408, 356, 36, '47,4% da Meta 3', size=26, bold=True)
-text(s2, 824, 448, 356, 56, [[('▼ 72,8%', {'bold': True, 'color': DOWN}), (' vs outubro', {})],
-                             [('Só ', {}), ('14 de 247', {'bold': True, 'color': WHITE}), (' vendas com seguro', {})]], size=19, color=SOFT, line=1.1)
+text(s2, 824, 448, 356, 76, [[('▼ 72,8%', {'bold': True, 'color': DOWN}), (' vs outubro', {})],
+                             [('Seguro virou anual e passou a consumir o limite do cartão', {})]], size=19, color=SOFT, line=1.1)
 hline(s2, 660, 528, 520, RGBColor(0x24, 0x24, 0x24), 1)
 text(s2, 660, 550, 210, 80, '▼ 20,7%', size=44, bold=True, color=DOWN, anchor='m')
 text(s2, 878, 546, 302, 32, 'Ticket médio', size=24, bold=True)
 text(s2, 878, 580, 302, 50, 'R$ 1.471,58 · vendemos mais, por venda menor', size=19, color=SOFT, line=1.1)
 hline(s2, 660, 652, 520, RGBColor(0x24, 0x24, 0x24), 1)
-text(s2, 660, 670, 520, 32, 'Venda agregada', size=24, bold=True)
-box(s2, 660, 712, 520, 30, fill=BARDIM, name='Smartphones 94,2%')
-box(s2, 660 + 520 * 0.9415, 712, 520 * 0.0585, 30, fill=YEL, name='Acessórios + cases 5,7%')
-text(s2, 660, 750, 260, 26, [('94,2%', {'bold': True, 'color': WHITE}), (' smartphones', {})], size=18, color=SOFT)
-text(s2, 920, 750, 260, 26, [('5,7%', {'bold': True, 'color': YEL}), (' acessórios + cases', {})], size=18,
-     color=SOFT, align='r')
+text(s2, 660, 670, 520, 32, 'Não executei em novembro', size=24, bold=True)
+text(s2, 660, 712, 520, 90, [[('✕  ', {'bold': True, 'color': DOWN}), ('Reativação da base pelo WhatsApp', {})],
+                             [('✕  ', {'bold': True, 'color': DOWN}), ('Provas sociais (vídeos de clientes)', {})],
+                             [('→ entram no plano de dezembro', {'bold': True, 'color': YEL})]], size=19, color=SOFT, line=1.15)
 
 col_title(s2, 1240, 580, '5', 'Equipe · 5 de 5 na Meta 3', False)
 box(s2, 1240, 388, 580, 44, fill=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08, name='Plataforma')
@@ -433,10 +432,13 @@ message(s2, 922, [('Resultado se lê com números ', {'bold': True}),
                               ('e com pessoas. ', {'bold': True, 'color': YEL}),
                               ('Estrutura completa é a base para transformar capacidade em produtividade.',
                                {'color': SOFT})])
-source(s2, 'Fonte: PDV Nalu, 01–30/11/2026 · comparativos da loja vs 01–30/10/2026')
-notes(s2, ['Volume: +43,6% em vendas, com 164 clientes novos e 54,8% pelo canal digital (Instagram + WhatsApp lideram).',
-           'Equipe completa: todos os 5 vendedores bateram a Meta 3.',
-           'Abaixo do esperado: seguro (14 de 247 vendas), ticket (−20,7%) e venda agregada (5,7%).'])
+source(s2, 'Fonte: PDV Nalu, 01–30/11/2026 · comparativos da loja vs 01–30/10/2026 · PayMobi: formas de pagamento')
+notes(s2, ['Acompanhamento diário e correção de desvios: 2 das 3 categorias na Meta 3.',
+           'Feedback individual: todos os 5 vendedores bateram a Meta 3.',
+           'PayMobi, nossa financeira própria: de 10 para 42 vendas (+333%).',
+           'Redes sociais: digital +31,5%, já é 54,8% do faturamento. Indicações: +18,3%, mais 5 vendas por indicação no WhatsApp.',
+           'Seguro caiu 72,8%: virou anual e consome o limite do cartão; só a UME financia junto. Ticket caiu 20,7%.',
+           'Não executei: reativação da base no WhatsApp e provas sociais. Entram em dezembro.'])
 
 # ================================================================ SLIDE 3
 s3 = prs.slides.add_slide(BLANK)
@@ -449,7 +451,7 @@ text(s3, 1560, 204, 236, 24, 'a definir pelo gerente', size=17, color=SOFTER, bo
 
 cards = [
     ('01', '● DIÁRIA', True, 'Performance comercial',
-     ['Elevar ticket médio e venda agregada', 'Mais acessórios, seguros e serviços', 'Acompanhar conversão e produtividade'],
+     ['Oferecer seguro em todo atendimento', 'Na UME: seguro no boleto, acessório à parte', 'Elevar ticket médio e venda agregada'],
      ['Faturamento', 'Ticket médio', 'Acessórios por venda', 'Atingimento Pitzi'],
      [('R$ 1.471,58', 'ticket médio'), ('14 de 247', 'vendas com seguro')]),
     ('02', '◆ FEEDBACK SEMANAL', False, 'Desenvolvimento da equipe',
@@ -457,7 +459,7 @@ cards = [
      ['Atingimento individual', 'Produtividade', 'Ticket médio', 'Venda agregada'],
      [('5 de 5', 'vendedores na Meta 3')]),
     ('03', '● DIÁRIA', True, 'Operação de Natal',
-     ['Campanhas e divulgação nas redes sociais', 'Escala ajustada aos picos de movimento', 'Estoque e disponibilidade sob controle'],
+     ['Redes sociais com provas sociais', 'Reativar a base de clientes pelo WhatsApp', 'Escala nos picos e estoque sem ruptura'],
      ['Faturamento diário', 'Evolução da meta', 'Disponibilidade', 'Produtividade'],
      [('R$ 12,1 mil', 'faturamento por dia'), ('Sexta, 10h', 'horário de pico')]),
 ]
@@ -495,9 +497,9 @@ text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('gerente da unidade', {'
      size=18, color=SOFT)
 source(s3, 'Pontos de partida: PDV Nalu, 01–30/11/2026 · Meta 3 dos vendedores: informada pelo gerente')
 notes(s3, ['Três frentes para o pico do Natal: o que vou fazer, como vou medir e com que frequência.',
-           'Performance (diária): subir ticket, acessórios e seguro a partir de R$ 1.471,58 e 14 de 247 vendas.',
+           'Performance (diária): seguro em todo atendimento; na UME, seguro no boleto e acessório à parte. Partimos de ticket R$ 1.471,58 e 14 de 247 vendas com seguro.',
            'Equipe (feedback semanal): manter os 5 de 5 na Meta 3 com objetivos individuais e boas práticas.',
-           'Natal (diária): redes sociais, escala no pico (sexta 10h) e estoque sem ruptura.',
+           'Natal (diária): redes com provas sociais, reativação da base no WhatsApp, escala no pico (sexta 10h) e estoque sem ruptura.',
            'Fechar com o objetivo de dezembro: R$ ______.'])
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
