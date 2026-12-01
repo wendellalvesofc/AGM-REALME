@@ -175,8 +175,21 @@ def base(slide, n, sub, kicker, title):
     text(slide, 268, 50, 1000, 50, sub.upper(), size=20, color=SOFT, spacing=.14, anchor='m')
     text(slide, 1620, 50, 200, 50, [(f'0{n}', {'color': YEL, 'bold': True}), (' / 03', {'bold': True})],
          size=20, align='r', anchor='m', spacing=.05)
-    text(slide, 100, 128, 900, 32, kicker.upper(), size=20, color=YEL, bold=True, spacing=.22)
-    text(slide, 100, 158, 1100, 90, title, size=64, bold=True, spacing=-.03)
+    text(slide, 100, 126, 1100, 32, kicker.upper(), size=20, color=YEL, bold=True, spacing=.2)
+    text(slide, 100, 160, 1500, 80, title, size=58, bold=True, spacing=-.03)
+
+
+def source(slide, t):
+    text(slide, 1020, 1030, 800, 24, t, size=15, color=SOFTER, align='r')
+
+
+def notes(slide, lines):
+    slide.notes_slide.notes_text_frame.text = '\n'.join('• ' + l for l in lines)
+
+
+def message(slide, y, runs):
+    box(slide, 100, y, 6, 64, fill=YEL)
+    text(slide, 132, y, 1690, 64, runs, size=28, anchor='m')
 
 
 def set_chart_layout(chart, x, y, w, h):
@@ -219,42 +232,31 @@ def color_point(series, idx, rgb):
 
 # ================================================================ SLIDE 1
 s1 = prs.slides.add_slide(BLANK)
-base(s1, 1, 'L1 · Carapicuíba · 01/11 a 30/11/2026', 'Resultado comercial', 'O que entreguei?')
+base(s1, 1, 'L1 · Carapicuíba · 01/11 a 30/11/2026', '01 · O que entreguei?', 'Meta 3 superada em Aparelhos e Acessórios')
 
 label(s1, 100, 300, 700, 'Faturamento total · novembro')
 text(s1, 100, 330, 1000, 190, [('R$ ', {'size': 64, 'color': YEL}), ('363.480,75', {'size': 150})],
      bold=True, anchor='b', spacing=-.04, name='Faturamento')
-text(s1, 100, 526, 960, 36, [('▲ 13,9% vs outubro', {'bold': True, 'color': UP}), ('   ·   em ', {}), ('247 vendas', {'bold': True}), (', com margem de ', {}),
-                              ('46,8%', {'bold': True, 'color': YEL})], size=22, color=SOFT)
+pv = box(s1, 100, 508, 250, 44, fill=RGBColor(0x14, 0x2B, 0x1C), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5)
+text(s1, 100, 508, 250, 44, '▲ 13,9% vs outubro', size=22, bold=True, color=UP, align='c', anchor='m')
 
 kx = 100
 for lab, val, cur, dt, up in (('Vendas', '247', False, '▲ 43,6%', True), ('Ticket médio', '1.471,58', True, '▼ 20,7%', False),
                       ('Margem', '46,8%', False, '▼ 1,5 p.p.', False), ('Lucro bruto', '169.963,70', True, '▲ 10,3%', True)):
     wv = len(val) * 40 * 0.62 + (60 if cur else 0)
-    label(s1, kx, 590, max(wv, 200), lab, size=15)
+    label(s1, kx, 600, max(wv, 200), lab, size=15)
     runs = ([('R$ ', {'size': 24, 'color': SOFT})] if cur else []) + [(val, {})]
-    text(s1, kx, 618, wv + 30, 60, runs, size=40, bold=True)
-    text(s1, kx, 674, max(wv, 200), 24, [(dt, {'bold': True, 'color': UP if up else DOWN}), (' vs out.', {'color': SOFTER})], size=16)
+    text(s1, kx, 630, wv + 30, 60, runs, size=42, bold=True)
+    text(s1, kx, 688, max(wv, 200), 24, [(dt, {'bold': True, 'color': UP if up else DOWN}), (' vs out.', {'color': SOFTER})], size=16)
     kx += wv + 40
     if lab != 'Lucro bruto':
-        box(s1, kx, 588, 1, 76, fill=LINE)
+        box(s1, kx, 600, 1, 110, fill=LINE)
         kx += 44
 
-label(s1, 100, 722, 600, 'Composição do faturamento', size=15)
-box(s1, 100, 756, 960, 22, fill=CARD)
-box(s1, 100, 756, 960 * 0.9415, 22, fill=BAR, name='Smartphones 94,2%')
-box(s1, 100 + 960 * 0.9415, 756, 960 * 0.0569, 22, fill=YEL, name='Acessórios + cases 5,7%')
-lx = 100
-for col, b, t in ((BAR, '94,2%', 'Smartphones'), (YEL, '5,7%', 'Acessórios + cases'),
-                  (SOFTER, 'R$ 596,00', 'Fones e chip')):
-    box(s1, lx, 797, 12, 12, fill=col)
-    w = text(s1, lx + 22, 790, 360, 28, [(b + ' ', {'bold': True, 'color': WHITE}), (t, {})], size=19, color=SOFT)
-    lx += 22 + (len(b) + len(t) + 1) * 19 * 0.55 + 40
-
 # --- gráfico de atingimento (nativo: colunas empilhadas até a meta + excedente)
-label(s1, 1130, 252, 500, 'Atingimento da Meta 3')
-bw = pill(s1, 1530, 244, '2 DE 3 ACIMA DA META 3', size=16)
-CHX, CHY, CHW, CHH = 1130, 340, 690, 440
+label(s1, 1130, 272, 500, 'Atingimento da Meta 3')
+bw = pill(s1, 1530, 264, '2 DE 3 ACIMA DA META 3', size=16)
+CHX, CHY, CHW, CHH = 1130, 350, 690, 440
 cd = CategoryChartData()
 cd.categories = ['Aparelhos', 'Acessórios + cases', 'Pitzi / Seguro']
 cd.add_series('Até a Meta 3', (100.0, 100.0, 47.4), number_format='0.0"%"')
@@ -303,23 +305,18 @@ ml.line.dash_style = MSO_LINE_DASH_STYLE.DASH
 text(s1, CHX + CHW - 120, yv(100) - 28, 120, 22, 'META 3', size=16, color=YEL, bold=True, align='r', spacing=.1)
 cats = [('Aparelhos', '113,5%', 113.5, 'R$ 342,2 mil', 'meta R$ 301,5 mil', WHITE, SOFTER),
         ('Acessórios + cases', '111,7%', 111.7, 'R$ 20,7 mil', 'meta R$ 18,5 mil', WHITE, SOFTER),
-        ('Pitzi / Seguro', '47,4%', 47.4, 'R$ 4,7 mil', 'faltaram R$ 5.223,21', SOFT, YEL)]
+        ('Pitzi / Seguro', '47,4%', 47.4, 'R$ 4,7 mil', 'faltaram R$ 5.223,21', SOFT, DOWN)]
 for i, (nm, pct, v, real, meta, pc, mc) in enumerate(cats):
     cx = px0 + catw * (i + 0.5)
     top = yv(v)
     if v < 100:
         gx = cx - catw / (1 + 0.47) / 2
-        box(s1, gx, yv(100), catw / 1.47, yv(v) - yv(100), line=YEL, dash=MSO_LINE_DASH_STYLE.DASH, lw=1.25, name='Falta para a Meta 3')
+        box(s1, gx, yv(100), catw / 1.47, yv(v) - yv(100), line=DOWN, dash=MSO_LINE_DASH_STYLE.DASH, lw=1.25, name='Falta para a Meta 3')
     text(s1, cx - 120, top - 66, 240, 56, pct, size=46, bold=True, color=pc, align='c', anchor='b')
     text(s1, cx - 120, CHY + CHH + 14, 240, 30, nm, size=22, bold=True, align='c')
     text(s1, cx - 120, CHY + CHH + 44, 240, 24, real, size=17, color=SOFT, align='c')
     text(s1, cx - 120, CHY + CHH + 68, 240, 24, meta, size=16, color=mc, align='c', bold=(i == 2))
 
-# --- equipe
-hline(s1, 100, 900, 1720, LINE, 1)
-text(s1, 100, 924, 330, 22, 'EQUIPE · FOTOGRAFIA DE NOVEMBRO', size=14, color=SOFT, bold=True, spacing=.1)
-text(s1, 100, 952, 330, 28, [('Quadro completo: ', {}), ('5 vendedores', {'bold': True, 'color': WHITE})],
-     size=18, color=SOFT)
 team = [('Gabriela', 74416.50), ('Felipe', 72855.69), ('Carolaine', 72753.57), ('Nayara', 72115.00),
         ('Ana Paula', 71332.99)]
 
@@ -329,45 +326,45 @@ def brl(v):
     return 'R$ ' + s
 
 
-tx, tw = 430, (1820 - 430 - 4 * 28) / 5
-for i, (nm, v) in enumerate(team):
-    x = tx + i * (tw + 28)
-    text(s1, x, 924, tw, 28, [(f'{i + 1}  ', {'color': SOFTER}), (nm, {'bold': True})], size=19)
-    text(s1, x, 926, tw, 26, brl(v), size=17, color=SOFT, align='r')
-    box(s1, x, 960, tw, 6, fill=CARD)
-    box(s1, x, 960, tw * v / team[0][1], 6, fill=YEL if i == 0 else BAR, name=f'Barra {nm}')
+message(s1, 906, [('Crescemos pelo volume: ', {'bold': True}), ('+43,6% em vendas. ', {'bold': True, 'color': UP}),
+                   ('As alavancas de dezembro são ', {'color': SOFT}), ('ticket médio e seguro.', {'bold': True, 'color': YEL})])
+source(s1, 'Fonte: PDV Nalu, 01–30/11/2026 · Carta Meta Gerente, Novembro/2026')
+notes(s1, ['Novembro fechou em R$ 363,5 mil, 13,9% acima de outubro.',
+           'Superamos a Meta 3 em Aparelhos (113,5%) e Acessórios (111,7%): 2 das 3 categorias.',
+           'Pitzi ficou em 47,4%: é o ponto fraco do mês e é prioridade em dezembro.',
+           'O crescimento veio do volume: 247 vendas, +43,6%. O ticket caiu 20,7% e a margem 1,5 p.p.'])
 
 # ================================================================ SLIDE 2
 s2 = prs.slides.add_slide(BLANK)
-base(s2, 2, 'L1 · Carapicuíba · Novembro 2026', 'Diagnóstico da operação', 'Por que entreguei?')
+base(s2, 2, 'L1 · Carapicuíba · Novembro 2026', '02 · Por que entreguei?', 'Crescemos no volume. O ticket é a alavanca.')
 
 
-def col_title(slide, x, w, sym, t, filled):
-    o = box(slide, x, 290, 30, 30, fill=YEL if filled else None, line=None if filled else YEL,
+def col_title(slide, x, w, sym, t, filled, col=YEL):
+    o = box(slide, x, 290, 30, 30, fill=col if filled else None, line=None if filled else col,
             shape=MSO_SHAPE.OVAL, lw=2)
-    text(slide, x, 290, 30, 30, sym, size=16, bold=True, color=BG if filled else YEL, align='c', anchor='m')
+    text(slide, x, 290, 30, 30, sym, size=14, bold=True, color=BG if filled else col, align='c', anchor='m')
     text(slide, x + 44, 290, w - 44, 30, t.upper(), size=18, bold=True, spacing=.2, anchor='m')
     hline(slide, x, 338, w, LINE, 2)
 
 
-col_title(s2, 100, 500, '✓', 'Conquistas', True)
-wins = [('113,5%', 'Meta 3 superada em Aparelhos'), ('111,7%', 'Meta 3 superada em Acessórios'),
-        ('R$ 363,4 mil', 'de faturamento · ▲ 13,9% vs outubro'), ('5 de 5', 'quadro de vendedores completo')]
-for i, (b, t) in enumerate(wins):
-    y = 372 + i * 106
-    box(s2, 100, y + 18, 44, 44, fill=RGBColor(0x2A, 0x23, 0x08), line=YEL, shape=MSO_SHAPE.OVAL, lw=1.5)
-    text(s2, 100, y + 18, 44, 44, '✓', size=24, bold=True, color=YEL, align='c', anchor='m')
-    text(s2, 164, y + 4, 440, 54, b, size=44, bold=True)
-    text(s2, 164, y + 58, 440, 28, t, size=19, color=SOFT)
+col_title(s2, 100, 500, '▲', 'O que impulsionou', True)
+drivers = [('+43,6%', UP, 'mais vendas', ' que outubro', '247 vendas no mês'),
+           ('54,8%', WHITE, 'pelo canal digital', '', 'Instagram + WhatsApp: 31,3%'),
+           ('164', WHITE, 'clientes novos', '', 'de 199 clientes no mês'),
+           ('5 de 5', WHITE, 'quadro completo', '', 'e equilibrado')]
+for i, (b, bc, t1, t1b, t2) in enumerate(drivers):
+    y = 352 + i * 83
+    text(s2, 100, y + 14, 190, 54, b, size=44, bold=True, color=bc, anchor='m')
+    text(s2, 302, y + 14, 300, 54, [[(t1, {'bold': True, 'color': WHITE}), (t1b, {})], [(t2, {})]], size=19, color=SOFT, anchor='m', line=1.05)
     if i < 3:
-        hline(s2, 100, y + 100, 500, RGBColor(0x24, 0x24, 0x24), 1)
+        hline(s2, 100, y + 82, 500, RGBColor(0x24, 0x24, 0x24), 1)
 
-col_title(s2, 660, 520, '↗', 'Oportunidades', False)
+col_title(s2, 660, 520, '▼', 'O que ficou abaixo', False, DOWN)
 # medidor Pitzi (rosca nativa)
 gd = CategoryChartData()
 gd.categories = ['Realizado', 'Falta para a Meta 3']
 gd.add_series('Pitzi', (47.4, 52.6))
-gauge = s2.shapes.add_chart(XL_CHART_TYPE.DOUGHNUT, px(660), px(370), px(150), px(150), gd)
+gauge = s2.shapes.add_chart(XL_CHART_TYPE.DOUGHNUT, px(660), px(368), px(140), px(140), gd)
 gauge.name = 'Medidor Pitzi 47,4%'
 gc = gauge.chart
 gc.has_legend = False
@@ -375,30 +372,27 @@ gc.has_title = False
 no_chart_bg(gc)
 gser = gc.plots[0].series[0]
 color_point(gser, 0, BAR)
-color_point(gser, 1, YEL)
+color_point(gser, 1, DOWN)
 for pt_i in (0, 1):
     gser.points[pt_i].format.line.fill.background()
 hole = gc._chartSpace.find('.//' + qn('c:holeSize'))
 if hole is not None:
     hole.set('val', '78')
-text(s2, 834, 376, 340, 30, 'Pitzi / Seguro', size=24, bold=True)
-text(s2, 834, 404, 340, 50, '47,4%', size=44, bold=True)
-text(s2, 834, 458, 340, 60, [[('Faltaram ', {}), ('R$ 5.223,21', {'bold': True, 'color': YEL}), (' para a Meta 3.', {})],
-                             [('▼ 72,8%', {'bold': True, 'color': DOWN}), (' vs out. · só ', {}), ('14 de 247', {'bold': True, 'color': WHITE}), (' com seguro', {})]],
-     size=19, color=SOFT, line=1.1)
-hline(s2, 660, 542, 520, RGBColor(0x24, 0x24, 0x24), 1)
-text(s2, 660, 568, 520, 32, 'Venda agregada', size=24, bold=True)
-box(s2, 660, 612, 520, 34, fill=BARDIM, name='Smartphones 94,2%')
-box(s2, 660 + 520 * 0.9415, 612, 520 * 0.0585, 34, fill=YEL, name='Acessórios + cases 5,7%')
-text(s2, 660, 654, 260, 26, [('94,2%', {'bold': True, 'color': WHITE}), (' smartphones', {})], size=18, color=SOFT)
-text(s2, 920, 654, 260, 26, [('5,7%', {'bold': True, 'color': YEL}), (' acessórios + cases', {})], size=18,
+text(s2, 824, 380, 356, 30, 'Pitzi / Seguro', size=24, bold=True)
+text(s2, 824, 408, 356, 36, '47,4% da Meta 3', size=26, bold=True)
+text(s2, 824, 448, 356, 56, [[('▼ 72,8%', {'bold': True, 'color': DOWN}), (' vs outubro', {})],
+                             [('Só ', {}), ('14 de 247', {'bold': True, 'color': WHITE}), (' vendas com seguro', {})]], size=19, color=SOFT, line=1.1)
+hline(s2, 660, 528, 520, RGBColor(0x24, 0x24, 0x24), 1)
+text(s2, 660, 550, 210, 80, '▼ 20,7%', size=44, bold=True, color=DOWN, anchor='m')
+text(s2, 878, 546, 302, 32, 'Ticket médio', size=24, bold=True)
+text(s2, 878, 580, 302, 50, 'R$ 1.471,58 · vendemos mais, por venda menor', size=19, color=SOFT, line=1.1)
+hline(s2, 660, 652, 520, RGBColor(0x24, 0x24, 0x24), 1)
+text(s2, 660, 670, 520, 32, 'Venda agregada', size=24, bold=True)
+box(s2, 660, 712, 520, 30, fill=BARDIM, name='Smartphones 94,2%')
+box(s2, 660 + 520 * 0.9415, 712, 520 * 0.0585, 30, fill=YEL, name='Acessórios + cases 5,7%')
+text(s2, 660, 750, 260, 26, [('94,2%', {'bold': True, 'color': WHITE}), (' smartphones', {})], size=18, color=SOFT)
+text(s2, 920, 750, 260, 26, [('5,7%', {'bold': True, 'color': YEL}), (' acessórios + cases', {})], size=18,
      color=SOFT, align='r')
-hline(s2, 660, 704, 520, RGBColor(0x24, 0x24, 0x24), 1)
-text(s2, 660, 728, 520, 32, 'Volume subiu, ticket caiu', size=24, bold=True)
-text(s2, 660, 772, 240, 50, '▲ 43,6%', size=42, bold=True, color=UP)
-text(s2, 660, 826, 240, 24, 'vendas vs outubro', size=17, color=SOFT)
-text(s2, 920, 772, 260, 50, '▼ 20,7%', size=42, bold=True, color=DOWN)
-text(s2, 920, 826, 260, 24, 'ticket médio · R$ 1.471,58', size=17, color=SOFT)
 
 col_title(s2, 1240, 580, '5', 'Contexto da equipe', False)
 box(s2, 1240, 388, 580, 44, fill=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08, name='Plataforma')
@@ -436,15 +430,19 @@ text(s2, 1240 + pw2 * 1.5 - 70, 812, 140, 22, 'férias em out.', size=15, bold=T
 text(s2, 1240, 846, 580, 50, [('Entre o maior e o menor resultado: ', {}), ('só 4,3%', {'bold': True, 'color': WHITE}),
                               ('. Fotografia de novembro, não comparativo de evolução.', {})], size=18, color=SOFT)
 
-box(s2, 100, 922, 6, 64, fill=YEL)
-text(s2, 132, 922, 1690, 64, [('Resultado se lê com números ', {'bold': True}),
+message(s2, 922, [('Resultado se lê com números ', {'bold': True}),
                               ('e com pessoas. ', {'bold': True, 'color': YEL}),
                               ('Estrutura completa é a base para transformar capacidade em produtividade.',
-                               {'color': SOFT})], size=28, anchor='m')
+                               {'color': SOFT})])
+source(s2, 'Fonte: PDV Nalu, 01–30/11/2026 · comparativos da loja vs 01–30/10/2026')
+notes(s2, ['Volume: +43,6% em vendas, com 164 clientes novos e 54,8% pelo canal digital (Instagram + WhatsApp lideram).',
+           'Equipe completa e equilibrada: 4,3% entre o maior e o menor resultado.',
+           'Contexto: Gabriela é nova e Felipe estava de férias em outubro. O ranking é fotografia de novembro.',
+           'Abaixo do esperado: seguro (14 de 247 vendas), ticket (−20,7%) e venda agregada (5,7%).'])
 
 # ================================================================ SLIDE 3
 s3 = prs.slides.add_slide(BLANK)
-base(s3, 3, 'L1 · Carapicuíba · Dezembro 2026', 'Estratégia para dezembro', 'Como vou evoluir?')
+base(s3, 3, 'L1 · Carapicuíba · Dezembro 2026', '03 · Como vou evoluir?', 'Plano para o pico do Natal')
 box(s3, 1220, 128, 600, 118, line=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.1,
     dash=MSO_LINE_DASH_STYLE.DASH, lw=1.5, name='Objetivo dezembro')
 text(s3, 1248, 150, 560, 24, 'OBJETIVO COMERCIAL DE DEZEMBRO', size=16, bold=True, color=YEL, spacing=.2)
@@ -470,28 +468,33 @@ lanes = [
     ('01', 'DIÁRIA', True, 'Performance comercial',
      ['Elevar ticket médio e venda agregada', 'Mais acessórios, seguros e serviços',
       'Acompanhar conversão e produtividade'],
-     ['Faturamento', 'Ticket médio', 'Acessórios por venda', 'Atingimento Pitzi'], 'daily'),
+     ['Faturamento', 'Ticket médio', 'Acessórios por venda', 'Atingimento Pitzi'], 'daily',
+     [('ticket ', {}), ('R$ 1.471,58', {'bold': True, 'color': WHITE}), (' · seguro em ', {}), ('14 de 247', {'bold': True, 'color': WHITE}), (' vendas · acessórios ', {}), ('5,7%', {'bold': True, 'color': WHITE})]),
     ('02', 'FEEDBACK SEMANAL', False, 'Desenvolvimento da equipe',
      ['Objetivos individuais, acompanhados no dia a dia', 'Feedback individual e pontos de melhoria',
       'Boas práticas de abordagem e fechamento'],
-     ['Atingimento individual', 'Produtividade', 'Ticket médio', 'Venda agregada'], 'weekly'),
+     ['Atingimento individual', 'Produtividade', 'Ticket médio', 'Venda agregada'], 'weekly',
+     [('5 de 5', {'bold': True, 'color': WHITE}), (' vendedores · ', {}), ('4,3%', {'bold': True, 'color': WHITE}), (' entre o maior e o menor resultado', {})]),
     ('03', 'DIÁRIA', True, 'Operação de Natal',
      ['Campanhas e divulgação nas redes sociais', 'Escala ajustada aos picos de fluxo',
       'Estoque e disponibilidade sob controle'],
-     ['Faturamento diário', 'Evolução da meta', 'Disponibilidade', 'Produtividade'], 'daily'),
+     ['Faturamento diário', 'Evolução da meta', 'Disponibilidade', 'Produtividade'], 'daily',
+     [('R$ 12,1 mil', {'bold': True, 'color': WHITE}), ('/dia · pico: ', {}), ('sexta, 10h', {'bold': True, 'color': WHITE}), (' · dia mais forte: ', {}), ('segunda', {'bold': True, 'color': WHITE})]),
 ]
-for li, (num, freq, filled, name, acts, kpis, kind) in enumerate(lanes):
+for li, (num, freq, filled, name, acts, kpis, kind, base_runs) in enumerate(lanes):
     top = PY + 40 + li * 225
     text(s3, 100, top, 40, 30, num, size=20, bold=True, color=YEL, anchor='m', spacing=.1)
     pill(s3, 146, top, ('● ' if filled else '◆ ') + freq, filled=filled)
     text(s3, 100, top + 36, 560, 44, name, size=34, bold=True, spacing=-.02)
     text(s3, 100, top + 88, 560, 90, [[('–  ', {'color': YEL, 'bold': True}), (a, {})] for a in acts],
          size=19, color=SOFT, line=1.15)
-    ky = top + 22
+    ky = top
     text(s3, 700, ky, 140, 38, 'INDICADORES', size=14, bold=True, color=SOFT, spacing=.15, anchor='m')
     cx = 844
     for k in kpis:
         cx += chip(s3, cx, ky, k) + 10
+    text(s3, 700, ky + 54, 190, 26, 'PONTO DE PARTIDA', size=14, bold=True, color=YEL, spacing=.15, anchor='m')
+    text(s3, 898, ky + 54, 900, 26, base_runs, size=18, color=SOFT, anchor='m')
     ty = top + 130
     hline(s3, X0, ty - 1, X1 - X0, LINE, 2)
     if kind == 'daily':
@@ -506,6 +509,12 @@ for li, (num, freq, filled, name, acts, kpis, kind) in enumerate(lanes):
 text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('gerente da unidade', {'bold': True, 'color': WHITE}),
                                (' · Equipe completa: ', {}), ('5 vendedores', {'bold': True, 'color': WHITE})],
      size=18, color=SOFT)
+source(s3, 'Pontos de partida: PDV Nalu, 01–30/11/2026')
+notes(s3, ['Três frentes para o pico do Natal, cada uma com indicador e ritmo de revisão.',
+           'Performance (diária): subir ticket, acessórios e seguro a partir de R$ 1.471,58 e 14 de 247 vendas.',
+           'Equipe (feedback semanal): objetivos individuais e boas práticas de fechamento.',
+           'Natal (diária): redes sociais, escala no pico (sexta 10h) e estoque sem ruptura.',
+           'Fechar com o objetivo de dezembro: R$ ______.'])
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
 prs.save(OUT)
