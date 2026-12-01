@@ -23,14 +23,14 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 
 ## Slide 3 · Como vou evoluir?
 - **Foco nº 1 é o seguro:** 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).
-- **Como:** ofereça pela parcela (“a partir de R$ 28 por mês”); financiou na UME, seguro no boleto; pagou no cartão, parcele o seguro; pouco limite, seguro de Tela.
+- **Como:** financiou (UME, PayJoy, PayMobi), acessório no boleto; pagou no cartão ou PIX, seguro parcelado (“a partir de R$ 28 por mês”); pouco limite, seguro de Tela; na UME, prioridade é o acessório, revezando com o seguro.
 - **Performance (diária):** acessório em toda venda, ticket médio e correção de desvios no mesmo dia.
 - **Equipe (feedback semanal):** objetivo individual e boas práticas de fechamento.
 - **Natal (diária):** provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.
 - **Meta desafio de dezembro: R$ 400 mil** (+10% sobre novembro, R$ 12,9 mil por dia). Em 2025, dezembro vendeu 2,6% mais que novembro: o piso é R$ 372,8 mil.
 
 ## Perguntas prováveis da regional
-- **Por que o Pitzi ficou tão abaixo?** O seguro deixou de ser mensal: agora é anual e consome o limite do cartão. Só a UME deixa financiar junto, e aí o acessório não entra no mesmo boleto. Em dezembro a meta é simples: 1 seguro por dia, com a oferta adaptada à forma de pagamento.
+- **Por que o Pitzi ficou tão abaixo?** O seguro deixou de ser mensal: agora é anual e consome o limite do cartão. Só a UME deixa financiar junto, e aí o acessório não entra no mesmo boleto. Em dezembro: 1 seguro por dia, sem sacrificar o acessório. Na financeira o boleto fica com o acessório; o seguro vai para quem paga no cartão ou PIX.
 - **Por que o ticket caiu?** Vendemos mais aparelhos de menor valor (+43,6% em vendas). Venda agregada (acessórios e seguro) é a alavanca para recuperar.
 - **E os vendedores que caíram contra outubro?** A comparação individual não é justa este mês: Gabriela é nova e Felipe estava de férias em outubro. Em novembro, todos os 5 bateram a Meta 3.
 - **A venda de quem entra pela porta caiu?** Sim, Fachada −43,5%. O cliente migrou para o digital: o digital cresceu 31,5% e já é 54,8% do faturamento.

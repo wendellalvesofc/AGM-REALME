@@ -454,14 +454,14 @@ text(s3, 140, 880, 800, 28, '≈ 30 no mês · em novembro foram 14', size=19, c
 box(s3, 960, 770, 1, 160, fill=RGBColor(0x8A, 0x70, 0x12))
 text(s3, 1000, 776, 780, 20, 'COMO VOU VENDER', size=14, bold=True, color=YEL, spacing=.2)
 text(s3, 1000, 804, 800, 150, [[('→  ', {'bold': True, 'color': YEL}), (k, {'bold': True, 'color': WHITE}), (t, {})] for k, t in [
-    ('Em todo atendimento: ', 'ofereça pela parcela, “a partir de R$ 28 por mês”'),
-    ('Financiou na UME: ', 'coloque o seguro no boleto'),
-    ('Pagou no cartão: ', 'parcele o seguro'),
-    ('Pouco limite: ', 'ofereça o seguro de Tela')]], size=20, color=SOFT, line=1.3)
+    ('Financiou (UME, PayJoy, PayMobi): ', 'acessório no boleto'),
+    ('Pagou no cartão ou PIX: ', 'seguro parcelado, “a partir de R$ 28 por mês”'),
+    ('Pouco limite no cartão: ', 'ofereça o seguro de Tela'),
+    ('UME: ', 'prioridade é o acessório; reveze com o seguro')]], size=20, color=SOFT, line=1.3)
 text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('Gerente Carapicuíba', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
 source(s3, 'Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: Meta 3 R$ 9.936 ÷ ticket R$ 336,63 ≈ 30')
 notes(s3, ['Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-           'Como: ofereça pela parcela (“a partir de R$ 28 por mês”); financiou na UME, seguro no boleto; pagou no cartão, parcele o seguro; pouco limite, seguro de Tela.',
+           'Como: financiou (UME, PayJoy, PayMobi), acessório no boleto; pagou no cartão ou PIX, seguro parcelado (“a partir de R$ 28 por mês”); pouco limite, seguro de Tela; na UME, prioridade é o acessório, revezando com o seguro.',
            'Performance (diária): acessório em toda venda, ticket médio e correção de desvios no mesmo dia.',
            'Equipe (feedback semanal): objetivo individual e boas práticas de fechamento.',
            'Natal (diária): provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.',
