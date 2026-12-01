@@ -416,13 +416,13 @@ text(s3, 1494, 178, 310, 56, [[('+10% vs nov · R$ 12,9 mil/dia', {})], [('piso 
 
 cards = [
     ('01', '● DIÁRIA', True, 'Performance comercial',
-     ['Acessório oferecido em toda venda', 'Elevar o ticket médio por atendimento', 'Corrigir desvios da meta no mesmo dia'],
+     ['Acessório e seguro em toda venda', 'Elevar o ticket médio por atendimento', 'Corrigir desvios da meta no mesmo dia'],
      ['Faturamento', 'Ticket médio', 'Acessórios por venda']),
     ('02', '◆ FEEDBACK SEMANAL', False, 'Desenvolvimento da equipe',
-     ['Objetivo individual para cada vendedor', 'Feedback individual toda semana', 'Boas práticas de abordagem e fechamento'],
+     ['Objetivo individual para cada vendedor', 'Feedback individual toda semana', 'Treino de oferta toda semana, 15 minutos'],
      ['Atingimento individual', 'Produtividade', 'Venda agregada']),
     ('03', '● DIÁRIA', True, 'Operação de Natal',
-     ['Provas sociais nas redes', 'Reativar a base de clientes pelo WhatsApp', 'Escala e estoque prontos para o pico'],
+     ['Provas sociais nas redes', 'Reativar a base de clientes pelo WhatsApp', 'Escala 5x2 planejada para os picos', 'Avisar a logística antes da ruptura'],
      ['Faturamento diário', 'Clientes reativados', 'Ruptura de estoque']),
 ]
 CW, CG, CY, CH = (1720 - 60) / 3, 30, 282, 430
@@ -436,9 +436,10 @@ for ci, (num, freq, filled, name, acts, kpis) in enumerate(cards):
     pill(s3, x + CW - 32 - pw_, CY + 30, freq, filled=filled)
     text(s3, ix, CY + 74, iw, 44, name, size=34, bold=True, spacing=-.02)
     text(s3, ix, CY + 140, iw, 20, 'O QUE VOU FAZER', size=14, bold=True, color=SOFT, spacing=.2)
-    text(s3, ix, CY + 166, iw, 90, [[('–  ', {'color': YEL, 'bold': True}), (a, {})] for a in acts], size=19, color=SOFT, line=1.12)
-    text(s3, ix, CY + 270, iw, 20, 'COMO VOU MEDIR', size=14, bold=True, color=SOFT, spacing=.2)
-    cx_, cy_ = ix, CY + 298
+    text(s3, ix, CY + 166, iw, 120, [[('–  ', {'color': YEL, 'bold': True}), (a, {})] for a in acts], size=19, color=SOFT, line=1.12)
+    ex = 28 * (len(acts) - 3)
+    text(s3, ix, CY + 270 + ex, iw, 20, 'COMO VOU MEDIR', size=14, bold=True, color=SOFT, spacing=.2)
+    cx_, cy_ = ix, CY + 298 + ex
     for k in kpis:
         w_ = len(k) * 16 * 0.56 + 26
         if cx_ + w_ > ix + iw:
@@ -454,17 +455,17 @@ text(s3, 140, 880, 800, 28, '≈ 30 no mês · em novembro foram 14', size=19, c
 box(s3, 960, 770, 1, 160, fill=RGBColor(0x8A, 0x70, 0x12))
 text(s3, 1000, 776, 780, 20, 'COMO VOU VENDER', size=14, bold=True, color=YEL, spacing=.2)
 text(s3, 1000, 804, 800, 150, [[('→  ', {'bold': True, 'color': YEL}), (k, {'bold': True, 'color': WHITE}), (t, {})] for k, t in [
-    ('Financiou (UME, PayJoy, PayMobi): ', 'acessório no boleto'),
-    ('Pagou no cartão ou PIX: ', 'seguro no cartão, “a partir de R$ 28 por mês”'),
-    ('Pouco limite no cartão: ', 'ofereça o seguro de Tela'),
-    ('UME: ', 'prioridade é o acessório; reveze com o seguro')]], size=20, color=SOFT, line=1.3)
+    ('Em toda venda: ', 'ofereça acessório e seguro'),
+    ('UME: ', 'seguro no boleto, acessório no cartão ou PIX'),
+    ('PayJoy e PayMobi: ', 'acessório no boleto, seguro no cartão'),
+    ('Pouco limite: ', 'ofereça o seguro de Tela, mais em conta')]], size=20, color=SOFT, line=1.3)
 text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('Gerente Carapicuíba', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
-source(s3, 'Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: Meta 3 R$ 9.936 ÷ ticket R$ 336,63 ≈ 30')
+source(s3, 'Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: ≈ 30 no mês para a Meta 3, pelo ticket médio de novembro')
 notes(s3, ['Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-           'Como: financiou (UME, PayJoy, PayMobi), acessório no boleto; pagou no cartão ou PIX, seguro no cartão (“a partir de R$ 28 por mês”); pouco limite, seguro de Tela; na UME, prioridade é o acessório, revezando com o seguro.',
-           'Performance (diária): acessório em toda venda, ticket médio e correção de desvios no mesmo dia.',
-           'Equipe (feedback semanal): objetivo individual e boas práticas de fechamento.',
-           'Natal (diária): provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.',
+           'Como: em toda venda, ofereça acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Pouco limite: seguro de Tela, mais em conta.',
+           'Performance (diária): acessório e seguro em toda venda, ticket médio e correção de desvios no mesmo dia.',
+           'Equipe (feedback semanal): objetivo individual e treino de oferta de 15 minutos toda semana; quem mais vendeu acessório e seguro mostra como fez.',
+           'Natal (diária): provas sociais, reativação da base no WhatsApp, escala 5x2 planejada para os picos (sexta à noite e sábado) e aviso à logística antes de acabar os mais vendidos.',
            'Meta desafio de dezembro: R$ 400 mil (+10% sobre novembro, R$ 12,9 mil por dia). Em 2025, dezembro vendeu 2,6% mais que novembro: o piso é R$ 372,8 mil.'])
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
