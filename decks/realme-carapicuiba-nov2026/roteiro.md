@@ -16,14 +16,14 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 
 ## Slide 2 · Por que entreguei?
 - O crescimento veio de **gestão**: PayMobi, nossa financeira própria, foi de 10 para 42 vendas (+333%).
-- **Redes sociais**: o digital cresceu 31,5% e já é 54,8% do faturamento. **Indicações** da Black Friday: +18,3%.
+- **Redes sociais**: o digital cresceu 31,5% e já é 54,8% do faturamento. **Indicações**: +18,3%.
 - Acompanhamento diário e feedback individual: **todos os 5 vendedores bateram a Meta 3**.
 - O que travou foi o **seguro** (−72,8%): virou anual e consome o limite do cartão; só a UME financia junto.
 - Não executei a reativação da base no WhatsApp nem as provas sociais. Entram em dezembro.
 
 ## Slide 3 · Como vou evoluir?
 - **Foco nº 1 é o seguro:** 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).
-- **Como:** financiou (UME, PayJoy, PayMobi), acessório no boleto; pagou no cartão ou PIX, seguro parcelado (“a partir de R$ 28 por mês”); pouco limite, seguro de Tela; na UME, prioridade é o acessório, revezando com o seguro.
+- **Como:** financiou (UME, PayJoy, PayMobi), acessório no boleto; pagou no cartão ou PIX, seguro no cartão (“a partir de R$ 28 por mês”); pouco limite, seguro de Tela; na UME, prioridade é o acessório, revezando com o seguro.
 - **Performance (diária):** acessório em toda venda, ticket médio e correção de desvios no mesmo dia.
 - **Equipe (feedback semanal):** objetivo individual e boas práticas de fechamento.
 - **Natal (diária):** provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.

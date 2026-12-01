@@ -355,7 +355,7 @@ def col_title(slide, x, w, sym, t, filled, col=YEL):
 col_title(s2, 100, 500, '▲', 'O que eu fiz → resultado', True)
 acts2 = [('Financeira própria PayMobi', '+333%', 'de 10 para 42 vendas'),
          ('Redes sociais', '+31,5%', 'no digital · já é 54,8% do faturamento'),
-         ('Indicações na Black Friday', '+18,3%', 'em indicações · +5 vendas pelo WhatsApp')]
+         ('Indicações', '+18,3%', 'em indicações · +5 vendas pelo WhatsApp')]
 for i, (k, v, sub) in enumerate(acts2):
     y = 360 + i * 157
     text(s2, 100, y, 500, 28, k, size=20, bold=True)
@@ -400,7 +400,7 @@ message(s2, 922, [('O crescimento veio de gestão. ', {'bold': True}),
                   ('foco nº 1 de dezembro.', {'bold': True, 'color': YEL})])
 source(s2, 'Fonte: PDV Nalu, comparativos vs 01–30/10/2026 · Meta 3 dos vendedores: informada pelo gerente')
 notes(s2, ['O crescimento veio de gestão: PayMobi, nossa financeira própria, foi de 10 para 42 vendas (+333%).',
-           'Redes sociais: o digital cresceu 31,5% e já é 54,8% do faturamento. Indicações da Black Friday: +18,3%.',
+           'Redes sociais: o digital cresceu 31,5% e já é 54,8% do faturamento. Indicações: +18,3%.',
            'Acompanhamento diário e feedback individual: todos os 5 vendedores bateram a Meta 3.',
            'O que travou foi o seguro (−72,8%): virou anual e consome o limite do cartão; só a UME financia junto.',
            'Não executei a reativação da base no WhatsApp nem as provas sociais. Entram em dezembro.'])
@@ -455,13 +455,13 @@ box(s3, 960, 770, 1, 160, fill=RGBColor(0x8A, 0x70, 0x12))
 text(s3, 1000, 776, 780, 20, 'COMO VOU VENDER', size=14, bold=True, color=YEL, spacing=.2)
 text(s3, 1000, 804, 800, 150, [[('→  ', {'bold': True, 'color': YEL}), (k, {'bold': True, 'color': WHITE}), (t, {})] for k, t in [
     ('Financiou (UME, PayJoy, PayMobi): ', 'acessório no boleto'),
-    ('Pagou no cartão ou PIX: ', 'seguro parcelado, “a partir de R$ 28 por mês”'),
+    ('Pagou no cartão ou PIX: ', 'seguro no cartão, “a partir de R$ 28 por mês”'),
     ('Pouco limite no cartão: ', 'ofereça o seguro de Tela'),
     ('UME: ', 'prioridade é o acessório; reveze com o seguro')]], size=20, color=SOFT, line=1.3)
 text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('Gerente Carapicuíba', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
 source(s3, 'Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: Meta 3 R$ 9.936 ÷ ticket R$ 336,63 ≈ 30')
 notes(s3, ['Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-           'Como: financiou (UME, PayJoy, PayMobi), acessório no boleto; pagou no cartão ou PIX, seguro parcelado (“a partir de R$ 28 por mês”); pouco limite, seguro de Tela; na UME, prioridade é o acessório, revezando com o seguro.',
+           'Como: financiou (UME, PayJoy, PayMobi), acessório no boleto; pagou no cartão ou PIX, seguro no cartão (“a partir de R$ 28 por mês”); pouco limite, seguro de Tela; na UME, prioridade é o acessório, revezando com o seguro.',
            'Performance (diária): acessório em toda venda, ticket médio e correção de desvios no mesmo dia.',
            'Equipe (feedback semanal): objetivo individual e boas práticas de fechamento.',
            'Natal (diária): provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.',

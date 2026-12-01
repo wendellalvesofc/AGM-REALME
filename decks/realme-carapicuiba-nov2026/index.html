@@ -203,6 +203,8 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .pb i{position:absolute;left:0;right:0;height:90px;top:100%;background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.55),rgba(255,255,255,0));opacity:0}
 .js .is-active .pb i{animation:pbShine 3.6s ease-in-out infinite}
 @keyframes pbShine{0%{opacity:0;transform:translateY(0)}15%{opacity:1}60%{opacity:0;transform:translateY(-420px)}100%{opacity:0;transform:translateY(-420px)}}
+.js .pv,.js .pn{opacity:0}
+.js .is-active .pv,.js .is-active .pn{animation:fadein .6s var(--ease) forwards}
 .pn{position:absolute;top:100%;margin-top:14px;font-size:19px;font-weight:800;white-space:nowrap}
 .pc .ck{position:absolute;top:100%;margin-top:46px;margin-left:0}
 .rank{margin-top:22px}
@@ -408,7 +410,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
     <div class="col-title in" style="animation-delay:.2s"><span class="n n-pri">▲</span><span class="label">O que eu fiz → resultado</span></div>
     <div class="act in tnum" style="animation-delay:.35s"><div class="act-k">Financeira própria PayMobi</div><div class="act-v up">+333%</div><div class="act-s">de 10 para 42 vendas</div></div>
     <div class="act in tnum" style="animation-delay:.5s"><div class="act-k">Redes sociais</div><div class="act-v up">+31,5%</div><div class="act-s">no digital · já é 54,8% do faturamento</div></div>
-    <div class="act in tnum" style="animation-delay:.65s"><div class="act-k">Indicações na Black Friday</div><div class="act-v up">+18,3%</div><div class="act-s">em indicações · +5 vendas pelo WhatsApp</div></div>
+    <div class="act in tnum" style="animation-delay:.65s"><div class="act-k">Indicações</div><div class="act-v up">+18,3%</div><div class="act-s">em indicações · +5 vendas pelo WhatsApp</div></div>
   </div>
 
   <div class="col c2">
@@ -432,11 +434,11 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
   <div class="col c3">
     <div class="col-title in" style="animation-delay:.4s"><span class="n n-ghost">5</span><span class="label">Gestão da equipe → 5 de 5 na Meta 3</span></div>
     <div class="pcols tnum">
-      <div class="pc first"><span class="pv">R$ 74,4 mil</span><div class="pb" style="height:270px;animation-delay:0.70s"><i style="animation-delay:3.00s"></i></div><b class="pn">Gabriela</b><span class="ck" style="animation-delay:1.60s">✓ Meta 3</span></div>
-      <div class="pc"><span class="pv">R$ 72,9 mil</span><div class="pb" style="height:264.3px;animation-delay:0.85s"><i style="animation-delay:3.35s"></i></div><b class="pn">Felipe</b><span class="ck" style="animation-delay:1.75s">✓ Meta 3</span></div>
-      <div class="pc"><span class="pv">R$ 72,8 mil</span><div class="pb" style="height:264px;animation-delay:1.00s"><i style="animation-delay:3.70s"></i></div><b class="pn">Carolaine</b><span class="ck" style="animation-delay:1.90s">✓ Meta 3</span></div>
-      <div class="pc"><span class="pv">R$ 72,1 mil</span><div class="pb" style="height:261.6px;animation-delay:1.15s"><i style="animation-delay:4.05s"></i></div><b class="pn">Nayara</b><span class="ck" style="animation-delay:2.05s">✓ Meta 3</span></div>
-      <div class="pc"><span class="pv">R$ 71,3 mil</span><div class="pb" style="height:258.8px;animation-delay:1.30s"><i style="animation-delay:4.40s"></i></div><b class="pn">Ana Paula</b><span class="ck" style="animation-delay:2.20s">✓ Meta 3</span></div>
+      <div class="pc first"><span class="pv" style="animation-delay:1.20s">R$ 74,4 mil</span><div class="pb" style="height:270px;animation-delay:0.70s"><i style="animation-delay:3.00s"></i></div><b class="pn" style="animation-delay:1.20s">Gabriela</b><span class="ck" style="animation-delay:1.60s">✓ Meta 3</span></div>
+      <div class="pc"><span class="pv" style="animation-delay:1.35s">R$ 72,9 mil</span><div class="pb" style="height:264.3px;animation-delay:0.85s"><i style="animation-delay:3.35s"></i></div><b class="pn" style="animation-delay:1.35s">Felipe</b><span class="ck" style="animation-delay:1.75s">✓ Meta 3</span></div>
+      <div class="pc"><span class="pv" style="animation-delay:1.50s">R$ 72,8 mil</span><div class="pb" style="height:264px;animation-delay:1.00s"><i style="animation-delay:3.70s"></i></div><b class="pn" style="animation-delay:1.50s">Carolaine</b><span class="ck" style="animation-delay:1.90s">✓ Meta 3</span></div>
+      <div class="pc"><span class="pv" style="animation-delay:1.65s">R$ 72,1 mil</span><div class="pb" style="height:261.6px;animation-delay:1.15s"><i style="animation-delay:4.05s"></i></div><b class="pn" style="animation-delay:1.65s">Nayara</b><span class="ck" style="animation-delay:2.05s">✓ Meta 3</span></div>
+      <div class="pc"><span class="pv" style="animation-delay:1.80s">R$ 71,3 mil</span><div class="pb" style="height:258.8px;animation-delay:1.30s"><i style="animation-delay:4.40s"></i></div><b class="pn" style="animation-delay:1.80s">Ana Paula</b><span class="ck" style="animation-delay:2.20s">✓ Meta 3</span></div>
     </div>
     <div class="ctx-note in" style="animation-delay:1.9s;font-size:20px;margin-top:96px">Acompanhamento diário e feedback individual:<br><b>todos os 5 vendedores bateram a Meta 3.</b></div>
   </div>
@@ -474,7 +476,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
   </div>
   <div class="focus in tnum" style="animation-delay:1.2s">
     <div class="focus-l"><span class="focus-tag">Foco nº 1 · Seguro</span><div class="focus-main"><b>1 seguro por dia</b> leva o Pitzi à Meta 3</div><div class="focus-sub">≈ 30 no mês · em novembro foram 14</div></div>
-    <div class="focus-r"><div class="label">Como vou vender</div><ul class="tac"><li><b>Financiou (UME, PayJoy, PayMobi):</b> acessório no boleto</li><li><b>Pagou no cartão ou PIX:</b> seguro parcelado, “a partir de R$ 28 por mês”</li><li><b>Pouco limite no cartão:</b> ofereça o seguro de Tela</li><li><b>UME:</b> prioridade é o acessório; reveze com o seguro</li></ul></div>
+    <div class="focus-r"><div class="label">Como vou vender</div><ul class="tac"><li><b>Financiou (UME, PayJoy, PayMobi):</b> acessório no boleto</li><li><b>Pagou no cartão ou PIX:</b> seguro no cartão, “a partir de R$ 28 por mês”</li><li><b>Pouco limite no cartão:</b> ofereça o seguro de Tela</li><li><b>UME:</b> prioridade é o acessório; reveze com o seguro</li></ul></div>
   </div>
   <div class="resp in" style="animation-delay:1.6s">Responsável: <b>Gerente Carapicuíba</b></div>
   <div class="source">Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: Meta 3 R$ 9.936 ÷ ticket R$ 336,63 ≈ 30</div>
@@ -511,13 +513,13 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
       'O crescimento veio do <b>volume</b>: 247 vendas, +43,6%. O ticket caiu 20,7% e a margem 1,5 p.p.']],
     ['Por que entreguei?',[
       'O crescimento veio de <b>gestão</b>: PayMobi, nossa financeira própria, foi de 10 para 42 vendas (+333%).',
-      '<b>Redes sociais</b>: o digital cresceu 31,5% e já é 54,8% do faturamento. <b>Indicações</b> da Black Friday: +18,3%.',
+      '<b>Redes sociais</b>: o digital cresceu 31,5% e já é 54,8% do faturamento. <b>Indicações</b>: +18,3%.',
       'Acompanhamento diário e feedback individual: <b>todos os 5 vendedores bateram a Meta 3</b>.',
       'O que travou foi o <b>seguro</b> (−72,8%): virou anual e consome o limite do cartão; só a UME financia junto.',
       'Não executei a reativação da base no WhatsApp nem as provas sociais. Entram em dezembro.']],
     ['Como vou evoluir?',[
       '<b>Foco nº 1 é o seguro:</b> 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-      '<b>Como:</b> financiou (UME, PayJoy, PayMobi), acessório no boleto; pagou no cartão ou PIX, seguro parcelado (“a partir de R$ 28 por mês”); pouco limite, seguro de Tela; na UME, prioridade é o acessório, revezando com o seguro.',
+      '<b>Como:</b> financiou (UME, PayJoy, PayMobi), acessório no boleto; pagou no cartão ou PIX, seguro no cartão (“a partir de R$ 28 por mês”); pouco limite, seguro de Tela; na UME, prioridade é o acessório, revezando com o seguro.',
       '<b>Performance (diária):</b> acessório em toda venda, ticket médio e correção de desvios no mesmo dia.',
       '<b>Equipe (feedback semanal):</b> objetivo individual e boas práticas de fechamento.',
       '<b>Natal (diária):</b> provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.',
@@ -541,14 +543,13 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
   /* ---------- Escala do palco ---------- */
   var vp=doc.getElementById('vp');
   function fit(){
-    var w=window.innerWidth,h=window.innerHeight;
-    if(window.visualViewport){w=window.visualViewport.width;h=window.visualViewport.height;}
+    /* tamanho da janela (layout), que nao muda com o zoom de pinça */
+    var de=doc.documentElement, w=de.clientWidth||window.innerWidth, h=de.clientHeight||window.innerHeight;
     var s=Math.min(w/1920,h/1080);
     vp.style.webkitTransform=vp.style.transform='scale('+s+')';
   }
   window.addEventListener('resize',fit);
   window.addEventListener('orientationchange',function(){setTimeout(fit,250)});
-  if(window.visualViewport)window.visualViewport.addEventListener('resize',fit);
   fit();
 
   /* ---------- Navegação ---------- */
@@ -599,7 +600,8 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 
   /* Toque: deslizar troca de slide; tocar à direita avança, à esquerda volta */
   var tx=null,ty=null,moved=false;
-  doc.addEventListener('touchstart',function(e){var t=e.touches[0];tx=t.clientX;ty=t.clientY;moved=false;},{passive:true});
+  function zoomed(){return !!(window.visualViewport&&window.visualViewport.scale>1.05);}
+  doc.addEventListener('touchstart',function(e){if(e.touches.length>1||zoomed()){tx=null;return;}var t=e.touches[0];tx=t.clientX;ty=t.clientY;moved=false;},{passive:true});
   doc.addEventListener('touchmove',function(e){if(tx===null)return;var t=e.touches[0];if(Math.abs(t.clientX-tx)>12||Math.abs(t.clientY-ty)>12)moved=true;},{passive:true});
   doc.addEventListener('touchend',function(e){
     if(tx===null)return;var t=e.changedTouches[0],dxp=t.clientX-tx,dyp=t.clientY-ty;tx=null;
@@ -607,7 +609,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
   },{passive:true});
   var lastTouch=0;
   doc.addEventListener('click',function(e){
-    if(Date.now()-lastTouch<400)return;
+    if(Date.now()-lastTouch<400||zoomed())return;
     if(e.target.closest&&e.target.closest('.bar-ui,.notes'))return;
     showUi();
     if(e.clientX<window.innerWidth*0.3)go(cur-1);else go(cur+1);
