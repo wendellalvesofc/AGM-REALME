@@ -138,13 +138,22 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .c1{left:100px;width:500px}
 .c2{left:660px;width:520px}
 .c3{left:1240px;width:580px}
+.act{padding:20px 0;border-bottom:1px solid var(--mira-card-border)}
+.act:last-child{border-bottom:0}
+.act-k{font-size:20px;font-weight:700;color:var(--mira-text)}
+.act-v{font-size:60px;font-weight:800;letter-spacing:-.03em;line-height:1.05;margin-top:4px}
+.act-s{font-size:18px;color:var(--mira-text-soft);margin-top:4px}
+.cause{list-style:none;margin-top:14px}
+.cause li{font-size:18px;color:var(--mira-text-soft);line-height:1.3;margin-top:10px;display:flex;align-items:baseline}
+.cause li span{flex:none;width:86px;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.cause .was{color:var(--mira-text-softer)}.cause .now{color:var(--mira-down)}
 .drv{display:flex;align-items:center;gap:22px;padding:11px 0;border-bottom:1px solid var(--mira-card-border)}
 .drv:last-child{border-bottom:0}
 .drv .big{font-size:42px;font-weight:800;letter-spacing:-.02em;line-height:1;white-space:nowrap;width:180px;flex:none}
 .drv .big small{font-size:24px;color:var(--mira-text-soft);font-weight:700}
 .drv .txt{font-size:19px;color:var(--mira-text-soft);line-height:1.3}
 .drv .txt b{color:var(--mira-text);font-weight:700}
-.opp{padding:18px 0;border-bottom:1px solid var(--mira-card-border)}
+.opp{padding:20px 0;border-bottom:1px solid var(--mira-card-border)}
 .opp:last-child{border-bottom:0}
 .opp-row{display:flex;align-items:center;gap:24px}
 .gauge{width:140px;height:140px;flex:none}
@@ -192,7 +201,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .chip{font-size:17px;font-weight:600;padding:8px 14px;border:1px solid var(--mira-line);border-radius:30px;color:var(--mira-text);background:var(--mira-bg);white-space:nowrap}
 .freq{display:inline-flex;align-items:center;font-size:14px;line-height:1;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;border:2px solid var(--mira-primary);border-radius:30px;background:var(--mira-primary);color:#0a0a0a;white-space:nowrap}
 .freq.alt{background:transparent;color:var(--mira-primary);border:2px solid var(--mira-primary)}
-.cards{position:absolute;left:100px;top:282px;width:1720px;height:574px;display:flex}
+.cards{position:absolute;left:100px;top:282px;width:1720px;height:430px;display:flex}
 .card{flex:1;margin-right:30px;position:relative;overflow:hidden;display:flex;flex-direction:column;background:var(--mira-card-bg);border:1px solid var(--mira-card-border);border-radius:18px;padding:30px 32px 28px}
 .card:last-child{margin-right:0}
 .card:before{content:'';position:absolute;left:0;top:0;right:0;height:4px;background:var(--mira-primary);opacity:.35}
@@ -218,14 +227,19 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;margin-right:8px}
 .js .is-active .pulse{animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
-.focus{position:absolute;left:100px;right:100px;top:878px;height:88px;display:flex;align-items:center;border-radius:16px;background:var(--mira-primary-soft);border:1px solid rgba(255,201,21,.35);padding:0 32px;overflow:hidden}
-.focus-tag{font-size:15px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#0a0a0a;background:var(--mira-primary);padding:8px 14px;border-radius:30px;white-space:nowrap;margin-right:28px}
-.focus-main{font-size:30px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
-.focus-main b{color:var(--mira-primary);font-weight:800}
-.focus-math{margin-left:auto;font-size:17px;color:var(--mira-text-soft);text-align:right;line-height:1.35;white-space:nowrap}
-.focus-math b{color:var(--mira-text)}
+.focus{position:absolute;left:100px;right:100px;top:740px;height:220px;display:flex;align-items:center;border-radius:18px;background:var(--mira-primary-soft);border:1px solid rgba(255,201,21,.4);padding:0 40px;overflow:hidden}
+.focus-l{flex:none;width:820px;padding-right:40px;border-right:1px solid rgba(255,201,21,.3)}
+.focus-tag{display:inline-block;font-size:15px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#0a0a0a;background:var(--mira-primary);padding:8px 14px;border-radius:30px}
 .js .is-active .focus-tag{animation:tagGlow 2.4s ease-in-out infinite 2s}
 @keyframes tagGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,201,21,0)}50%{box-shadow:0 0 0 8px rgba(255,201,21,.18)}}
+.focus-main{font-size:44px;font-weight:800;letter-spacing:-.02em;margin-top:16px;white-space:nowrap}
+.focus-main b{color:var(--mira-primary)}
+.focus-sub{font-size:19px;color:var(--mira-text-soft);margin-top:8px}
+.focus-r{padding-left:40px;flex:1}
+.focus-r .label{font-size:14px;color:var(--mira-primary);margin-bottom:14px}
+.tactics{display:flex;flex-wrap:wrap}
+.tactics span{font-size:19px;color:var(--mira-text-soft);padding:10px 16px;border:1px solid rgba(255,201,21,.3);border-radius:30px;margin:0 10px 10px 0;background:rgba(10,10,10,.6);white-space:nowrap}
+.tactics b{color:var(--mira-text);font-weight:700}
 .resp{position:absolute;left:100px;bottom:30px;font-size:18px;color:var(--mira-text-soft)}
 .resp b{color:var(--mira-text)}
 
@@ -337,7 +351,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
     </svg>
   </div>
 
-  <div class="message in" style="top:906px;animation-delay:2.4s"><div class="bar"></div><p>Crescemos pelo volume: <span class="up">+43,6% em vendas.</span> <span>As alavancas de dezembro são</span> <span class="y" style="font-weight:700">ticket médio e seguro.</span></p></div>
+  <div class="message in" style="top:906px;animation-delay:2.4s"><div class="bar"></div><p>Crescemos pelo volume. <span>Para dezembro, as alavancas são</span> <span class="y" style="font-weight:700">ticket médio e seguro.</span></p></div>
   <div class="source">Fonte: PDV Nalu, 01–30/11/2026 · Carta Meta Gerente, Novembro/2026</div>
 </section>
 
@@ -349,45 +363,38 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 
   <div class="col c1">
     <div class="col-title in" style="animation-delay:.2s"><span class="n n-pri">▲</span><span class="label">O que eu fiz → resultado</span></div>
-    <div class="drv in tnum" style="animation-delay:.35s"><div class="big">2 <small>de</small> 3</div><div class="txt"><b>Acompanhamento diário</b><br>categorias na Meta 3</div></div>
-    <div class="drv in tnum" style="animation-delay:.45s"><div class="big">5 <small>de</small> 5</div><div class="txt"><b>Feedback individual</b><br>vendedores na Meta 3</div></div>
-    <div class="drv in tnum" style="animation-delay:.55s"><div class="big up">+333%</div><div class="txt"><b>Financeira própria PayMobi</b><br>de 10 para 42 vendas</div></div>
-    <div class="drv in tnum" style="animation-delay:.65s"><div class="big up">+31,5%</div><div class="txt"><b>Redes sociais</b><br>digital: 54,8% do faturamento</div></div>
-    <div class="drv in tnum" style="animation-delay:.75s"><div class="big up">+18,3%</div><div class="txt"><b>Indicações</b><br>37 vendas + 5 pelo WhatsApp</div></div>
+    <div class="act in tnum" style="animation-delay:.35s"><div class="act-k">Financeira própria PayMobi</div><div class="act-v up">+333%</div><div class="act-s">de 10 para 42 vendas</div></div>
+    <div class="act in tnum" style="animation-delay:.5s"><div class="act-k">Redes sociais</div><div class="act-v up">+31,5%</div><div class="act-s">no digital · já é 54,8% do faturamento</div></div>
+    <div class="act in tnum" style="animation-delay:.65s"><div class="act-k">Indicações na Black Friday</div><div class="act-v up">+18,3%</div><div class="act-s">em indicações · +5 vendas pelo WhatsApp</div></div>
   </div>
 
   <div class="col c2">
-    <div class="col-title in" style="animation-delay:.3s"><span class="n n-down">▼</span><span class="label">O que ficou abaixo</span></div>
-    <div class="opp in" style="animation-delay:.5s">
-      <div class="opp-row">
-        <svg class="gauge tnum" viewBox="0 0 150 150">
-          <circle class="bg" cx="75" cy="75" r="62"/>
-          <!-- circunferência 389,56; 47,4% = 184,77 -->
-          <circle class="val" cx="75" cy="75" r="62" transform="rotate(-90 75 75)"/>
-          <circle class="gap" cx="75" cy="75" r="62" transform="rotate(-90 75 75)"/>
-          <text class="f-txt" x="75" y="85" text-anchor="middle" font-size="30">47,4%</text>
-        </svg>
-        <div><h3>Pitzi / Seguro</h3><p><b class="down">▼ 72,8%</b> vs outubro<br>Seguro virou anual e passou a consumir o limite do cartão</p></div>
-      </div>
+    <div class="col-title in" style="animation-delay:.3s"><span class="n n-down">▼</span><span class="label">O que travou</span></div>
+    <div class="opp in tnum" style="animation-delay:.5s">
+      <div class="act-k">Seguro Pitzi</div>
+      <div class="act-v down">▼ 72,8%</div>
+      <div class="act-s">vs outubro · a regra mudou:</div>
+      <ul class="cause">
+        <li><span class="was">Antes</span>mensal, sem usar o limite do cartão</li>
+        <li><span class="now">Agora</span>anual, consome o limite do cartão</li>
+        <li><span class="now">Só UME</span>financia junto, e o acessório sai do boleto</li>
+      </ul>
     </div>
-    <div class="opp in tnum" style="animation-delay:.7s">
-      <div class="opp-row"><div class="bigdown">▼ 20,7%</div><div><h3>Ticket médio</h3><p>R$ 1.471,58 · vendemos mais, por venda menor</p></div></div>
-    </div>
-    <div class="opp in" style="animation-delay:.9s">
-      <h3>Não executei em novembro</h3>
-      <p class="nope"><span>✕</span> Reativação da base pelo WhatsApp<br><span>✕</span> Provas sociais (vídeos de clientes)<br><b class="y">→ entram no plano de dezembro</b></p>
+    <div class="opp in" style="animation-delay:.75s">
+      <div class="act-k">Não executei</div>
+      <p class="nope"><span>✕</span> Reativação da base pelo WhatsApp<br><span>✕</span> Provas sociais com clientes<br><b class="y">→ entram no plano de dezembro</b></p>
     </div>
   </div>
 
   <div class="col c3">
-    <div class="col-title in" style="animation-delay:.4s"><span class="n n-ghost">5</span><span class="label">Equipe · 5 de 5 na Meta 3</span></div>
+    <div class="col-title in" style="animation-delay:.4s"><span class="n n-ghost">5</span><span class="label">Gestão da equipe → 5 de 5 na Meta 3</span></div>
     <!-- pilares: altura proporcional ao faturamento (escala a partir de zero) -->
     <svg class="pillars-svg tnum" viewBox="0 0 580 470">
       <defs><linearGradient id="plateG" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
       <clipPath id="plateClip"><rect x="0" y="36" width="580" height="44" rx="4"/></clipPath></defs>
       <g class="plate">
         <rect class="f-pri" x="0" y="36" width="580" height="44" rx="4"/>
-        <text class="f-ink" x="290" y="67" text-anchor="middle" font-size="24" font-weight="800">R$ 363,4 mil · resultado da loja</text>
+        <text class="f-ink" x="290" y="67" text-anchor="middle" font-size="24" font-weight="800">Equipe completa sustenta o resultado</text>
       </g>
       <g clip-path="url(#plateClip)"><rect class="plate-shine" x="-120" y="36" width="120" height="44" fill="url(#plateG)"/></g>
       <!-- base y=380; altura máx. 300 = R$ 74.416,50 -->
@@ -415,11 +422,11 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
         <text class="f-pri" x="524" y="463" font-size="16" font-weight="800">✓ Meta 3</text>
       </g>
     </svg>
-    <div class="ctx-note in tnum" style="animation-delay:1.7s;font-size:22px"><b>Todos os 5 vendedores bateram a Meta 3.</b></div>
+    <div class="ctx-note in tnum" style="animation-delay:1.7s;font-size:20px">Acompanhamento diário e feedback individual:<br><b>todos os 5 vendedores bateram a Meta 3.</b></div>
   </div>
 
-  <div class="message in" style="top:922px;animation-delay:2.1s"><div class="bar"></div><p>Resultado se lê com números <span class="y" style="font-weight:700">e com pessoas.</span> <span>Estrutura completa é a base para transformar capacidade em produtividade.</span></p></div>
-  <div class="source">Fonte: PDV Nalu, 01–30/11/2026 · comparativos da loja vs 01–30/10/2026 · PayMobi: formas de pagamento</div>
+  <div class="message in" style="top:922px;animation-delay:2.1s"><div class="bar"></div><p>O crescimento veio de gestão. <span>O que travou foi o seguro, e ele é o</span> <span class="y" style="font-weight:700">foco nº 1 de dezembro.</span></p></div>
+  <div class="source">Fonte: PDV Nalu, comparativos vs 01–30/10/2026 · Meta 3 dos vendedores: informada pelo gerente</div>
 </section>
 
 <!-- ======================= SLIDE 03 ======================= -->
@@ -433,28 +440,28 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
     <div class="card in" style="animation-delay:.45s"><i class="sweep"></i>
       <div class="card-top"><span class="num">01</span><span class="freq"><i class="pulse"></i>Diária</span></div>
       <h3>Performance comercial</h3>
-      <div class="sec"><div class="label">O que vou fazer</div><ul><li>Seguro em todo atendimento, valor por mês</li><li>UME: seguro no boleto · cartão: parcelado</li><li>Pouco limite no cartão: seguro de Tela</li><li>Elevar ticket médio e venda agregada</li></ul></div>
-      <div class="sec"><div class="label">Como vou medir</div><div class="chips"><span class="chip">Faturamento</span><span class="chip">Ticket médio</span><span class="chip">Acessórios por venda</span><span class="chip">Atingimento Pitzi</span></div></div>
-      <div class="start tnum"><div class="label">Ponto de partida · novembro</div><div class="nums"><div><b>R$ 1.471,58</b><small>ticket médio</small></div><div><b>14 de 247</b><small>vendas com seguro</small></div></div></div>
+      <div class="sec"><div class="label">O que vou fazer</div><ul><li>Acessório oferecido em toda venda</li><li>Elevar o ticket médio por atendimento</li><li>Corrigir desvios da meta no mesmo dia</li></ul></div>
+      <div class="sec"><div class="label">Como vou medir</div><div class="chips"><span class="chip">Faturamento</span><span class="chip">Ticket médio</span><span class="chip">Acessórios por venda</span></div></div>
     </div>
     <div class="card in" style="animation-delay:.65s"><i class="sweep" style="animation-delay:1.2s"></i>
       <div class="card-top"><span class="num">02</span><span class="freq alt"><i class="pulse"></i>Feedback semanal</span></div>
       <h3>Desenvolvimento da equipe</h3>
-      <div class="sec"><div class="label">O que vou fazer</div><ul><li>Objetivos individuais acompanhados no dia a dia</li><li>Feedback individual e pontos de melhoria</li><li>Boas práticas de abordagem e fechamento</li></ul></div>
-      <div class="sec"><div class="label">Como vou medir</div><div class="chips"><span class="chip">Atingimento individual</span><span class="chip">Produtividade</span><span class="chip">Ticket médio</span><span class="chip">Venda agregada</span></div></div>
-      <div class="start tnum"><div class="label">Ponto de partida · novembro</div><div class="nums"><div><b>5 de 5</b><small>vendedores na Meta 3</small></div></div></div>
+      <div class="sec"><div class="label">O que vou fazer</div><ul><li>Objetivo individual para cada vendedor</li><li>Feedback individual toda semana</li><li>Boas práticas de abordagem e fechamento</li></ul></div>
+      <div class="sec"><div class="label">Como vou medir</div><div class="chips"><span class="chip">Atingimento individual</span><span class="chip">Produtividade</span><span class="chip">Venda agregada</span></div></div>
     </div>
     <div class="card in" style="animation-delay:.85s"><i class="sweep" style="animation-delay:2.4s"></i>
       <div class="card-top"><span class="num">03</span><span class="freq"><i class="pulse"></i>Diária</span></div>
       <h3>Operação de Natal</h3>
-      <div class="sec"><div class="label">O que vou fazer</div><ul><li>Redes sociais com provas sociais</li><li>Reativar a base de clientes pelo WhatsApp</li><li>Escala nos picos e estoque sem ruptura</li></ul></div>
-      <div class="sec"><div class="label">Como vou medir</div><div class="chips"><span class="chip">Faturamento diário</span><span class="chip">Evolução da meta</span><span class="chip">Disponibilidade</span><span class="chip">Produtividade</span></div></div>
-      <div class="start tnum"><div class="label">Ponto de partida · novembro</div><div class="nums"><div><b>R$ 12,1 mil</b><small>faturamento por dia</small></div><div><b>54,8%</b><small>faturamento digital</small></div></div></div>
+      <div class="sec"><div class="label">O que vou fazer</div><ul><li>Provas sociais nas redes</li><li>Reativar a base de clientes pelo WhatsApp</li><li>Escala e estoque prontos para o pico</li></ul></div>
+      <div class="sec"><div class="label">Como vou medir</div><div class="chips"><span class="chip">Faturamento diário</span><span class="chip">Clientes reativados</span><span class="chip">Ruptura de estoque</span></div></div>
     </div>
   </div>
-  <div class="focus in tnum" style="animation-delay:1.3s"><span class="focus-tag">Foco nº 1</span><div class="focus-main"><b>1 seguro por dia</b> leva o Pitzi à Meta 3</div><div class="focus-math"><b>≈ 30 seguros</b> no mês × R$ 336,63 de ticket médio<br>em novembro foram <b>14</b> · faltaram ≈ 16</div></div>
-  <div class="resp in" style="animation-delay:1.6s">Responsável: <b>gerente da unidade</b> · Equipe completa: <b>5 vendedores</b></div>
-  <div class="source">PDV Nalu, 01–30/11/2026 · ticket médio de seguro = R$ 4.712,79 ÷ 14 · Meta 3 dos vendedores: informada pelo gerente</div>
+  <div class="focus in tnum" style="animation-delay:1.2s">
+    <div class="focus-l"><span class="focus-tag">Foco nº 1 · Seguro</span><div class="focus-main"><b>1 seguro por dia</b> leva o Pitzi à Meta 3</div><div class="focus-sub">≈ 30 no mês · em novembro foram 14</div></div>
+    <div class="focus-r"><div class="label">Como vou vender</div><div class="tactics"><span>Valor por mês <b>(≈ R$ 28)</b></span><span>UME: <b>seguro no boleto</b></span><span>Cartão: <b>parcelado</b></span><span>Pouco limite: <b>seguro de Tela</b></span></div></div>
+  </div>
+  <div class="resp in" style="animation-delay:1.6s">Responsável: <b>gerente da unidade</b></div>
+  <div class="source">Conta do seguro: Meta 3 R$ 9.936 ÷ ticket médio R$ 336,63 (R$ 4.712,79 ÷ 14 em nov.) ≈ 30</div>
 </section>
 
 </div>
@@ -486,18 +493,17 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
       '<b>Pitzi ficou em 47,4%</b>: é o ponto fraco do mês e é prioridade em dezembro.',
       'O crescimento veio do <b>volume</b>: 247 vendas, +43,6%. O ticket caiu 20,7% e a margem 1,5 p.p.']],
     ['Por que entreguei?',[
-      '<b>Acompanhamento diário</b> e correção de desvios: 2 das 3 categorias na Meta 3.',
-      '<b>Feedback individual</b>: todos os 5 vendedores bateram a Meta 3.',
-      '<b>PayMobi</b>, nossa financeira própria: de 10 para 42 vendas (+333%).',
-      '<b>Redes sociais</b>: digital +31,5%, já é 54,8% do faturamento. <b>Indicações</b>: +18,3%, mais 5 vendas por indicação no WhatsApp.',
-      '<b>Seguro</b> caiu 72,8%: virou anual e consome o limite do cartão; só a UME financia junto. <b>Ticket</b> caiu 20,7%.',
-      'Não executei: reativação da base no WhatsApp e provas sociais. Entram em dezembro.']],
+      'O crescimento veio de <b>gestão</b>: PayMobi, nossa financeira própria, foi de 10 para 42 vendas (+333%).',
+      '<b>Redes sociais</b>: o digital cresceu 31,5% e já é 54,8% do faturamento. <b>Indicações</b> da Black Friday: +18,3%.',
+      'Acompanhamento diário e feedback individual: <b>todos os 5 vendedores bateram a Meta 3</b>.',
+      'O que travou foi o <b>seguro</b> (−72,8%): virou anual e consome o limite do cartão; só a UME financia junto.',
+      'Não executei a reativação da base no WhatsApp nem as provas sociais. Entram em dezembro.']],
     ['Como vou evoluir?',[
-      'Três frentes para o pico do Natal: o que vou fazer, como vou medir e com que frequência.',
       '<b>Foco nº 1 é o seguro:</b> 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-      '<b>Como:</b> oferecer em todo atendimento falando do valor por mês (≈ R$ 28); na UME, seguro no boleto e acessório à parte; no cartão, parcelado; sem limite, o seguro de Tela, que é mais barato.',
-      '<b>Equipe (feedback semanal):</b> manter os 5 de 5 na Meta 3 com objetivos individuais e boas práticas.',
-      '<b>Natal (diária):</b> redes com provas sociais, reativação da base no WhatsApp, escala reforçada nos horários de maior movimento e estoque sem ruptura.',
+      '<b>Como:</b> falar do valor por mês (≈ R$ 28); na UME, seguro no boleto; no cartão, parcelado; com pouco limite, o seguro de Tela.',
+      '<b>Performance (diária):</b> acessório em toda venda, ticket médio e correção de desvios no mesmo dia.',
+      '<b>Equipe (feedback semanal):</b> objetivo individual e boas práticas de fechamento.',
+      '<b>Natal (diária):</b> provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.',
       'Fechar com o objetivo de dezembro: <b>R$ ______</b>.']]
   ];
 

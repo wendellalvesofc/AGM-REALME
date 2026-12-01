@@ -11,22 +11,21 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 - Novembro fechou em **R$ 363,5 mil**, **13,9% acima de outubro**.
 - Superamos a **Meta 3** em **Aparelhos (113,5%)** e **Acessórios (111,7%)**: 2 das 3 categorias.
 - **Pitzi ficou em 47,4%**: é o ponto fraco do mês e é prioridade em dezembro.
-- O crescimento veio do **volume**: 247 vendas, +43,6%. O ticket caiu 20,7% e a margem 1,5 p.p.
+- O crescimento veio do **volume**: 247 vendas, +43,6%. O ticket caiu 20,7% e a margem 1,5 p.p. Para dezembro, as alavancas são ticket e seguro.
 
 ## Slide 2 · Por que entreguei?
-- **Acompanhamento diário** e correção de desvios: 2 das 3 categorias na Meta 3.
-- **Feedback individual**: todos os 5 vendedores bateram a Meta 3.
-- **PayMobi**, nossa financeira própria: de 10 para 42 vendas (+333%).
-- **Redes sociais**: digital +31,5%, já é 54,8% do faturamento. **Indicações**: +18,3%, mais 5 vendas por indicação no WhatsApp.
-- **Seguro** caiu 72,8%: virou anual e consome o limite do cartão; só a UME financia junto. **Ticket** caiu 20,7%.
-- Não executei: reativação da base no WhatsApp e provas sociais. Entram em dezembro.
+- O crescimento veio de **gestão**: PayMobi, nossa financeira própria, foi de 10 para 42 vendas (+333%).
+- **Redes sociais**: o digital cresceu 31,5% e já é 54,8% do faturamento. **Indicações** da Black Friday: +18,3%.
+- Acompanhamento diário e feedback individual: **todos os 5 vendedores bateram a Meta 3**.
+- O que travou foi o **seguro** (−72,8%): virou anual e consome o limite do cartão; só a UME financia junto.
+- Não executei a reativação da base no WhatsApp nem as provas sociais. Entram em dezembro.
 
 ## Slide 3 · Como vou evoluir?
-- Três frentes para o pico do Natal: o que vou fazer, como vou medir e com que frequência.
 - **Foco nº 1 é o seguro:** 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).
-- **Como:** oferecer em todo atendimento falando do valor por mês (≈ R$ 28); na UME, seguro no boleto e acessório à parte; no cartão, parcelado; sem limite, o seguro de Tela, que é mais barato.
-- **Equipe (feedback semanal):** manter os 5 de 5 na Meta 3 com objetivos individuais e boas práticas.
-- **Natal (diária):** redes com provas sociais, reativação da base no WhatsApp, escala reforçada nos horários de maior movimento e estoque sem ruptura.
+- **Como:** falar do valor por mês (≈ R$ 28); na UME, seguro no boleto; no cartão, parcelado; com pouco limite, o seguro de Tela.
+- **Performance (diária):** acessório em toda venda, ticket médio e correção de desvios no mesmo dia.
+- **Equipe (feedback semanal):** objetivo individual e boas práticas de fechamento.
+- **Natal (diária):** provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.
 - Fechar com o objetivo de dezembro: **R$ ______**.
 
 ## Perguntas prováveis da regional

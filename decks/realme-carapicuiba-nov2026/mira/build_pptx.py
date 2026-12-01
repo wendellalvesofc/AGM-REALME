@@ -326,8 +326,8 @@ def brl(v):
     return 'R$ ' + s
 
 
-message(s1, 906, [('Crescemos pelo volume: ', {'bold': True}), ('+43,6% em vendas. ', {'bold': True, 'color': UP}),
-                   ('As alavancas de dezembro são ', {'color': SOFT}), ('ticket médio e seguro.', {'bold': True, 'color': YEL})])
+message(s1, 906, [('Crescemos pelo volume. ', {'bold': True}),
+                   ('Para dezembro, as alavancas são ', {'color': SOFT}), ('ticket médio e seguro.', {'bold': True, 'color': YEL})])
 source(s1, 'Fonte: PDV Nalu, 01–30/11/2026 · Carta Meta Gerente, Novembro/2026')
 notes(s1, ['Novembro fechou em R$ 363,5 mil, 13,9% acima de outubro.',
            'Superamos a Meta 3 em Aparelhos (113,5%) e Acessórios (111,7%): 2 das 3 categorias.',
@@ -348,54 +348,36 @@ def col_title(slide, x, w, sym, t, filled, col=YEL):
 
 
 col_title(s2, 100, 500, '▲', 'O que eu fiz → resultado', True)
-drivers = [('2 de 3', WHITE, 'Acompanhamento diário', '', 'categorias na Meta 3'),
-           ('5 de 5', WHITE, 'Feedback individual', '', 'vendedores na Meta 3'),
-           ('+333%', UP, 'Financeira própria PayMobi', '', 'de 10 para 42 vendas'),
-           ('+31,5%', UP, 'Redes sociais', '', 'digital: 54,8% do faturamento'),
-           ('+18,3%', UP, 'Indicações', '', '37 vendas + 5 pelo WhatsApp')]
-for i, (b, bc, t1, t1b, t2) in enumerate(drivers):
-    y = 350 + i * 72
-    text(s2, 100, y + 10, 190, 54, b, size=42, bold=True, color=bc, anchor='m')
-    text(s2, 302, y + 10, 300, 54, [[(t1, {'bold': True, 'color': WHITE}), (t1b, {})], [(t2, {})]], size=19, color=SOFT, anchor='m', line=1.05)
-    if i < 4:
-        hline(s2, 100, y + 72, 500, RGBColor(0x24, 0x24, 0x24), 1)
+acts2 = [('Financeira própria PayMobi', '+333%', 'de 10 para 42 vendas'),
+         ('Redes sociais', '+31,5%', 'no digital · já é 54,8% do faturamento'),
+         ('Indicações na Black Friday', '+18,3%', 'em indicações · +5 vendas pelo WhatsApp')]
+for i, (k, v, sub) in enumerate(acts2):
+    y = 360 + i * 157
+    text(s2, 100, y, 500, 28, k, size=20, bold=True)
+    text(s2, 100, y + 26, 500, 72, v, size=60, bold=True, color=UP, spacing=-.03)
+    text(s2, 100, y + 100, 500, 26, sub, size=18, color=SOFT)
+    if i < 2:
+        hline(s2, 100, y + 142, 500, RGBColor(0x24, 0x24, 0x24), 1)
 
-col_title(s2, 660, 520, '▼', 'O que ficou abaixo', False, DOWN)
-# medidor Pitzi (rosca nativa)
-gd = CategoryChartData()
-gd.categories = ['Realizado', 'Falta para a Meta 3']
-gd.add_series('Pitzi', (47.4, 52.6))
-gauge = s2.shapes.add_chart(XL_CHART_TYPE.DOUGHNUT, px(660), px(368), px(140), px(140), gd)
-gauge.name = 'Medidor Pitzi 47,4%'
-gc = gauge.chart
-gc.has_legend = False
-gc.has_title = False
-no_chart_bg(gc)
-gser = gc.plots[0].series[0]
-color_point(gser, 0, BAR)
-color_point(gser, 1, DOWN)
-for pt_i in (0, 1):
-    gser.points[pt_i].format.line.fill.background()
-hole = gc._chartSpace.find('.//' + qn('c:holeSize'))
-if hole is not None:
-    hole.set('val', '78')
-text(s2, 824, 380, 356, 30, 'Pitzi / Seguro', size=24, bold=True)
-text(s2, 824, 408, 356, 36, '47,4% da Meta 3', size=26, bold=True)
-text(s2, 824, 448, 356, 76, [[('▼ 72,8%', {'bold': True, 'color': DOWN}), (' vs outubro', {})],
-                             [('Seguro virou anual e passou a consumir o limite do cartão', {})]], size=19, color=SOFT, line=1.1)
-hline(s2, 660, 528, 520, RGBColor(0x24, 0x24, 0x24), 1)
-text(s2, 660, 550, 210, 80, '▼ 20,7%', size=44, bold=True, color=DOWN, anchor='m')
-text(s2, 878, 546, 302, 32, 'Ticket médio', size=24, bold=True)
-text(s2, 878, 580, 302, 50, 'R$ 1.471,58 · vendemos mais, por venda menor', size=19, color=SOFT, line=1.1)
-hline(s2, 660, 652, 520, RGBColor(0x24, 0x24, 0x24), 1)
-text(s2, 660, 670, 520, 32, 'Não executei em novembro', size=24, bold=True)
-text(s2, 660, 712, 520, 90, [[('✕  ', {'bold': True, 'color': DOWN}), ('Reativação da base pelo WhatsApp', {})],
-                             [('✕  ', {'bold': True, 'color': DOWN}), ('Provas sociais (vídeos de clientes)', {})],
+col_title(s2, 660, 520, '▼', 'O que travou', False, DOWN)
+text(s2, 660, 360, 520, 28, 'Seguro Pitzi', size=20, bold=True)
+text(s2, 660, 386, 520, 72, '▼ 72,8%', size=60, bold=True, color=DOWN, spacing=-.03)
+text(s2, 660, 460, 520, 26, 'vs outubro · a regra mudou:', size=18, color=SOFT)
+for i, (tag, col, t) in enumerate([('ANTES', SOFTER, 'mensal, sem usar o limite do cartão'),
+                                   ('AGORA', DOWN, 'anual, consome o limite do cartão'),
+                                   ('SÓ UME', DOWN, 'financia junto, e o acessório sai do boleto')]):
+    yy = 498 + i * 33
+    text(s2, 660, yy + 3, 86, 22, tag, size=13, bold=True, color=col, spacing=.12)
+    text(s2, 746, yy, 434, 26, t, size=18, color=SOFT)
+hline(s2, 660, 612, 520, RGBColor(0x24, 0x24, 0x24), 1)
+text(s2, 660, 634, 520, 28, 'Não executei', size=20, bold=True)
+text(s2, 660, 666, 520, 90, [[('✕  ', {'bold': True, 'color': DOWN}), ('Reativação da base pelo WhatsApp', {})],
+                             [('✕  ', {'bold': True, 'color': DOWN}), ('Provas sociais com clientes', {})],
                              [('→ entram no plano de dezembro', {'bold': True, 'color': YEL})]], size=19, color=SOFT, line=1.15)
 
-col_title(s2, 1240, 580, '5', 'Equipe · 5 de 5 na Meta 3', False)
+col_title(s2, 1240, 580, '5', 'Gestão da equipe → 5 de 5 na Meta 3', False)
 box(s2, 1240, 388, 580, 44, fill=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08, name='Plataforma')
-text(s2, 1240, 388, 580, 44, 'R$ 363,4 mil · resultado da loja', size=24, bold=True, color=BG, align='c',
+text(s2, 1240, 388, 580, 44, 'Equipe completa sustenta o resultado', size=24, bold=True, color=BG, align='c',
      anchor='m')
 pd = CategoryChartData()
 pd.categories = [n for n, _ in team]
@@ -426,19 +408,17 @@ for i, (nm, v) in enumerate(team):
     text(s2, cx - 70, 784, 140, 24, f'{v / 1000:.1f} mil'.replace('.', ','), size=17, color=SOFT, align='c')
 for i in range(5):
     text(s2, 1240 + pw2 * (i + 0.5) - 70, 812, 140, 22, '✓ Meta 3', size=16, bold=True, color=YEL, align='c')
-text(s2, 1240, 848, 580, 34, 'Todos os 5 vendedores bateram a Meta 3.', size=22, bold=True)
+text(s2, 1240, 842, 580, 56, [[('Acompanhamento diário e feedback individual:', {})], [('todos os 5 vendedores bateram a Meta 3.', {'bold': True, 'color': WHITE})]], size=20, color=SOFT, line=1.1)
 
-message(s2, 922, [('Resultado se lê com números ', {'bold': True}),
-                              ('e com pessoas. ', {'bold': True, 'color': YEL}),
-                              ('Estrutura completa é a base para transformar capacidade em produtividade.',
-                               {'color': SOFT})])
-source(s2, 'Fonte: PDV Nalu, 01–30/11/2026 · comparativos da loja vs 01–30/10/2026 · PayMobi: formas de pagamento')
-notes(s2, ['Acompanhamento diário e correção de desvios: 2 das 3 categorias na Meta 3.',
-           'Feedback individual: todos os 5 vendedores bateram a Meta 3.',
-           'PayMobi, nossa financeira própria: de 10 para 42 vendas (+333%).',
-           'Redes sociais: digital +31,5%, já é 54,8% do faturamento. Indicações: +18,3%, mais 5 vendas por indicação no WhatsApp.',
-           'Seguro caiu 72,8%: virou anual e consome o limite do cartão; só a UME financia junto. Ticket caiu 20,7%.',
-           'Não executei: reativação da base no WhatsApp e provas sociais. Entram em dezembro.'])
+message(s2, 922, [('O crescimento veio de gestão. ', {'bold': True}),
+                  ('O que travou foi o seguro, e ele é o ', {'color': SOFT}),
+                  ('foco nº 1 de dezembro.', {'bold': True, 'color': YEL})])
+source(s2, 'Fonte: PDV Nalu, comparativos vs 01–30/10/2026 · Meta 3 dos vendedores: informada pelo gerente')
+notes(s2, ['O crescimento veio de gestão: PayMobi, nossa financeira própria, foi de 10 para 42 vendas (+333%).',
+           'Redes sociais: o digital cresceu 31,5% e já é 54,8% do faturamento. Indicações da Black Friday: +18,3%.',
+           'Acompanhamento diário e feedback individual: todos os 5 vendedores bateram a Meta 3.',
+           'O que travou foi o seguro (−72,8%): virou anual e consome o limite do cartão; só a UME financia junto.',
+           'Não executei a reativação da base no WhatsApp nem as provas sociais. Entram em dezembro.'])
 
 # ================================================================ SLIDE 3
 s3 = prs.slides.add_slide(BLANK)
@@ -451,61 +431,57 @@ text(s3, 1560, 204, 236, 24, 'a definir pelo gerente', size=17, color=SOFTER, bo
 
 cards = [
     ('01', '● DIÁRIA', True, 'Performance comercial',
-     ['Seguro em todo atendimento, valor por mês', 'UME: seguro no boleto · cartão: parcelado', 'Pouco limite no cartão: seguro de Tela', 'Elevar ticket médio e venda agregada'],
-     ['Faturamento', 'Ticket médio', 'Acessórios por venda', 'Atingimento Pitzi'],
-     [('R$ 1.471,58', 'ticket médio'), ('14 de 247', 'vendas com seguro')]),
+     ['Acessório oferecido em toda venda', 'Elevar o ticket médio por atendimento', 'Corrigir desvios da meta no mesmo dia'],
+     ['Faturamento', 'Ticket médio', 'Acessórios por venda']),
     ('02', '◆ FEEDBACK SEMANAL', False, 'Desenvolvimento da equipe',
-     ['Objetivos individuais acompanhados no dia a dia', 'Feedback individual e pontos de melhoria', 'Boas práticas de abordagem e fechamento'],
-     ['Atingimento individual', 'Produtividade', 'Ticket médio', 'Venda agregada'],
-     [('5 de 5', 'vendedores na Meta 3')]),
+     ['Objetivo individual para cada vendedor', 'Feedback individual toda semana', 'Boas práticas de abordagem e fechamento'],
+     ['Atingimento individual', 'Produtividade', 'Venda agregada']),
     ('03', '● DIÁRIA', True, 'Operação de Natal',
-     ['Redes sociais com provas sociais', 'Reativar a base de clientes pelo WhatsApp', 'Escala nos picos e estoque sem ruptura'],
-     ['Faturamento diário', 'Evolução da meta', 'Disponibilidade', 'Produtividade'],
-     [('R$ 12,1 mil', 'faturamento por dia'), ('54,8%', 'faturamento digital')]),
+     ['Provas sociais nas redes', 'Reativar a base de clientes pelo WhatsApp', 'Escala e estoque prontos para o pico'],
+     ['Faturamento diário', 'Clientes reativados', 'Ruptura de estoque']),
 ]
-CW, CG, CY, CH = (1720 - 60) / 3, 30, 282, 574
-for ci, (num, freq, filled, name, acts, kpis, starts) in enumerate(cards):
+CW, CG, CY, CH = (1720 - 60) / 3, 30, 282, 430
+for ci, (num, freq, filled, name, acts, kpis) in enumerate(cards):
     x = 100 + ci * (CW + CG)
-    box(s3, x, CY, CW, CH, fill=CARD, line=RGBColor(0x23, 0x23, 0x23), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.03, lw=1, name=f'Cartão {num}')
+    box(s3, x, CY, CW, CH, fill=CARD, line=RGBColor(0x23, 0x23, 0x23), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.04, lw=1, name=f'Cartão {num}')
     box(s3, x + 14, CY, CW - 28, 4, fill=RGBColor(0x6B, 0x57, 0x10))
     ix, iw = x + 32, CW - 64
     text(s3, ix, CY + 30, 80, 30, num, size=22, bold=True, color=YEL, anchor='m', spacing=.1)
     pw_ = len(freq) * 14 * 0.72 + 30
     pill(s3, x + CW - 32 - pw_, CY + 30, freq, filled=filled)
-    text(s3, ix, CY + 74, iw, 44, name, size=36, bold=True, spacing=-.02)
-    text(s3, ix, CY + 144, iw, 20, 'O QUE VOU FAZER', size=14, bold=True, color=SOFT, spacing=.2)
-    text(s3, ix, CY + 166, iw, 120, [[('–  ', {'color': YEL, 'bold': True}), (a, {})] for a in acts], size=19, color=SOFT, line=1.12)
-    text(s3, ix, CY + 300 + 28 * (len(acts) - 3), iw, 20, 'COMO VOU MEDIR', size=14, bold=True, color=SOFT, spacing=.2)
-    cx_, cy_ = ix, CY + 328 + 28 * (len(acts) - 3)
+    text(s3, ix, CY + 74, iw, 44, name, size=34, bold=True, spacing=-.02)
+    text(s3, ix, CY + 140, iw, 20, 'O QUE VOU FAZER', size=14, bold=True, color=SOFT, spacing=.2)
+    text(s3, ix, CY + 166, iw, 90, [[('–  ', {'color': YEL, 'bold': True}), (a, {})] for a in acts], size=19, color=SOFT, line=1.12)
+    text(s3, ix, CY + 270, iw, 20, 'COMO VOU MEDIR', size=14, bold=True, color=SOFT, spacing=.2)
+    cx_, cy_ = ix, CY + 298
     for k in kpis:
         w_ = len(k) * 16 * 0.56 + 26
         if cx_ + w_ > ix + iw:
             cx_, cy_ = ix, cy_ + 46
         chip(s3, cx_, cy_, k, size=16, w=w_)
         cx_ += w_ + 8
-    hline(s3, ix, CY + 450, iw, LINE, 1)
-    text(s3, ix, CY + 464, iw, 20, 'PONTO DE PARTIDA · NOVEMBRO', size=14, bold=True, color=YEL, spacing=.2)
-    sx = ix
-    for big, small in starts:
-        bw_ = max(len(big) * 40 * 0.6, len(small) * 17 * 0.55)
-        text(s3, sx, CY + 488, bw_ + 20, 50, big, size=40, bold=True)
-        text(s3, sx, CY + 538, bw_ + 40, 24, small, size=17, color=SOFT)
-        sx += bw_ + 40
 
-box(s3, 100, 878, 1720, 88, fill=RGBColor(0x26, 0x20, 0x08), line=RGBColor(0x6B, 0x57, 0x10), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.18, lw=1, name='Foco nº 1')
-pill(s3, 132, 907, 'FOCO Nº 1', size=15)
-text(s3, 300, 878, 900, 88, [('1 seguro por dia', {'bold': True, 'color': YEL}), (' leva o Pitzi à Meta 3', {'bold': True})], size=30, anchor='m')
-text(s3, 1180, 878, 608, 88, [[('≈ 30 seguros', {'bold': True, 'color': WHITE}), (' no mês × R$ 336,63 de ticket médio', {})],
-                              [('em novembro foram ', {}), ('14', {'bold': True, 'color': WHITE}), (' · faltaram ≈ 16', {})]], size=17, color=SOFT, align='r', anchor='m', line=1.1)
-text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('gerente da unidade', {'bold': True, 'color': WHITE}),
-                               (' · Equipe completa: ', {}), ('5 vendedores', {'bold': True, 'color': WHITE})],
-     size=18, color=SOFT)
-source(s3, 'PDV Nalu, 01–30/11/2026 · ticket médio de seguro = R$ 4.712,79 ÷ 14 · Meta 3 dos vendedores: informada pelo gerente')
-notes(s3, ['Três frentes para o pico do Natal: o que vou fazer, como vou medir e com que frequência.',
-           'Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-           'Como: oferecer em todo atendimento falando do valor por mês (≈ R$ 28); na UME, seguro no boleto e acessório à parte; no cartão, parcelado; sem limite, o seguro de Tela, que é mais barato.',
-           'Equipe (feedback semanal): manter os 5 de 5 na Meta 3 com objetivos individuais e boas práticas.',
-           'Natal (diária): redes com provas sociais, reativação da base no WhatsApp, escala reforçada nos horários de maior movimento e estoque sem ruptura.',
+# faixa do foco nº 1: seguro
+box(s3, 100, 740, 1720, 220, fill=RGBColor(0x26, 0x20, 0x08), line=RGBColor(0x8A, 0x70, 0x12), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08, lw=1, name='Foco nº 1 · Seguro')
+pill(s3, 140, 772, 'FOCO Nº 1 · SEGURO', size=15)
+text(s3, 140, 812, 800, 64, [('1 seguro por dia', {'bold': True, 'color': YEL}), (' leva o Pitzi à Meta 3', {'bold': True})], size=44, spacing=-.02, anchor='m')
+text(s3, 140, 880, 800, 28, '≈ 30 no mês · em novembro foram 14', size=19, color=SOFT)
+box(s3, 960, 770, 1, 160, fill=RGBColor(0x8A, 0x70, 0x12))
+text(s3, 1000, 776, 780, 20, 'COMO VOU VENDER', size=14, bold=True, color=YEL, spacing=.2)
+tx_, ty_ = 1000, 806
+for t in ['Valor por mês (≈ R$ 28)', 'UME: seguro no boleto', 'Cartão: parcelado', 'Pouco limite: seguro de Tela']:
+    w_ = len(t) * 19 * 0.55 + 34
+    if tx_ + w_ > 1790:
+        tx_, ty_ = 1000, ty_ + 54
+    chip(s3, tx_, ty_, t, size=19, w=w_)
+    tx_ += w_ + 10
+text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('gerente da unidade', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
+source(s3, 'Conta do seguro: Meta 3 R$ 9.936 ÷ ticket médio R$ 336,63 (R$ 4.712,79 ÷ 14 em nov.) ≈ 30')
+notes(s3, ['Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
+           'Como: falar do valor por mês (≈ R$ 28); na UME, seguro no boleto; no cartão, parcelado; com pouco limite, o seguro de Tela.',
+           'Performance (diária): acessório em toda venda, ticket médio e correção de desvios no mesmo dia.',
+           'Equipe (feedback semanal): objetivo individual e boas práticas de fechamento.',
+           'Natal (diária): provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.',
            'Fechar com o objetivo de dezembro: R$ ______.'])
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
