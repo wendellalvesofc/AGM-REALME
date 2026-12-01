@@ -31,6 +31,8 @@ LINE = RGBColor(0x2E, 0x2E, 0x2E)
 CARD = RGBColor(0x1A, 0x1A, 0x1A)
 BAR = RGBColor(0xE9, 0xE9, 0xE9)
 BARDIM = RGBColor(0x3A, 0x3A, 0x3A)
+UP = RGBColor(0x4A, 0xDE, 0x80)
+DOWN = RGBColor(0xFF, 0x6B, 0x6B)
 
 PX = 6350  # EMU por px (12192000 / 1920)
 
@@ -222,16 +224,17 @@ base(s1, 1, 'L1 · Carapicuíba · 01/11 a 30/11/2026', 'Resultado comercial', '
 label(s1, 100, 300, 700, 'Faturamento total · novembro')
 text(s1, 100, 330, 1000, 190, [('R$ ', {'size': 64, 'color': YEL}), ('363.480,75', {'size': 150})],
      bold=True, anchor='b', spacing=-.04, name='Faturamento')
-text(s1, 100, 526, 900, 36, [('em ', {}), ('247 vendas', {'bold': True}), (', com margem de ', {}),
+text(s1, 100, 526, 960, 36, [('▲ 13,9% vs outubro', {'bold': True, 'color': UP}), ('   ·   em ', {}), ('247 vendas', {'bold': True}), (', com margem de ', {}),
                               ('46,8%', {'bold': True, 'color': YEL})], size=22, color=SOFT)
 
 kx = 100
-for lab, val, cur in (('Vendas', '247', False), ('Ticket médio', '1.471,58', True),
-                      ('Margem', '46,8%', False), ('Lucro bruto', '169.963,70', True)):
+for lab, val, cur, dt, up in (('Vendas', '247', False, '▲ 43,6%', True), ('Ticket médio', '1.471,58', True, '▼ 20,7%', False),
+                      ('Margem', '46,8%', False, '▼ 1,5 p.p.', False), ('Lucro bruto', '169.963,70', True, '▲ 10,3%', True)):
     wv = len(val) * 40 * 0.62 + (60 if cur else 0)
     label(s1, kx, 590, max(wv, 200), lab, size=15)
     runs = ([('R$ ', {'size': 24, 'color': SOFT})] if cur else []) + [(val, {})]
     text(s1, kx, 618, wv + 30, 60, runs, size=40, bold=True)
+    text(s1, kx, 674, max(wv, 200), 24, [(dt, {'bold': True, 'color': UP if up else DOWN}), (' vs out.', {'color': SOFTER})], size=16)
     kx += wv + 40
     if lab != 'Lucro bruto':
         box(s1, kx, 588, 1, 76, fill=LINE)
@@ -254,7 +257,7 @@ bw = pill(s1, 1530, 244, '2 DE 3 ACIMA DA META 3', size=16)
 CHX, CHY, CHW, CHH = 1130, 340, 690, 440
 cd = CategoryChartData()
 cd.categories = ['Aparelhos', 'Acessórios + cases', 'Pitzi / Seguro']
-cd.add_series('Até a Meta 3', (100.0, 100.0, 97.9), number_format='0.0"%"')
+cd.add_series('Até a Meta 3', (100.0, 100.0, 47.4), number_format='0.0"%"')
 cd.add_series('Acima da Meta 3', (13.5, 11.7, 0.0), number_format='0.0"%"')
 gf = s1.shapes.add_chart(XL_CHART_TYPE.COLUMN_STACKED, px(CHX), px(CHY), px(CHW), px(CHH), cd)
 gf.name = 'Gráfico atingimento Meta 3'
@@ -297,13 +300,16 @@ ml.name = 'Linha Meta 3 (100%)'
 ml.line.color.rgb = YEL
 ml.line.width = Pt(1.5)
 ml.line.dash_style = MSO_LINE_DASH_STYLE.DASH
-text(s1, CHX + CHW - 120, yv(100) + 6, 120, 22, 'META 3', size=16, color=YEL, bold=True, align='r', spacing=.1)
+text(s1, CHX + CHW - 120, yv(100) - 28, 120, 22, 'META 3', size=16, color=YEL, bold=True, align='r', spacing=.1)
 cats = [('Aparelhos', '113,5%', 113.5, 'R$ 342,2 mil', 'meta R$ 301,5 mil', WHITE, SOFTER),
         ('Acessórios + cases', '111,7%', 111.7, 'R$ 20,7 mil', 'meta R$ 18,5 mil', WHITE, SOFTER),
-        ('Pitzi / Seguro', '97,9%', 97.9, 'R$ 9,7 mil', 'faltaram R$ 206,44', SOFT, YEL)]
+        ('Pitzi / Seguro', '47,4%', 47.4, 'R$ 4,7 mil', 'faltaram R$ 5.223,21', SOFT, YEL)]
 for i, (nm, pct, v, real, meta, pc, mc) in enumerate(cats):
     cx = px0 + catw * (i + 0.5)
-    top = yv(max(v, 100)) if v >= 100 else yv(100)
+    top = yv(v)
+    if v < 100:
+        gx = cx - catw / (1 + 0.47) / 2
+        box(s1, gx, yv(100), catw / 1.47, yv(v) - yv(100), line=YEL, dash=MSO_LINE_DASH_STYLE.DASH, lw=1.25, name='Falta para a Meta 3')
     text(s1, cx - 120, top - 66, 240, 56, pct, size=46, bold=True, color=pc, align='c', anchor='b')
     text(s1, cx - 120, CHY + CHH + 14, 240, 30, nm, size=22, bold=True, align='c')
     text(s1, cx - 120, CHY + CHH + 44, 240, 24, real, size=17, color=SOFT, align='c')
@@ -346,7 +352,7 @@ def col_title(slide, x, w, sym, t, filled):
 
 col_title(s2, 100, 500, '✓', 'Conquistas', True)
 wins = [('113,5%', 'Meta 3 superada em Aparelhos'), ('111,7%', 'Meta 3 superada em Acessórios'),
-        ('R$ 363,4 mil', 'de faturamento total no mês'), ('5 de 5', 'quadro de vendedores completo')]
+        ('R$ 363,4 mil', 'de faturamento · ▲ 13,9% vs outubro'), ('5 de 5', 'quadro de vendedores completo')]
 for i, (b, t) in enumerate(wins):
     y = 372 + i * 106
     box(s2, 100, y + 18, 44, 44, fill=RGBColor(0x2A, 0x23, 0x08), line=YEL, shape=MSO_SHAPE.OVAL, lw=1.5)
@@ -360,9 +366,9 @@ col_title(s2, 660, 520, '↗', 'Oportunidades', False)
 # medidor Pitzi (rosca nativa)
 gd = CategoryChartData()
 gd.categories = ['Realizado', 'Falta para a Meta 3']
-gd.add_series('Pitzi', (97.9, 2.1))
+gd.add_series('Pitzi', (47.4, 52.6))
 gauge = s2.shapes.add_chart(XL_CHART_TYPE.DOUGHNUT, px(660), px(370), px(150), px(150), gd)
-gauge.name = 'Medidor Pitzi 97,9%'
+gauge.name = 'Medidor Pitzi 47,4%'
 gc = gauge.chart
 gc.has_legend = False
 gc.has_title = False
@@ -376,9 +382,9 @@ hole = gc._chartSpace.find('.//' + qn('c:holeSize'))
 if hole is not None:
     hole.set('val', '78')
 text(s2, 834, 376, 340, 30, 'Pitzi / Seguro', size=24, bold=True)
-text(s2, 834, 404, 340, 50, '97,9%', size=44, bold=True)
-text(s2, 834, 458, 340, 60, [[('A ', {}), ('2,1%', {'bold': True, 'color': YEL}), (' da Meta 3:', {})],
-                             [('faltaram ', {}), ('R$ 206,44', {'bold': True, 'color': YEL})]],
+text(s2, 834, 404, 340, 50, '47,4%', size=44, bold=True)
+text(s2, 834, 458, 340, 60, [[('Faltaram ', {}), ('R$ 5.223,21', {'bold': True, 'color': YEL}), (' para a Meta 3.', {})],
+                             [('▼ 72,8%', {'bold': True, 'color': DOWN}), (' vs out. · só ', {}), ('14 de 247', {'bold': True, 'color': WHITE}), (' com seguro', {})]],
      size=19, color=SOFT, line=1.1)
 hline(s2, 660, 542, 520, RGBColor(0x24, 0x24, 0x24), 1)
 text(s2, 660, 568, 520, 32, 'Venda agregada', size=24, bold=True)
@@ -388,9 +394,11 @@ text(s2, 660, 654, 260, 26, [('94,2%', {'bold': True, 'color': WHITE}), (' smart
 text(s2, 920, 654, 260, 26, [('5,7%', {'bold': True, 'color': YEL}), (' acessórios + cases', {})], size=18,
      color=SOFT, align='r')
 hline(s2, 660, 704, 520, RGBColor(0x24, 0x24, 0x24), 1)
-text(s2, 660, 728, 520, 32, 'Qualidade da venda', size=24, bold=True)
-chip(s2, 660, 772, 'Ticket médio R$ 1.471,58')
-chip(s2, 660, 822, 'Produtividade individual e coletiva')
+text(s2, 660, 728, 520, 32, 'Volume subiu, ticket caiu', size=24, bold=True)
+text(s2, 660, 772, 240, 50, '▲ 43,6%', size=42, bold=True, color=UP)
+text(s2, 660, 826, 240, 24, 'vendas vs outubro', size=17, color=SOFT)
+text(s2, 920, 772, 260, 50, '▼ 20,7%', size=42, bold=True, color=DOWN)
+text(s2, 920, 826, 260, 24, 'ticket médio · R$ 1.471,58', size=17, color=SOFT)
 
 col_title(s2, 1240, 580, '5', 'Contexto da equipe', False)
 box(s2, 1240, 388, 580, 44, fill=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08, name='Plataforma')
