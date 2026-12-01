@@ -351,7 +351,7 @@ col_title(s2, 100, 500, '▲', 'O que impulsionou', True)
 drivers = [('+43,6%', UP, 'mais vendas', ' que outubro', '247 vendas no mês'),
            ('54,8%', WHITE, 'pelo canal digital', '', 'Instagram + WhatsApp: 31,3%'),
            ('164', WHITE, 'clientes novos', '', 'de 199 clientes no mês'),
-           ('5 de 5', WHITE, 'quadro completo', '', 'e equilibrado')]
+           ('5 de 5', WHITE, 'vendedores bateram', '', 'a Meta 3')]
 for i, (b, bc, t1, t1b, t2) in enumerate(drivers):
     y = 352 + i * 83
     text(s2, 100, y + 14, 190, 54, b, size=44, bold=True, color=bc, anchor='m')
@@ -394,7 +394,7 @@ text(s2, 660, 750, 260, 26, [('94,2%', {'bold': True, 'color': WHITE}), (' smart
 text(s2, 920, 750, 260, 26, [('5,7%', {'bold': True, 'color': YEL}), (' acessórios + cases', {})], size=18,
      color=SOFT, align='r')
 
-col_title(s2, 1240, 580, '5', 'Contexto da equipe', False)
+col_title(s2, 1240, 580, '5', 'Equipe · 5 de 5 na Meta 3', False)
 box(s2, 1240, 388, 580, 44, fill=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08, name='Plataforma')
 text(s2, 1240, 388, 580, 44, 'R$ 363,4 mil · resultado da loja', size=24, bold=True, color=BG, align='c',
      anchor='m')
@@ -425,10 +425,9 @@ for i, (nm, v) in enumerate(team):
     cx = 1240 + pw2 * (i + 0.5)
     text(s2, cx - 70, 756, 140, 28, nm, size=19, bold=True, align='c')
     text(s2, cx - 70, 784, 140, 24, f'{v / 1000:.1f} mil'.replace('.', ','), size=17, color=SOFT, align='c')
-text(s2, 1240 + pw2 * 0.5 - 70, 812, 140, 22, 'nova na equipe', size=15, bold=True, color=YEL, align='c')
-text(s2, 1240 + pw2 * 1.5 - 70, 812, 140, 22, 'férias em out.', size=15, bold=True, color=YEL, align='c')
-text(s2, 1240, 846, 580, 50, [('Entre o maior e o menor resultado: ', {}), ('só 4,3%', {'bold': True, 'color': WHITE}),
-                              ('. Fotografia de novembro, não comparativo de evolução.', {})], size=18, color=SOFT)
+for i in range(5):
+    text(s2, 1240 + pw2 * (i + 0.5) - 70, 812, 140, 22, '✓ Meta 3', size=16, bold=True, color=YEL, align='c')
+text(s2, 1240, 848, 580, 34, 'Todos os 5 vendedores bateram a Meta 3.', size=22, bold=True)
 
 message(s2, 922, [('Resultado se lê com números ', {'bold': True}),
                               ('e com pessoas. ', {'bold': True, 'color': YEL}),
@@ -436,8 +435,7 @@ message(s2, 922, [('Resultado se lê com números ', {'bold': True}),
                                {'color': SOFT})])
 source(s2, 'Fonte: PDV Nalu, 01–30/11/2026 · comparativos da loja vs 01–30/10/2026')
 notes(s2, ['Volume: +43,6% em vendas, com 164 clientes novos e 54,8% pelo canal digital (Instagram + WhatsApp lideram).',
-           'Equipe completa e equilibrada: 4,3% entre o maior e o menor resultado.',
-           'Contexto: Gabriela é nova e Felipe estava de férias em outubro. O ranking é fotografia de novembro.',
+           'Equipe completa: todos os 5 vendedores bateram a Meta 3.',
            'Abaixo do esperado: seguro (14 de 247 vendas), ticket (−20,7%) e venda agregada (5,7%).'])
 
 # ================================================================ SLIDE 3
@@ -449,70 +447,56 @@ text(s3, 1248, 150, 560, 24, 'OBJETIVO COMERCIAL DE DEZEMBRO', size=16, bold=Tru
 text(s3, 1248, 178, 400, 50, 'R$ ______________', size=40, bold=True, name='Meta dezembro (preencher)')
 text(s3, 1560, 204, 236, 24, 'a definir pelo gerente', size=17, color=SOFTER, bold=True, align='r')
 
-X0, X1, PY = 700, 1820, 290
-step = (X1 - X0) / 30
-
-
-def dx(d):
-    return X0 + (d - 1) * step
-
-
-for d in (1, 7, 14, 21, 25, 28, 31):
-    t = '25 · NATAL' if d == 25 else f'{d}/12'
-    text(s3, dx(d) - 60, PY - 10, 120, 22, t, size=16, bold=True, color=YEL if d == 25 else SOFTER, align='c')
-box(s3, dx(25) - 16, PY + 18, 32, 672, fill=RGBColor(0x2A, 0x23, 0x08), shape=MSO_SHAPE.ROUNDED_RECTANGLE,
-    radius=0.5, name='Natal (faixa)')
-box(s3, dx(25) - 1.5, PY + 18, 3, 672, fill=YEL, name='Natal (linha)')
-
-lanes = [
-    ('01', 'DIÁRIA', True, 'Performance comercial',
-     ['Elevar ticket médio e venda agregada', 'Mais acessórios, seguros e serviços',
-      'Acompanhar conversão e produtividade'],
-     ['Faturamento', 'Ticket médio', 'Acessórios por venda', 'Atingimento Pitzi'], 'daily',
-     [('ticket ', {}), ('R$ 1.471,58', {'bold': True, 'color': WHITE}), (' · seguro em ', {}), ('14 de 247', {'bold': True, 'color': WHITE}), (' vendas · acessórios ', {}), ('5,7%', {'bold': True, 'color': WHITE})]),
-    ('02', 'FEEDBACK SEMANAL', False, 'Desenvolvimento da equipe',
-     ['Objetivos individuais, acompanhados no dia a dia', 'Feedback individual e pontos de melhoria',
-      'Boas práticas de abordagem e fechamento'],
-     ['Atingimento individual', 'Produtividade', 'Ticket médio', 'Venda agregada'], 'weekly',
-     [('5 de 5', {'bold': True, 'color': WHITE}), (' vendedores · ', {}), ('4,3%', {'bold': True, 'color': WHITE}), (' entre o maior e o menor resultado', {})]),
-    ('03', 'DIÁRIA', True, 'Operação de Natal',
-     ['Campanhas e divulgação nas redes sociais', 'Escala ajustada aos picos de fluxo',
-      'Estoque e disponibilidade sob controle'],
-     ['Faturamento diário', 'Evolução da meta', 'Disponibilidade', 'Produtividade'], 'daily',
-     [('R$ 12,1 mil', {'bold': True, 'color': WHITE}), ('/dia · pico: ', {}), ('sexta, 10h', {'bold': True, 'color': WHITE}), (' · dia mais forte: ', {}), ('segunda', {'bold': True, 'color': WHITE})]),
+cards = [
+    ('01', '● DIÁRIA', True, 'Performance comercial',
+     ['Elevar ticket médio e venda agregada', 'Mais acessórios, seguros e serviços', 'Acompanhar conversão e produtividade'],
+     ['Faturamento', 'Ticket médio', 'Acessórios por venda', 'Atingimento Pitzi'],
+     [('R$ 1.471,58', 'ticket médio'), ('14 de 247', 'vendas com seguro')]),
+    ('02', '◆ FEEDBACK SEMANAL', False, 'Desenvolvimento da equipe',
+     ['Objetivos individuais acompanhados no dia a dia', 'Feedback individual e pontos de melhoria', 'Boas práticas de abordagem e fechamento'],
+     ['Atingimento individual', 'Produtividade', 'Ticket médio', 'Venda agregada'],
+     [('5 de 5', 'vendedores na Meta 3')]),
+    ('03', '● DIÁRIA', True, 'Operação de Natal',
+     ['Campanhas e divulgação nas redes sociais', 'Escala ajustada aos picos de movimento', 'Estoque e disponibilidade sob controle'],
+     ['Faturamento diário', 'Evolução da meta', 'Disponibilidade', 'Produtividade'],
+     [('R$ 12,1 mil', 'faturamento por dia'), ('Sexta, 10h', 'horário de pico')]),
 ]
-for li, (num, freq, filled, name, acts, kpis, kind, base_runs) in enumerate(lanes):
-    top = PY + 40 + li * 225
-    text(s3, 100, top, 40, 30, num, size=20, bold=True, color=YEL, anchor='m', spacing=.1)
-    pill(s3, 146, top, ('● ' if filled else '◆ ') + freq, filled=filled)
-    text(s3, 100, top + 36, 560, 44, name, size=34, bold=True, spacing=-.02)
-    text(s3, 100, top + 88, 560, 90, [[('–  ', {'color': YEL, 'bold': True}), (a, {})] for a in acts],
-         size=19, color=SOFT, line=1.15)
-    ky = top
-    text(s3, 700, ky, 140, 38, 'INDICADORES', size=14, bold=True, color=SOFT, spacing=.15, anchor='m')
-    cx = 844
+CW, CG, CY, CH = (1720 - 60) / 3, 30, 288, 690
+for ci, (num, freq, filled, name, acts, kpis, starts) in enumerate(cards):
+    x = 100 + ci * (CW + CG)
+    box(s3, x, CY, CW, CH, fill=CARD, line=RGBColor(0x23, 0x23, 0x23), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.03, lw=1, name=f'Cartão {num}')
+    box(s3, x + 14, CY, CW - 28, 4, fill=RGBColor(0x6B, 0x57, 0x10))
+    ix, iw = x + 32, CW - 64
+    text(s3, ix, CY + 30, 80, 30, num, size=22, bold=True, color=YEL, anchor='m', spacing=.1)
+    pw_ = len(freq) * 14 * 0.72 + 30
+    pill(s3, x + CW - 32 - pw_, CY + 30, freq, filled=filled)
+    text(s3, ix, CY + 74, iw, 44, name, size=36, bold=True, spacing=-.02)
+    text(s3, ix, CY + 144, iw, 20, 'O QUE VOU FAZER', size=14, bold=True, color=SOFT, spacing=.2)
+    text(s3, ix, CY + 172, iw, 100, [[('–  ', {'color': YEL, 'bold': True}), (a, {})] for a in acts], size=20, color=SOFT, line=1.15)
+    text(s3, ix, CY + 300, iw, 20, 'COMO VOU MEDIR', size=14, bold=True, color=SOFT, spacing=.2)
+    cx_, cy_ = ix, CY + 328
     for k in kpis:
-        cx += chip(s3, cx, ky, k) + 10
-    text(s3, 700, ky + 54, 190, 26, 'PONTO DE PARTIDA', size=14, bold=True, color=YEL, spacing=.15, anchor='m')
-    text(s3, 898, ky + 54, 900, 26, base_runs, size=18, color=SOFT, anchor='m')
-    ty = top + 130
-    hline(s3, X0, ty - 1, X1 - X0, LINE, 2)
-    if kind == 'daily':
-        for d in range(1, 32):
-            box(s3, dx(d) - 2.5, ty - 8, 5, 16, fill=YEL if d == 25 else BAR,
-                shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.4)
-    else:
-        for d in (7, 14, 21, 28):
-            box(s3, dx(d) - 5, ty - 13, 10, 26, fill=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.3)
-            text(s3, dx(d) - 50, ty + 22, 100, 22, 'feedback', size=14, bold=True, color=SOFT, align='c')
+        w_ = len(k) * 16 * 0.56 + 26
+        if cx_ + w_ > ix + iw:
+            cx_, cy_ = ix, cy_ + 46
+        chip(s3, cx_, cy_, k, size=16, w=w_)
+        cx_ += w_ + 8
+    hline(s3, ix, CY + 530, iw, LINE, 1)
+    text(s3, ix, CY + 548, iw, 20, 'PONTO DE PARTIDA · NOVEMBRO', size=14, bold=True, color=YEL, spacing=.2)
+    sx = ix
+    for big, small in starts:
+        bw_ = max(len(big) * 40 * 0.6, len(small) * 17 * 0.55)
+        text(s3, sx, CY + 576, bw_ + 20, 50, big, size=40, bold=True)
+        text(s3, sx, CY + 628, bw_ + 40, 24, small, size=17, color=SOFT)
+        sx += bw_ + 40
 
 text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('gerente da unidade', {'bold': True, 'color': WHITE}),
                                (' · Equipe completa: ', {}), ('5 vendedores', {'bold': True, 'color': WHITE})],
      size=18, color=SOFT)
-source(s3, 'Pontos de partida: PDV Nalu, 01–30/11/2026')
-notes(s3, ['Três frentes para o pico do Natal, cada uma com indicador e ritmo de revisão.',
+source(s3, 'Pontos de partida: PDV Nalu, 01–30/11/2026 · Meta 3 dos vendedores: informada pelo gerente')
+notes(s3, ['Três frentes para o pico do Natal: o que vou fazer, como vou medir e com que frequência.',
            'Performance (diária): subir ticket, acessórios e seguro a partir de R$ 1.471,58 e 14 de 247 vendas.',
-           'Equipe (feedback semanal): objetivos individuais e boas práticas de fechamento.',
+           'Equipe (feedback semanal): manter os 5 de 5 na Meta 3 com objetivos individuais e boas práticas.',
            'Natal (diária): redes sociais, escala no pico (sexta 10h) e estoque sem ruptura.',
            'Fechar com o objetivo de dezembro: R$ ______.'])
 

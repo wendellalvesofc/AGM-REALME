@@ -15,18 +15,17 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 
 ## Slide 2 · Por que entreguei?
 - Volume: **+43,6% em vendas**, com **164 clientes novos** e **54,8% pelo canal digital** (Instagram + WhatsApp lideram com 31,3%).
-- Equipe completa e equilibrada: **4,3%** entre o maior e o menor resultado.
-- Contexto: **Gabriela é nova** e **Felipe estava de férias em outubro**. O ranking é fotografia de novembro.
+- Equipe completa: **todos os 5 vendedores bateram a Meta 3**.
 - Abaixo do esperado: **seguro** (14 de 247 vendas), **ticket** (−20,7%) e **venda agregada** (5,7%).
 
 ## Slide 3 · Como vou evoluir?
-- Três frentes para o pico do Natal, cada uma com indicador e ritmo de revisão.
+- Três frentes para o pico do Natal: o que vou fazer, como vou medir e com que frequência.
 - **Performance (diária):** subir ticket, acessórios e seguro a partir de R$ 1.471,58 e 14 de 247 vendas.
-- **Equipe (feedback semanal):** objetivos individuais e boas práticas de fechamento.
+- **Equipe (feedback semanal):** manter os 5 de 5 na Meta 3 com objetivos individuais e boas práticas.
 - **Natal (diária):** redes sociais, escala no pico (sexta 10h) e estoque sem ruptura.
 - Fechar com o objetivo de dezembro: **R$ ______**.
 
 ## Perguntas prováveis da regional
 - **Por que o Pitzi ficou tão abaixo?** Só 14 de 247 vendas levaram seguro (5,7%), e serviços caíram 72,8% sobre outubro. A oferta de seguro entra no acompanhamento diário de dezembro.
 - **Por que o ticket caiu?** Vendemos mais aparelhos de menor valor (+43,6% em vendas). Venda agregada (acessórios e seguro) é a alavanca para recuperar.
-- **E os vendedores que caíram contra outubro?** A comparação individual não é justa este mês: Gabriela é nova e Felipe estava de férias em outubro. Em novembro, a diferença entre o maior e o menor resultado foi de só 4,3%.
+- **E os vendedores que caíram contra outubro?** A comparação individual não é justa este mês: Gabriela é nova e Felipe estava de férias em outubro. Em novembro, todos os 5 bateram a Meta 3.
