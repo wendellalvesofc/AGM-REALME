@@ -412,7 +412,7 @@ box(s3, 1220, 128, 600, 118, line=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius
     dash=MSO_LINE_DASH_STYLE.DASH, lw=1.5, name='Objetivo dezembro')
 text(s3, 1248, 150, 560, 24, 'META DESAFIO DE DEZEMBRO', size=16, bold=True, color=YEL, spacing=.2)
 text(s3, 1248, 178, 230, 56, 'R$ 400 mil', size=40, bold=True, anchor='m', name='Meta dezembro')
-text(s3, 1494, 178, 310, 56, [[('+10% vs nov · R$ 12,9 mil/dia', {})], [('piso histórico: R$ 372,8 mil', {})]], size=17, bold=True, color=SOFT, anchor='m', line=1.05)
+text(s3, 1494, 178, 310, 56, [[('+10% vs novembro', {})], [('R$ 12,9 mil por dia', {})]], size=17, bold=True, color=SOFT, anchor='m', line=1.05)
 
 cards = [
     ('01', '● DIÁRIA', True, 'Performance comercial',
@@ -460,13 +460,13 @@ text(s3, 1000, 804, 800, 150, [[('→  ', {'bold': True, 'color': YEL}), (k, {'b
     ('PayJoy e PayMobi: ', 'acessório no boleto, seguro no cartão'),
     ('Cliente com pouco limite: ', 'ofereça o seguro de Tela')]], size=20, color=SOFT, line=1.3)
 text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('Gerente Carapicuíba', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
-source(s3, 'Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: ≈ 30 no mês para a Meta 3, pelo ticket médio de novembro')
+source(s3, 'Seguro: ≈ 30 no mês para a Meta 3, pelo ticket médio de novembro')
 notes(s3, ['Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
            'Como: em toda venda, ofereça acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Cliente com pouco limite: seguro de Tela.',
            'Performance (diária): acessório e seguro em toda venda, ticket médio e correção de desvios no mesmo dia.',
            'Equipe (feedback semanal): objetivo individual e simulação de vendas uma vez por semana, no horário de menor movimento: um faz o cliente, o outro pratica a oferta de acessório e seguro.',
            'Natal (diária): provas sociais, reativação da base no WhatsApp, escala planejada para os picos (sexta à noite e sábado) e gestão da ruptura: pedir os mais vendidos antes de acabar.',
-           'Meta desafio de dezembro: R$ 400 mil (+10% sobre novembro, R$ 12,9 mil por dia). Em 2025, dezembro vendeu 2,6% mais que novembro: o piso é R$ 372,8 mil.'])
+           'Meta desafio de dezembro: R$ 400 mil (+10% sobre novembro, R$ 12,9 mil por dia). Se perguntarem: em 2025, dezembro vendeu 2,6% mais que novembro, então dezembro não costuma cair.'])
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
 prs.save(OUT)

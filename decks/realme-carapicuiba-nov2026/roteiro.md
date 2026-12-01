@@ -27,7 +27,7 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 - **Performance (diária):** acessório e seguro em toda venda, ticket médio e correção de desvios no mesmo dia.
 - **Equipe (feedback semanal):** objetivo individual e simulação de vendas uma vez por semana, no horário de menor movimento: um faz o cliente, o outro pratica a oferta de acessório e seguro.
 - **Natal (diária):** provas sociais, reativação da base no WhatsApp, escala planejada para os picos (sexta à noite e sábado) e gestão da ruptura: pedir os mais vendidos antes de acabar.
-- **Meta desafio de dezembro: R$ 400 mil** (+10% sobre novembro, R$ 12,9 mil por dia). Em 2025, dezembro vendeu 2,6% mais que novembro: o piso é R$ 372,8 mil.
+- **Meta desafio de dezembro: R$ 400 mil** (+10% sobre novembro, R$ 12,9 mil por dia). Se perguntarem: em 2025, dezembro vendeu 2,6% mais que novembro, então dezembro não costuma cair.
 
 ## Perguntas prováveis da regional
 - **Por que o Pitzi ficou tão abaixo?** O seguro deixou de ser mensal: agora é anual e consome o limite do cartão. Só a UME deixa financiar junto, e aí o acessório não entra no mesmo boleto. Em dezembro: 1 seguro por dia, sem sacrificar o acessório. Na financeira o boleto fica com o acessório; o seguro vai para quem paga no cartão ou PIX.
