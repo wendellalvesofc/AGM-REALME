@@ -184,7 +184,8 @@ def source(slide, t):
 
 
 def notes(slide, lines):
-    slide.notes_slide.notes_text_frame.text = '\n'.join('• ' + l for l in lines)
+    # roteiro fica só no roteiro.md (não vai para o arquivo compartilhado)
+    return
 
 
 def message(slide, y, runs):

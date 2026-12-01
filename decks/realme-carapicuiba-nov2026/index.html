@@ -299,12 +299,6 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .bar-ui .dots button{width:28px;min-width:0;height:8px;padding:0;border-radius:4px;background:#3a3a3a}
 .bar-ui .dots button.on{background:#ffc915}
 .bar-ui .on-tog{color:#0a0a0a;background:#ffc915}
-.notes{position:fixed;left:50%;bottom:calc(72px + env(safe-area-inset-bottom));-webkit-transform:translateX(-50%);transform:translateX(-50%);width:min(880px,94vw);max-height:42vh;overflow:auto;padding:18px 22px;border-radius:16px;background:rgba(14,14,14,.94);border:1px solid #2f2f2f;z-index:21;font:400 16px/1.5 'Inter',-apple-system,sans-serif;color:#e8e8e8;display:none}
-.notes.open{display:block}
-.notes h4{font:800 12px/1 'Inter',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#ffc915;margin-bottom:10px}
-.notes ul{margin:0;padding-left:18px}
-.notes li{margin:4px 0}
-.notes b{color:#fff}
 .hint{position:fixed;top:calc(14px + env(safe-area-inset-top));left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);font:500 13px/1.3 'Inter',-apple-system,sans-serif;color:#bbb;background:rgba(20,20,20,.9);border:1px solid #2a2a2a;padding:9px 14px;border-radius:30px;z-index:22;transition:opacity .6s;white-space:nowrap;pointer-events:none}
 .hint.off{opacity:0}
 .rotate{position:fixed;top:calc(14px + env(safe-area-inset-top));left:50%;-webkit-transform:translateX(-50%);transform:translateX(-50%);font:600 14px/1.3 'Inter',-apple-system,sans-serif;color:#0a0a0a;background:#ffc915;padding:10px 16px;border-radius:30px;z-index:23;display:none;white-space:nowrap}
@@ -320,7 +314,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
   .js,.js body{height:auto;overflow:visible;display:block}
   .js .viewport{transform:none!important;height:auto}
   .js .slide{position:relative;opacity:1;visibility:visible;page-break-after:always}
-  .ui,.hint,.rotate,.notes{display:none!important}
+  .ui,.hint,.rotate{display:none!important}
 }
 </style>
 </head>
@@ -490,11 +484,9 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
     <button id="bPrev" aria-label="Slide anterior">◀</button>
     <div class="dots" id="dots"></div>
     <button id="bNext" aria-label="Próximo slide">▶</button>
-    <button id="bNotes" aria-label="Roteiro">Roteiro</button>
     <button id="bFull" aria-label="Tela cheia">Tela cheia</button>
   </div>
-  <div class="notes" id="notes"></div>
-  <div class="hint" id="hint">← → ou toque para navegar · N roteiro · F tela cheia · R repetir</div>
+  <div class="hint" id="hint">← → ou toque para navegar · F tela cheia · R repetir</div>
   <div class="rotate">Gire o celular para apresentar ↻</div>
 </div>
 
@@ -502,29 +494,6 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 (function(){
   var doc=document, root=doc.documentElement;
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* ---------- Roteiro do apresentador ---------- */
-  var NOTES=[
-    ['O que entreguei?',[
-      'Novembro fechou em <b>R$ 363,5 mil</b>: <b>+13,9% sobre outubro</b> e <b>+18,9% sobre novembro do ano passado</b>.',
-      'Ficamos em <b>88,7% da meta desafio de R$ 410 mil</b>: o recorde não veio, mas o salto sobre 2025 foi real.',
-      'Superamos a <b>Meta 3</b> em <b>Aparelhos (113,5%)</b> e <b>Acessórios (111,7%)</b>: 2 das 3 categorias.',
-      '<b>Pitzi ficou em 47,4%</b>: é o ponto fraco do mês e é prioridade em dezembro.',
-      'O crescimento veio do <b>volume</b>: 247 vendas, +43,6%. O ticket caiu 20,7% e a margem 1,5 p.p.']],
-    ['Por que entreguei?',[
-      'O crescimento veio de <b>gestão</b>: PayMobi, nossa financeira própria, foi de 10 para 42 vendas (+333%).',
-      '<b>Redes sociais</b>: o digital cresceu 31,5% e já é 54,8% do faturamento. <b>Indicações</b>: +18,3%.',
-      'Acompanhamento diário e feedback individual: <b>todos os 5 vendedores bateram a Meta 3</b>.',
-      'O que travou foi o <b>seguro</b> (−72,8%): virou anual e consome o limite do cartão; só a UME financia junto.',
-      'Não executei a reativação da base no WhatsApp nem as provas sociais. Entram em dezembro.']],
-    ['Como vou evoluir?',[
-      '<b>Foco nº 1 é o seguro:</b> 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-      '<b>Como:</b> em toda venda, ofereça acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Cliente com pouco limite: seguro de Tela.',
-      '<b>Performance (diária):</b> acessório e seguro em toda venda, ticket médio e correção de desvios no mesmo dia.',
-      '<b>Equipe (feedback semanal):</b> objetivo individual e simulação de vendas uma vez por semana, no horário de menor movimento: um faz o cliente, o outro pratica a oferta de acessório e seguro.',
-      '<b>Natal (diária):</b> provas sociais, reativação da base no WhatsApp, escala planejada para os picos (sexta à noite e sábado) e gestão da ruptura: pedir os mais vendidos antes de acabar.',
-      '<b>Meta desafio de dezembro: R$ 400 mil</b> (+10% sobre novembro, R$ 12,9 mil por dia). Se perguntarem: em 2025, dezembro vendeu 2,6% mais que novembro, então dezembro não costuma cair.']]
-  ];
 
   /* ---------- Odômetro do faturamento ---------- */
   var odo=doc.getElementById('odo'), txt='363.480,75', idx=0;
@@ -554,9 +523,8 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 
   /* ---------- Navegação ---------- */
   var slides=[].slice.call(doc.querySelectorAll('.slide')), cur=0;
-  var dots=doc.getElementById('dots'), notes=doc.getElementById('notes');
+  var dots=doc.getElementById('dots');
   slides.forEach(function(_,k){var b=doc.createElement('button');b.setAttribute('aria-label','Slide '+(k+1));b.addEventListener('click',function(e){e.stopPropagation();go(k)});dots.appendChild(b);});
-  function renderNotes(){var n=NOTES[cur];notes.innerHTML='<h4>Roteiro · '+(cur+1)+'/3 · '+n[0]+'</h4><ul><li>'+n[1].join('</li><li>')+'</li></ul>';}
   function go(k,force){
     k=Math.max(0,Math.min(slides.length-1,k));
     if(k===cur&&!force&&slides[k].className.indexOf('is-active')>=0)return;
@@ -564,11 +532,9 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
     void slides[k].offsetWidth;
     slides[k].classList.add('is-active');cur=k;
     [].forEach.call(dots.children,function(b,j){b.className=j===k?'on':''});
-    renderNotes();
     try{history.replaceState(null,'','#'+(k+1))}catch(e){}
   }
   function replay(){var k=cur;slides[k].classList.remove('is-active');void slides[k].offsetWidth;go(k,true);}
-  function toggleNotes(){notes.classList.toggle('open');doc.getElementById('bNotes').className=notes.classList.contains('open')?'on-tog':'';}
   var fsEl=root, canFs=!!(fsEl.requestFullscreen||fsEl.webkitRequestFullscreen);
   function toggleFull(){
     var on=doc.fullscreenElement||doc.webkitFullscreenElement;
@@ -583,9 +549,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 
   doc.getElementById('bPrev').addEventListener('click',function(e){e.stopPropagation();go(cur-1)});
   doc.getElementById('bNext').addEventListener('click',function(e){e.stopPropagation();go(cur+1)});
-  doc.getElementById('bNotes').addEventListener('click',function(e){e.stopPropagation();toggleNotes()});
   doc.getElementById('bFull').addEventListener('click',function(e){e.stopPropagation();toggleFull()});
-  notes.addEventListener('click',function(e){e.stopPropagation()});
 
   window.addEventListener('keydown',function(e){
     var k=e.key;
@@ -593,7 +557,6 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
     else if(k==='ArrowLeft'||k==='PageUp'||k==='Backspace'||k==='ArrowUp'){e.preventDefault();go(cur-1)}
     else if(k==='Home')go(0);else if(k==='End')go(slides.length-1);
     else if(k==='r'||k==='R')replay();
-    else if(k==='n'||k==='N')toggleNotes();
     else if(k==='f'||k==='F')toggleFull();
     else if(k>='1'&&k<='3')go(+k-1);
   });
@@ -610,7 +573,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
   var lastTouch=0;
   doc.addEventListener('click',function(e){
     if(Date.now()-lastTouch<400||zoomed())return;
-    if(e.target.closest&&e.target.closest('.bar-ui,.notes'))return;
+    if(e.target.closest&&e.target.closest('.bar-ui'))return;
     showUi();
     if(e.clientX<window.innerWidth*0.3)go(cur-1);else go(cur+1);
   });

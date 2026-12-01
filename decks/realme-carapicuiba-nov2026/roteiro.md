@@ -1,39 +1,98 @@
-# Roteiro — realme Carapicuíba · Novembro 2026
+# Roteiro de estudo — realme Carapicuíba · Novembro 2026
 
-Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
+> Só para você estudar. Não aparece em nenhum slide, nem no link, nem no PowerPoint.
 
-## Como apresentar
-- **Computador (Mac, MacBook, Windows):** abra `index.html` no Chrome ou Safari. `F` tela cheia · `→`/`←` (ou passador de slides) navega · `N` mostra/esconde este roteiro · `R` repete a animação · `1` `2` `3` vai direto ao slide.
-- **Celular ou tablet:** deite o aparelho. Toque à direita para avançar, à esquerda para voltar, ou deslize. A barra de controle aparece ao tocar (botão **Roteiro**). A tela fica acesa sozinha durante a apresentação (Chrome no Android e Safari no iPhone recentes).
-- **Plano B:** o PDF em `mira/entregas/` abre em qualquer aparelho; o PPTX tem o roteiro nas anotações do apresentador.
+**Tempo:** 4 a 5 minutos, mais ou menos 1 minuto e meio por slide.
+**Dica:** não leia os números. Eles estão na tela. Fale o que eles significam.
+
+---
 
 ## Slide 1 · O que entreguei?
-- Novembro fechou em **R$ 363,5 mil**: **+13,9% sobre outubro** e **+18,9% sobre novembro do ano passado**.
-- Ficamos em **88,7% da meta desafio de R$ 410 mil**: o recorde não veio, mas o salto sobre 2025 foi real.
-- Superamos a **Meta 3** em **Aparelhos (113,5%)** e **Acessórios (111,7%)**: 2 das 3 categorias.
-- **Pitzi ficou em 47,4%**: é o ponto fraco do mês e é prioridade em dezembro.
-- O crescimento veio do **volume**: 247 vendas, +43,6%. O ticket caiu 20,7% e a margem 1,5 p.p. Para dezembro, as alavancas são ticket e seguro.
+
+**Fale assim:**
+
+> "Novembro fechou em **363 mil e meio**. Crescemos **quase 14% sobre outubro** e **quase 19% sobre novembro do ano passado**.
+>
+> Batemos a **Meta 3 em aparelhos e em acessórios**. O ponto fraco foi o **seguro**, que ficou em 47%.
+>
+> A meta desafio era 410 mil e chegamos a 88,7%. O recorde não veio, mas o salto sobre o ano passado foi real.
+>
+> Crescemos pelo **volume**: 247 vendas, 43% a mais. Só que cada venda saiu menor, o ticket caiu 20%. Por isso, para dezembro, as alavancas são **ticket médio e seguro**."
+
+**Números para ter na cabeça:**
+- Faturamento: R$ 363.480,75 (+13,9% vs out · +18,9% vs nov/25)
+- Aparelhos 113,5% · Acessórios 111,7% · Pitzi 47,4% da Meta 3
+- Vendas 247 (+43,6%) · Ticket R$ 1.471,58 (−20,7%)
+- Margem 46,8% (−1,5 p.p.) · Lucro bruto R$ 169,9 mil (+10,3%)
+
+---
 
 ## Slide 2 · Por que entreguei?
-- O crescimento veio de **gestão**: PayMobi, nossa financeira própria, foi de 10 para 42 vendas (+333%).
-- **Redes sociais**: o digital cresceu 31,5% e já é 54,8% do faturamento. **Indicações**: +18,3%.
-- Acompanhamento diário e feedback individual: **todos os 5 vendedores bateram a Meta 3**.
-- O que travou foi o **seguro** (−72,8%): virou anual e consome o limite do cartão; só a UME financia junto.
-- Não executei a reativação da base no WhatsApp nem as provas sociais. Entram em dezembro.
+
+**Fale assim:**
+
+> "O resultado veio de **ações de gestão**.
+>
+> **PayMobi**, nossa financeira própria: saímos de 10 para 42 vendas.
+> **Redes sociais**: o digital cresceu 31% e já é mais da metade do faturamento.
+> **Indicações**: cresceram 18%, e o WhatsApp trouxe mais 5 vendas por indicação.
+> **Equipe**: com acompanhamento diário e feedback individual, **os 5 vendedores bateram a Meta 3**.
+>
+> O que travou foi o **seguro**, que caiu 72,8%. A regra mudou: antes o cliente pagava por mês, sem usar o limite do cartão. Agora é anual e consome o limite. E só a UME financia o seguro junto, mas aí o acessório não entra no mesmo boleto.
+>
+> E sendo transparente: **duas ações eu não executei**, a reativação da base pelo WhatsApp e as provas sociais. As duas entram no plano de dezembro."
+
+---
 
 ## Slide 3 · Como vou evoluir?
-- **Foco nº 1 é o seguro:** 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).
-- **Como:** em toda venda, ofereça acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Cliente com pouco limite: seguro de Tela.
-- **Performance (diária):** acessório e seguro em toda venda, ticket médio e correção de desvios no mesmo dia.
-- **Equipe (feedback semanal):** objetivo individual e simulação de vendas uma vez por semana, no horário de menor movimento: um faz o cliente, o outro pratica a oferta de acessório e seguro.
-- **Natal (diária):** provas sociais, reativação da base no WhatsApp, escala planejada para os picos (sexta à noite e sábado) e gestão da ruptura: pedir os mais vendidos antes de acabar.
-- **Meta desafio de dezembro: R$ 400 mil** (+10% sobre novembro, R$ 12,9 mil por dia). Se perguntarem: em 2025, dezembro vendeu 2,6% mais que novembro, então dezembro não costuma cair.
 
-## Perguntas prováveis da regional
-- **Por que o Pitzi ficou tão abaixo?** O seguro deixou de ser mensal: agora é anual e consome o limite do cartão. Só a UME deixa financiar junto, e aí o acessório não entra no mesmo boleto. Em dezembro: 1 seguro por dia, sem sacrificar o acessório. Na financeira o boleto fica com o acessório; o seguro vai para quem paga no cartão ou PIX.
-- **Por que o ticket caiu?** Vendemos mais aparelhos de menor valor (+43,6% em vendas). Venda agregada (acessórios e seguro) é a alavanca para recuperar.
-- **E os vendedores que caíram contra outubro?** A comparação individual não é justa este mês: Gabriela é nova e Felipe estava de férias em outubro. Em novembro, todos os 5 bateram a Meta 3.
-- **A venda de quem entra pela porta caiu?** Sim, Fachada −43,5%. O cliente migrou para o digital: o digital cresceu 31,5% e já é 54,8% do faturamento.
-- **O custo de adquirência caiu de 4,0% para 1,7%. Foi mérito?** Não: a queda vem quase toda da taxa do Pitzi, que caiu junto com as vendas de seguro. Sem o Pitzi, o custo ficou estável.
-- **Qual é o pico da loja?** Pelo meu acompanhamento: sexta depois das 18h e sábado das 11h às 21h. (O relatório do sistema aponta sexta 10h, mas ele registra a hora em que a venda é finalizada no PDV, não o movimento da loja.)
-- **Por que 400 e não 410 mil?** É uma meta desafio que a equipe enxerga como alcançável: R$ 800 a mais por dia do que fizemos em novembro, e 10% acima do mês da Black Friday.
+**Fale assim:**
+
+> "Meu **foco número 1 é o seguro**. Um seguro por dia leva o Pitzi à Meta 3. São uns 30 no mês, e em novembro foram 14.
+>
+> **Como vou vender:** em toda venda ofereço acessório e seguro, e encaixo cada um onde o pagamento permite.
+> Na **UME**, o seguro vai no boleto e o acessório no cartão ou PIX.
+> Na **PayJoy e na PayMobi**, o acessório vai no boleto e o seguro no cartão.
+> Cliente com **pouco limite**: ofereço o seguro de Tela.
+>
+> Além disso, três frentes:
+> **Performance, todo dia:** acessório e seguro em toda venda, ticket médio e correção de desvio no mesmo dia.
+> **Equipe, toda semana:** objetivo individual, feedback e **simulação de vendas** no horário de menor movimento, um faz o cliente e o outro pratica a oferta.
+> **Natal, todo dia:** provas sociais, reativar a base pelo WhatsApp, escala planejada para os picos e gestão da ruptura, pedindo os mais vendidos antes de acabar.
+>
+> A **meta desafio de dezembro é 400 mil**: 10% acima de novembro, uns 12,9 mil por dia."
+
+---
+
+## Se perguntarem
+
+**"Por que o seguro caiu tanto?"**
+> "A regra mudou. O seguro deixou de ser mensal: agora é anual e consome o limite do cartão. E só a UME financia junto. Por isso montei a oferta por forma de pagamento: em cada venda o seguro entra onde cabe."
+
+**"Por que o ticket caiu?"**
+> "Vendemos muito mais, 43% a mais, mas cada venda saiu menor, principalmente com menos seguro junto. Por isso o plano é vender completo: aparelho, acessório e seguro."
+
+**"E os vendedores que caíram em relação a outubro?"**
+> "Este mês a comparação individual não é justa: a Gabriela é nova e o Felipe estava de férias em outubro. O que importa é que em novembro os 5 bateram a Meta 3."
+
+**"A venda de quem entra pela porta caiu?"**
+> "Caiu, mas o cliente migrou para o digital. O digital cresceu 31% e já é mais da metade do faturamento."
+
+**"O custo de adquirência caiu. Foi mérito?"**
+> "Não. Caiu porque o seguro caiu, e a taxa do seguro é alta. Sem o seguro, o custo ficou estável."
+
+**"Qual é o pico da loja?"**
+> "Pelo meu acompanhamento, sexta à noite e sábado, das 11h às 21h."
+
+**"Por que 400 e não 410 mil?"**
+> "É uma meta desafio que a equipe enxerga como possível: 800 reais a mais por dia do que fizemos em novembro. E em 2025 dezembro vendeu mais que novembro, então dezembro não costuma cair."
+
+**"Os 18,3% de indicações são só da Black Friday?"**
+> "Não, é o mês inteiro contra outubro."
+
+---
+
+## Como apresentar
+- **Computador ou MacBook:** abra o link **agm-dezembro.vercel.app**, aperte **F** para tela cheia e use as setas ou o passador de slides. **R** repete a animação do slide.
+- **Celular:** deite o aparelho. Toque à direita para avançar e à esquerda para voltar.
+- **Plano B:** o PDF abre em qualquer aparelho, até sem internet.
