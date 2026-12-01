@@ -26,7 +26,7 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 - **Foco nº 1 é o seguro:** 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).
 - **Como:** oferecer em todo atendimento falando do valor por mês (≈ R$ 28); na UME, seguro no boleto e acessório à parte; no cartão, parcelado; sem limite, o seguro de Tela, que é mais barato.
 - **Equipe (feedback semanal):** manter os 5 de 5 na Meta 3 com objetivos individuais e boas práticas.
-- **Natal (diária):** redes com provas sociais, reativação da base no WhatsApp, escala no pico (sexta 10h) e estoque sem ruptura.
+- **Natal (diária):** redes com provas sociais, reativação da base no WhatsApp, escala reforçada nos horários de maior movimento e estoque sem ruptura.
 - Fechar com o objetivo de dezembro: **R$ ______**.
 
 ## Perguntas prováveis da regional
@@ -35,3 +35,4 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 - **E os vendedores que caíram contra outubro?** A comparação individual não é justa este mês: Gabriela é nova e Felipe estava de férias em outubro. Em novembro, todos os 5 bateram a Meta 3.
 - **A venda de quem entra pela porta caiu?** Sim, Fachada −43,5%. O cliente migrou para o digital: o digital cresceu 31,5% e já é 54,8% do faturamento.
 - **O custo de adquirência caiu de 4,0% para 1,7%. Foi mérito?** Não: a queda vem quase toda da taxa do Pitzi, que caiu junto com as vendas de seguro. Sem o Pitzi, o custo ficou estável.
+- **Qual é o pico da loja?** Pelo meu acompanhamento: sexta depois das 18h e sábado das 11h às 21h. (O relatório do sistema aponta sexta 10h, mas ele registra a hora em que a venda é finalizada no PDV, não o movimento da loja.)

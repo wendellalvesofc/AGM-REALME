@@ -461,7 +461,7 @@ cards = [
     ('03', '● DIÁRIA', True, 'Operação de Natal',
      ['Redes sociais com provas sociais', 'Reativar a base de clientes pelo WhatsApp', 'Escala nos picos e estoque sem ruptura'],
      ['Faturamento diário', 'Evolução da meta', 'Disponibilidade', 'Produtividade'],
-     [('R$ 12,1 mil', 'faturamento por dia'), ('Sexta, 10h', 'horário de pico')]),
+     [('R$ 12,1 mil', 'faturamento por dia'), ('54,8%', 'faturamento digital')]),
 ]
 CW, CG, CY, CH = (1720 - 60) / 3, 30, 282, 574
 for ci, (num, freq, filled, name, acts, kpis, starts) in enumerate(cards):
@@ -505,7 +505,7 @@ notes(s3, ['Três frentes para o pico do Natal: o que vou fazer, como vou medir 
            'Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
            'Como: oferecer em todo atendimento falando do valor por mês (≈ R$ 28); na UME, seguro no boleto e acessório à parte; no cartão, parcelado; sem limite, o seguro de Tela, que é mais barato.',
            'Equipe (feedback semanal): manter os 5 de 5 na Meta 3 com objetivos individuais e boas práticas.',
-           'Natal (diária): redes com provas sociais, reativação da base no WhatsApp, escala no pico (sexta 10h) e estoque sem ruptura.',
+           'Natal (diária): redes com provas sociais, reativação da base no WhatsApp, escala reforçada nos horários de maior movimento e estoque sem ruptura.',
            'Fechar com o objetivo de dezembro: R$ ______.'])
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
