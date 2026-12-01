@@ -23,10 +23,10 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 
 ## Slide 3 · Como vou evoluir?
 - **Foco nº 1 é o seguro:** 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).
-- **Como:** em toda venda, ofereça acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Pouco limite: seguro de Tela, mais em conta.
+- **Como:** em toda venda, ofereça acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Cliente com pouco limite: seguro de Tela.
 - **Performance (diária):** acessório e seguro em toda venda, ticket médio e correção de desvios no mesmo dia.
-- **Equipe (feedback semanal):** objetivo individual e treino de oferta de 15 minutos toda semana; quem mais vendeu acessório e seguro mostra como fez.
-- **Natal (diária):** provas sociais, reativação da base no WhatsApp, escala 5x2 planejada para os picos (sexta à noite e sábado) e aviso à logística antes de acabar os mais vendidos.
+- **Equipe (feedback semanal):** objetivo individual e simulação de vendas uma vez por semana, no horário de menor movimento: um faz o cliente, o outro pratica a oferta de acessório e seguro.
+- **Natal (diária):** provas sociais, reativação da base no WhatsApp, escala planejada para os picos (sexta à noite e sábado) e gestão da ruptura: pedir os mais vendidos antes de acabar.
 - **Meta desafio de dezembro: R$ 400 mil** (+10% sobre novembro, R$ 12,9 mil por dia). Em 2025, dezembro vendeu 2,6% mais que novembro: o piso é R$ 372,8 mil.
 
 ## Perguntas prováveis da regional

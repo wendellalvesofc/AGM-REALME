@@ -419,10 +419,10 @@ cards = [
      ['Acessório e seguro em toda venda', 'Elevar o ticket médio por atendimento', 'Corrigir desvios da meta no mesmo dia'],
      ['Faturamento', 'Ticket médio', 'Acessórios por venda']),
     ('02', '◆ FEEDBACK SEMANAL', False, 'Desenvolvimento da equipe',
-     ['Objetivo individual para cada vendedor', 'Feedback individual toda semana', 'Treino de oferta toda semana, 15 minutos'],
+     ['Objetivo individual para cada vendedor', 'Feedback individual toda semana', 'Simulação de vendas semanal no horário calmo'],
      ['Atingimento individual', 'Produtividade', 'Venda agregada']),
     ('03', '● DIÁRIA', True, 'Operação de Natal',
-     ['Provas sociais nas redes', 'Reativar a base de clientes pelo WhatsApp', 'Escala 5x2 planejada para os picos', 'Avisar a logística antes da ruptura'],
+     ['Provas sociais nas redes', 'Reativar a base de clientes pelo WhatsApp', 'Escala planejada para os picos', 'Gerenciar a ruptura antes de acabar'],
      ['Faturamento diário', 'Clientes reativados', 'Ruptura de estoque']),
 ]
 CW, CG, CY, CH = (1720 - 60) / 3, 30, 282, 430
@@ -458,14 +458,14 @@ text(s3, 1000, 804, 800, 150, [[('→  ', {'bold': True, 'color': YEL}), (k, {'b
     ('Em toda venda: ', 'ofereça acessório e seguro'),
     ('UME: ', 'seguro no boleto, acessório no cartão ou PIX'),
     ('PayJoy e PayMobi: ', 'acessório no boleto, seguro no cartão'),
-    ('Pouco limite: ', 'ofereça o seguro de Tela, mais em conta')]], size=20, color=SOFT, line=1.3)
+    ('Cliente com pouco limite: ', 'ofereça o seguro de Tela')]], size=20, color=SOFT, line=1.3)
 text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('Gerente Carapicuíba', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
 source(s3, 'Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: ≈ 30 no mês para a Meta 3, pelo ticket médio de novembro')
 notes(s3, ['Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-           'Como: em toda venda, ofereça acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Pouco limite: seguro de Tela, mais em conta.',
+           'Como: em toda venda, ofereça acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Cliente com pouco limite: seguro de Tela.',
            'Performance (diária): acessório e seguro em toda venda, ticket médio e correção de desvios no mesmo dia.',
-           'Equipe (feedback semanal): objetivo individual e treino de oferta de 15 minutos toda semana; quem mais vendeu acessório e seguro mostra como fez.',
-           'Natal (diária): provas sociais, reativação da base no WhatsApp, escala 5x2 planejada para os picos (sexta à noite e sábado) e aviso à logística antes de acabar os mais vendidos.',
+           'Equipe (feedback semanal): objetivo individual e simulação de vendas uma vez por semana, no horário de menor movimento: um faz o cliente, o outro pratica a oferta de acessório e seguro.',
+           'Natal (diária): provas sociais, reativação da base no WhatsApp, escala planejada para os picos (sexta à noite e sábado) e gestão da ruptura: pedir os mais vendidos antes de acabar.',
            'Meta desafio de dezembro: R$ 400 mil (+10% sobre novembro, R$ 12,9 mil por dia). Em 2025, dezembro vendeu 2,6% mais que novembro: o piso é R$ 372,8 mil.'])
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
