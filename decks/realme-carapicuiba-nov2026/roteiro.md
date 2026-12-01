@@ -8,7 +8,8 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 - **Plano B:** o PDF em `mira/entregas/` abre em qualquer aparelho; o PPTX tem o roteiro nas anotações do apresentador.
 
 ## Slide 1 · O que entreguei?
-- Novembro fechou em **R$ 363,5 mil**, **13,9% acima de outubro**.
+- Novembro fechou em **R$ 363,5 mil**: **+13,9% sobre outubro** e **+18,9% sobre novembro do ano passado**.
+- Ficamos em **88,7% da meta desafio de R$ 410 mil**: o recorde não veio, mas o salto sobre 2025 foi real.
 - Superamos a **Meta 3** em **Aparelhos (113,5%)** e **Acessórios (111,7%)**: 2 das 3 categorias.
 - **Pitzi ficou em 47,4%**: é o ponto fraco do mês e é prioridade em dezembro.
 - O crescimento veio do **volume**: 247 vendas, +43,6%. O ticket caiu 20,7% e a margem 1,5 p.p. Para dezembro, as alavancas são ticket e seguro.
@@ -26,7 +27,7 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 - **Performance (diária):** acessório em toda venda, ticket médio e correção de desvios no mesmo dia.
 - **Equipe (feedback semanal):** objetivo individual e boas práticas de fechamento.
 - **Natal (diária):** provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.
-- Fechar com o objetivo de dezembro: **R$ ______**.
+- **Meta desafio de dezembro: R$ 400 mil** (+10% sobre novembro, R$ 12,9 mil por dia). Em 2025, dezembro vendeu 2,6% mais que novembro: o piso é R$ 372,8 mil.
 
 ## Perguntas prováveis da regional
 - **Por que o Pitzi ficou tão abaixo?** O seguro deixou de ser mensal: agora é anual e consome o limite do cartão. Só a UME deixa financiar junto, e aí o acessório não entra no mesmo boleto. Em dezembro a meta é simples: 1 seguro por dia, com a oferta adaptada à forma de pagamento.
@@ -35,3 +36,4 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 - **A venda de quem entra pela porta caiu?** Sim, Fachada −43,5%. O cliente migrou para o digital: o digital cresceu 31,5% e já é 54,8% do faturamento.
 - **O custo de adquirência caiu de 4,0% para 1,7%. Foi mérito?** Não: a queda vem quase toda da taxa do Pitzi, que caiu junto com as vendas de seguro. Sem o Pitzi, o custo ficou estável.
 - **Qual é o pico da loja?** Pelo meu acompanhamento: sexta depois das 18h e sábado das 11h às 21h. (O relatório do sistema aponta sexta 10h, mas ele registra a hora em que a venda é finalizada no PDV, não o movimento da loja.)
+- **Por que 400 e não 410 mil?** É uma meta desafio que a equipe enxerga como alcançável: R$ 800 a mais por dia do que fizemos em novembro, e 10% acima do mês da Black Friday.

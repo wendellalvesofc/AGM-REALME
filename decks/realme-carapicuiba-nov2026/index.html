@@ -100,7 +100,9 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .odo-strip{display:block;-webkit-transform:translateY(0);transform:translateY(0)}
 .odo-strip span{height:1em;display:block}
 .js .is-active .odo-strip{-webkit-transform:translateY(var(--ty));transform:translateY(var(--ty));transition-property:transform,-webkit-transform;transition-timing-function:var(--ease);transition-delay:.35s}
-.delta-pill{display:inline-block;margin-top:22px;font-weight:800;font-size:22px;padding:8px 16px;border-radius:30px;background:var(--mira-up-soft);color:var(--mira-up);white-space:nowrap}
+.pills{margin-top:22px;display:flex;align-items:center}
+.goal-pill{display:inline-block;font-weight:700;font-size:20px;padding:8px 16px;border-radius:30px;border:1px solid var(--mira-line);color:var(--mira-text-soft);white-space:nowrap}
+.delta-pill{display:inline-block;margin-right:12px;font-weight:800;font-size:22px;padding:8px 16px;border-radius:30px;background:var(--mira-up-soft);color:var(--mira-up);white-space:nowrap}
 
 .kpis{position:absolute;left:100px;top:648px;display:flex}
 .kpi{padding-right:34px;margin-right:34px;border-right:1px solid var(--mira-line)}
@@ -196,8 +198,9 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 /* ============ SLIDE 3 ============ */
 .goal{position:absolute;right:100px;top:126px;width:600px;height:118px;border:2px dashed var(--mira-primary);border-radius:14px;padding:18px 26px}
 .goal .label{color:var(--mira-primary);font-size:16px}
+.goal .v .gv{display:inline-block;vertical-align:middle;font-size:17px;line-height:1.35;font-weight:600;color:var(--mira-text-soft);letter-spacing:0;margin-left:16px}
 .goal .v{font-size:40px;font-weight:800;margin-top:8px;letter-spacing:-.02em;line-height:1.1}
-.hint-goal{position:absolute;right:26px;bottom:18px;font-size:17px;color:var(--mira-text-softer);font-weight:600}
+.hint-goal{position:absolute;right:26px;top:20px;font-size:17px;color:var(--mira-text-softer);font-weight:600}
 .chip{font-size:17px;font-weight:600;padding:8px 14px;border:1px solid var(--mira-line);border-radius:30px;color:var(--mira-text);background:var(--mira-bg);white-space:nowrap}
 .freq{display:inline-flex;align-items:center;font-size:14px;line-height:1;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;border:2px solid var(--mira-primary);border-radius:30px;background:var(--mira-primary);color:#0a0a0a;white-space:nowrap}
 .freq.alt{background:transparent;color:var(--mira-primary);border:2px solid var(--mira-primary)}
@@ -291,7 +294,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
   <div class="hero">
     <div class="label in" style="animation-delay:.2s">Faturamento total · novembro</div>
     <div class="hero-value tnum in" style="animation-delay:.25s"><span class="hero-cur">R$</span><span class="odo" id="odo">363.480,75</span></div>
-    <div class="in" style="animation-delay:.9s"><span class="delta-pill">▲ 13,9% vs outubro</span></div>
+    <div class="in pills" style="animation-delay:.9s"><span class="delta-pill">▲ 13,9% vs outubro</span><span class="delta-pill">▲ 18,9% vs nov/25</span><span class="goal-pill">88,7% da meta desafio de R$ 410 mil</span></div>
   </div>
 
   <div class="kpis tnum">
@@ -339,14 +342,14 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
       <!-- Rótulos -->
       <g class="fade-svg" style="animation-delay:1.4s" font-size="22">
         <text class="f-txt" x="125" y="508" text-anchor="middle" font-weight="800">Aparelhos</text>
-        <text class="f-soft" x="125" y="536" text-anchor="middle" font-size="17">R$ 342,2 mil</text>
-        <text class="f-softer" x="125" y="560" text-anchor="middle" font-size="16">meta R$ 301,5 mil</text>
+        <text class="f-txt" x="125" y="538" text-anchor="middle" font-size="21" font-weight="700">R$ 342,2 mil</text>
+        <text class="f-softer" x="125" y="562" text-anchor="middle" font-size="16">meta R$ 301,5 mil</text>
         <text class="f-txt" x="345" y="508" text-anchor="middle" font-weight="800">Acessórios + cases</text>
-        <text class="f-soft" x="345" y="536" text-anchor="middle" font-size="17">R$ 20,7 mil</text>
-        <text class="f-softer" x="345" y="560" text-anchor="middle" font-size="16">meta R$ 18,5 mil</text>
+        <text class="f-txt" x="345" y="538" text-anchor="middle" font-size="21" font-weight="700">R$ 20,7 mil</text>
+        <text class="f-softer" x="345" y="562" text-anchor="middle" font-size="16">meta R$ 18,5 mil</text>
         <text class="f-txt" x="565" y="508" text-anchor="middle" font-weight="800">Pitzi / Seguro</text>
-        <text class="f-soft" x="565" y="536" text-anchor="middle" font-size="17">R$ 4,7 mil</text>
-        <text class="f-down" x="565" y="560" text-anchor="middle" font-size="16" font-weight="700">faltaram R$ 5.223,21</text>
+        <text class="f-txt" x="565" y="538" text-anchor="middle" font-size="21" font-weight="700">R$ 4,7 mil</text>
+        <text class="f-down" x="565" y="562" text-anchor="middle" font-size="16" font-weight="700">faltaram R$ 5.223,21</text>
       </g>
     </svg>
   </div>
@@ -434,7 +437,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
   <div class="geo geo-slash"></div><div class="geo geo-corner"></div>
   <header class="head"><div class="head-left"><span class="brand">realme</span><span class="sep"></span><span>L1 · Carapicuíba · Dezembro 2026</span></div><span class="pager"><b>03</b> / 03</span></header>
   <div class="title in" style="animation-delay:.05s"><div class="kicker">03 · Como vou evoluir?</div><h1>Plano para o pico do Natal</h1></div>
-  <div class="goal in" style="animation-delay:.3s"><div class="label">Objetivo comercial de dezembro</div><div class="v">R$ ______________</div><div class="hint-goal">a definir pelo gerente</div></div>
+  <div class="goal in tnum" style="animation-delay:.3s"><div class="label">Meta desafio de dezembro</div><div class="v">R$ 400 mil <span class="gv">+10% vs nov · R$ 12,9 mil/dia<br>piso histórico: R$ 372,8 mil</span></div></div>
 
   <div class="cards">
     <div class="card in" style="animation-delay:.45s"><i class="sweep"></i>
@@ -461,7 +464,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
     <div class="focus-r"><div class="label">Como vou vender</div><div class="tactics"><span>Valor por mês <b>(≈ R$ 28)</b></span><span>UME: <b>seguro no boleto</b></span><span>Cartão: <b>parcelado</b></span><span>Pouco limite: <b>seguro de Tela</b></span></div></div>
   </div>
   <div class="resp in" style="animation-delay:1.6s">Responsável: <b>gerente da unidade</b></div>
-  <div class="source">Conta do seguro: Meta 3 R$ 9.936 ÷ ticket médio R$ 336,63 (R$ 4.712,79 ÷ 14 em nov.) ≈ 30</div>
+  <div class="source">Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: Meta 3 R$ 9.936 ÷ ticket R$ 336,63 ≈ 30</div>
 </section>
 
 </div>
@@ -488,7 +491,8 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
   /* ---------- Roteiro do apresentador ---------- */
   var NOTES=[
     ['O que entreguei?',[
-      'Novembro fechou em <b>R$ 363,5 mil</b>, <b>13,9% acima de outubro</b>.',
+      'Novembro fechou em <b>R$ 363,5 mil</b>: <b>+13,9% sobre outubro</b> e <b>+18,9% sobre novembro do ano passado</b>.',
+      'Ficamos em <b>88,7% da meta desafio de R$ 410 mil</b>: o recorde não veio, mas o salto sobre 2025 foi real.',
       'Superamos a <b>Meta 3</b> em <b>Aparelhos (113,5%)</b> e <b>Acessórios (111,7%)</b>: 2 das 3 categorias.',
       '<b>Pitzi ficou em 47,4%</b>: é o ponto fraco do mês e é prioridade em dezembro.',
       'O crescimento veio do <b>volume</b>: 247 vendas, +43,6%. O ticket caiu 20,7% e a margem 1,5 p.p.']],
@@ -504,7 +508,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
       '<b>Performance (diária):</b> acessório em toda venda, ticket médio e correção de desvios no mesmo dia.',
       '<b>Equipe (feedback semanal):</b> objetivo individual e boas práticas de fechamento.',
       '<b>Natal (diária):</b> provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.',
-      'Fechar com o objetivo de dezembro: <b>R$ ______</b>.']]
+      '<b>Meta desafio de dezembro: R$ 400 mil</b> (+10% sobre novembro, R$ 12,9 mil por dia). Em 2025, dezembro vendeu 2,6% mais que novembro: o piso é R$ 372,8 mil.']]
   ];
 
   /* ---------- Odômetro do faturamento ---------- */

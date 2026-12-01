@@ -239,6 +239,10 @@ text(s1, 100, 348, 1000, 190, [('R$ ', {'size': 64, 'color': YEL}), ('363.480,75
      bold=True, anchor='b', spacing=-.04, name='Faturamento')
 pv = box(s1, 100, 526, 250, 44, fill=RGBColor(0x14, 0x2B, 0x1C), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5)
 text(s1, 100, 526, 250, 44, '▲ 13,9% vs outubro', size=22, bold=True, color=UP, align='c', anchor='m')
+box(s1, 362, 526, 240, 44, fill=RGBColor(0x14, 0x2B, 0x1C), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5)
+text(s1, 362, 526, 240, 44, '▲ 18,9% vs nov/25', size=22, bold=True, color=UP, align='c', anchor='m')
+box(s1, 614, 526, 392, 44, line=LINE, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5, lw=1)
+text(s1, 614, 526, 392, 44, '88,7% da meta desafio de R$ 410 mil', size=20, bold=True, color=SOFT, align='c', anchor='m')
 
 kx = 100
 for lab, val, cur, dt, up in (('Vendas', '247', False, '▲ 43,6%', True), ('Ticket médio', '1.471,58', True, '▼ 20,7%', False),
@@ -314,8 +318,8 @@ for i, (nm, pct, v, real, meta, pc, mc) in enumerate(cats):
         box(s1, gx, yv(100), catw / 1.47, yv(v) - yv(100), line=DOWN, dash=MSO_LINE_DASH_STYLE.DASH, lw=1.25, name='Falta para a Meta 3')
     text(s1, cx - 120, top - 66, 240, 56, pct, size=46, bold=True, color=pc, align='c', anchor='b')
     text(s1, cx - 120, CHY + CHH + 14, 240, 30, nm, size=22, bold=True, align='c')
-    text(s1, cx - 120, CHY + CHH + 44, 240, 24, real, size=17, color=SOFT, align='c')
-    text(s1, cx - 120, CHY + CHH + 68, 240, 24, meta, size=16, color=mc, align='c', bold=(i == 2))
+    text(s1, cx - 120, CHY + CHH + 42, 240, 28, real, size=21, bold=True, color=WHITE, align='c')
+    text(s1, cx - 120, CHY + CHH + 70, 240, 24, meta, size=16, color=mc, align='c', bold=(i == 2))
 
 team = [('Gabriela', 74416.50), ('Felipe', 72855.69), ('Carolaine', 72753.57), ('Nayara', 72115.00),
         ('Ana Paula', 71332.99)]
@@ -329,7 +333,8 @@ def brl(v):
 message(s1, 906, [('Crescemos pelo volume. ', {'bold': True}),
                    ('Para dezembro, as alavancas são ', {'color': SOFT}), ('ticket médio e seguro.', {'bold': True, 'color': YEL})])
 source(s1, 'Fonte: PDV Nalu, 01–30/11/2026 · Carta Meta Gerente, Novembro/2026')
-notes(s1, ['Novembro fechou em R$ 363,5 mil, 13,9% acima de outubro.',
+notes(s1, ['Novembro fechou em R$ 363,5 mil: +13,9% sobre outubro e +18,9% sobre novembro do ano passado.',
+           'Ficamos em 88,7% da meta desafio de R$ 410 mil: o recorde não veio, mas o salto sobre 2025 foi real.',
            'Superamos a Meta 3 em Aparelhos (113,5%) e Acessórios (111,7%): 2 das 3 categorias.',
            'Pitzi ficou em 47,4%: é o ponto fraco do mês e é prioridade em dezembro.',
            'O crescimento veio do volume: 247 vendas, +43,6%. O ticket caiu 20,7% e a margem 1,5 p.p.'])
@@ -425,9 +430,9 @@ s3 = prs.slides.add_slide(BLANK)
 base(s3, 3, 'L1 · Carapicuíba · Dezembro 2026', '03 · Como vou evoluir?', 'Plano para o pico do Natal')
 box(s3, 1220, 128, 600, 118, line=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.1,
     dash=MSO_LINE_DASH_STYLE.DASH, lw=1.5, name='Objetivo dezembro')
-text(s3, 1248, 150, 560, 24, 'OBJETIVO COMERCIAL DE DEZEMBRO', size=16, bold=True, color=YEL, spacing=.2)
-text(s3, 1248, 178, 400, 50, 'R$ ______________', size=40, bold=True, name='Meta dezembro (preencher)')
-text(s3, 1560, 204, 236, 24, 'a definir pelo gerente', size=17, color=SOFTER, bold=True, align='r')
+text(s3, 1248, 150, 560, 24, 'META DESAFIO DE DEZEMBRO', size=16, bold=True, color=YEL, spacing=.2)
+text(s3, 1248, 178, 230, 56, 'R$ 400 mil', size=40, bold=True, anchor='m', name='Meta dezembro')
+text(s3, 1494, 178, 310, 56, [[('+10% vs nov · R$ 12,9 mil/dia', {})], [('piso histórico: R$ 372,8 mil', {})]], size=17, bold=True, color=SOFT, anchor='m', line=1.05)
 
 cards = [
     ('01', '● DIÁRIA', True, 'Performance comercial',
@@ -476,13 +481,13 @@ for t in ['Valor por mês (≈ R$ 28)', 'UME: seguro no boleto', 'Cartão: parce
     chip(s3, tx_, ty_, t, size=19, w=w_)
     tx_ += w_ + 10
 text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('gerente da unidade', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
-source(s3, 'Conta do seguro: Meta 3 R$ 9.936 ÷ ticket médio R$ 336,63 (R$ 4.712,79 ÷ 14 em nov.) ≈ 30')
+source(s3, 'Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: Meta 3 R$ 9.936 ÷ ticket R$ 336,63 ≈ 30')
 notes(s3, ['Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
            'Como: falar do valor por mês (≈ R$ 28); na UME, seguro no boleto; no cartão, parcelado; com pouco limite, o seguro de Tela.',
            'Performance (diária): acessório em toda venda, ticket médio e correção de desvios no mesmo dia.',
            'Equipe (feedback semanal): objetivo individual e boas práticas de fechamento.',
            'Natal (diária): provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.',
-           'Fechar com o objetivo de dezembro: R$ ______.'])
+           'Meta desafio de dezembro: R$ 400 mil (+10% sobre novembro, R$ 12,9 mil por dia). Em 2025, dezembro vendeu 2,6% mais que novembro: o piso é R$ 372,8 mil.'])
 
 OUT.parent.mkdir(parents=True, exist_ok=True)
 prs.save(OUT)
