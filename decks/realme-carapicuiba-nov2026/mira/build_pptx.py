@@ -381,39 +381,20 @@ text(s2, 660, 666, 520, 90, [[('✕  ', {'bold': True, 'color': DOWN}), ('Reativ
                              [('→ entram no plano de dezembro', {'bold': True, 'color': YEL})]], size=19, color=SOFT, line=1.15)
 
 col_title(s2, 1240, 580, '5', 'Gestão da equipe → 5 de 5 na Meta 3', False)
-box(s2, 1240, 388, 580, 44, fill=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08, name='Plataforma')
-text(s2, 1240, 388, 580, 44, 'Equipe completa sustenta o resultado', size=24, bold=True, color=BG, align='c',
-     anchor='m')
-pd = CategoryChartData()
-pd.categories = [n for n, _ in team]
-pd.add_series('Faturamento novembro', [v for _, v in team], number_format='#,##0.00')
-pc = s2.shapes.add_chart(XL_CHART_TYPE.COLUMN_CLUSTERED, px(1240), px(432), px(580), px(314), pd)
-pc.name = 'Pilares da equipe'
-pch = pc.chart
-pch.has_legend = False
-pch.has_title = False
-no_chart_bg(pch)
-pplot = pch.plots[0]
-pplot.gap_width = 26
-pser = pplot.series[0]
-pser.format.fill.solid(); pser.format.fill.fore_color.rgb = BAR
-color_point(pser, 0, YEL)
-pva = pch.value_axis
-pva.minimum_scale = 0
-pva.maximum_scale = 74416.50 / 0.955
-pva.has_major_gridlines = False
-pva.visible = False
-pch.category_axis.visible = False
-set_chart_layout(pch, 0.0, 0.0, 1.0, 1.0)
-hline(s2, 1240, 746, 580, LINE, 2)
-pw2 = 580 / 5
 for i, (nm, v) in enumerate(team):
-    cx = 1240 + pw2 * (i + 0.5)
-    text(s2, cx - 70, 756, 140, 28, nm, size=19, bold=True, align='c')
-    text(s2, cx - 70, 784, 140, 24, f'{v / 1000:.1f} mil'.replace('.', ','), size=17, color=SOFT, align='c')
-for i in range(5):
-    text(s2, 1240 + pw2 * (i + 0.5) - 70, 812, 140, 22, '✓ Meta 3', size=16, bold=True, color=YEL, align='c')
-text(s2, 1240, 842, 580, 56, [[('Acompanhamento diário e feedback individual:', {})], [('todos os 5 vendedores bateram a Meta 3.', {'bold': True, 'color': WHITE})]], size=20, color=SOFT, line=1.1)
+    y = 370 + i * 90
+    first = i == 0
+    box(s2, 1240, y + 12, 48, 48, fill=YEL if first else RGBColor(0x26, 0x26, 0x26), shape=MSO_SHAPE.OVAL, name=f'Avatar {nm}')
+    text(s2, 1240, y + 12, 48, 48, nm[0], size=20, bold=True, color=BG if first else WHITE, align='c', anchor='m')
+    text(s2, 1306, y + 10, 230, 28, nm, size=21, bold=True)
+    text(s2, 1306, y + 10, 370, 28, f'R$ {v / 1000:.1f} mil'.replace('.', ','), size=20, bold=True, align='r')
+    box(s2, 1306, y + 48, 370, 6, fill=RGBColor(0x22, 0x22, 0x22), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5)
+    box(s2, 1306, y + 48, 370 * v / team[0][1], 6, fill=YEL if first else BAR, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5, name=f'Barra {nm}')
+    ck = box(s2, 1694, y + 20, 126, 32, fill=RGBColor(0x2A, 0x23, 0x08), line=RGBColor(0x8A, 0x70, 0x12), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.5, lw=1)
+    text(s2, 1694, y + 20, 126, 32, '✓ Meta 3', size=15, bold=True, color=YEL, align='c', anchor='m')
+    if i < 4:
+        hline(s2, 1240, y + 76, 580, RGBColor(0x24, 0x24, 0x24), 1)
+text(s2, 1240, 828, 580, 56, [[('Acompanhamento diário e feedback individual:', {})], [('todos os 5 vendedores bateram a Meta 3.', {'bold': True, 'color': WHITE})]], size=20, color=SOFT, line=1.1)
 
 message(s2, 922, [('O crescimento veio de gestão. ', {'bold': True}),
                   ('O que travou foi o seguro, e ele é o ', {'color': SOFT}),
@@ -473,17 +454,15 @@ text(s3, 140, 812, 800, 64, [('1 seguro por dia', {'bold': True, 'color': YEL}),
 text(s3, 140, 880, 800, 28, '≈ 30 no mês · em novembro foram 14', size=19, color=SOFT)
 box(s3, 960, 770, 1, 160, fill=RGBColor(0x8A, 0x70, 0x12))
 text(s3, 1000, 776, 780, 20, 'COMO VOU VENDER', size=14, bold=True, color=YEL, spacing=.2)
-tx_, ty_ = 1000, 806
-for t in ['Valor por mês (≈ R$ 28)', 'UME: seguro no boleto', 'Cartão: parcelado', 'Pouco limite: seguro de Tela']:
-    w_ = len(t) * 19 * 0.55 + 34
-    if tx_ + w_ > 1790:
-        tx_, ty_ = 1000, ty_ + 54
-    chip(s3, tx_, ty_, t, size=19, w=w_)
-    tx_ += w_ + 10
-text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('gerente da unidade', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
+text(s3, 1000, 804, 800, 150, [[('→  ', {'bold': True, 'color': YEL}), (k, {'bold': True, 'color': WHITE}), (t, {})] for k, t in [
+    ('Em todo atendimento: ', 'ofereça pela parcela, “a partir de R$ 28 por mês”'),
+    ('Financiou na UME: ', 'coloque o seguro no boleto'),
+    ('Pagou no cartão: ', 'parcele o seguro'),
+    ('Pouco limite: ', 'ofereça o seguro de Tela')]], size=20, color=SOFT, line=1.3)
+text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('Gerente Carapicuíba', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
 source(s3, 'Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: Meta 3 R$ 9.936 ÷ ticket R$ 336,63 ≈ 30')
 notes(s3, ['Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-           'Como: falar do valor por mês (≈ R$ 28); na UME, seguro no boleto; no cartão, parcelado; com pouco limite, o seguro de Tela.',
+           'Como: ofereça pela parcela (“a partir de R$ 28 por mês”); financiou na UME, seguro no boleto; pagou no cartão, parcele o seguro; pouco limite, seguro de Tela.',
            'Performance (diária): acessório em toda venda, ticket médio e correção de desvios no mesmo dia.',
            'Equipe (feedback semanal): objetivo individual e boas práticas de fechamento.',
            'Natal (diária): provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.',

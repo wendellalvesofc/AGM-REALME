@@ -23,7 +23,7 @@ Tempo sugerido: 4 a 5 minutos (cerca de 1 min 30 s por slide).
 
 ## Slide 3 · Como vou evoluir?
 - **Foco nº 1 é o seguro:** 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).
-- **Como:** falar do valor por mês (≈ R$ 28); na UME, seguro no boleto; no cartão, parcelado; com pouco limite, o seguro de Tela.
+- **Como:** ofereça pela parcela (“a partir de R$ 28 por mês”); financiou na UME, seguro no boleto; pagou no cartão, parcele o seguro; pouco limite, seguro de Tela.
 - **Performance (diária):** acessório em toda venda, ticket médio e correção de desvios no mesmo dia.
 - **Equipe (feedback semanal):** objetivo individual e boas práticas de fechamento.
 - **Natal (diária):** provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.

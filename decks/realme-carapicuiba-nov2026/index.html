@@ -192,6 +192,29 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 @keyframes plateShine{0%{opacity:0;transform:translateX(0)}20%{opacity:.9}60%{opacity:0;transform:translateX(480px)}100%{opacity:0;transform:translateX(480px)}}
 .js .is-active .pillar-breath{animation:breath 4s ease-in-out infinite}
 @keyframes breath{0%,100%{opacity:1}50%{opacity:.72}}
+.rank{margin-top:22px}
+.rk{display:flex;align-items:center;padding:13px 0;border-bottom:1px solid var(--mira-card-border)}
+.rk:last-child{border-bottom:0}
+.av{flex:none;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;background:#262626;color:var(--mira-text);margin-right:18px}
+.rk.first .av{background:var(--mira-primary);color:#0a0a0a}
+.js .is-active .rk.first .av{animation:tagGlow 2.4s ease-in-out infinite 2.5s}
+.rk-b{flex:1}
+.rk-t{display:flex;justify-content:space-between;align-items:baseline}
+.rk-t b{font-size:21px;font-weight:700}
+.rk-t span{font-size:20px;font-weight:700;color:var(--mira-text)}
+.rk-bar{position:relative;height:6px;margin-top:9px;background:#222;border-radius:3px;overflow:hidden}
+.rk-bar i{position:absolute;left:0;top:0;bottom:0;width:var(--w);background:var(--mira-bar);border-radius:3px}
+.rk.first .rk-bar i{background:var(--mira-primary)}
+.js .rk-bar i{width:0}
+.js .is-active .rk-bar i{width:var(--w);transition-property:width;transition-duration:1.2s;transition-timing-function:var(--ease)}
+.rk-bar:after{content:'';position:absolute;top:0;bottom:0;width:80px;left:-80px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.7),rgba(255,255,255,0));opacity:0}
+.js .is-active .rk-bar:after{animation:rkShine 4s ease-in-out infinite 3s}
+.js .is-active .rk:nth-child(2) .rk-bar:after{animation-delay:3.3s}.js .is-active .rk:nth-child(3) .rk-bar:after{animation-delay:3.6s}.js .is-active .rk:nth-child(4) .rk-bar:after{animation-delay:3.9s}.js .is-active .rk:nth-child(5) .rk-bar:after{animation-delay:4.2s}
+@keyframes rkShine{0%{opacity:0;transform:translateX(0)}15%{opacity:1}55%{opacity:0;transform:translateX(560px)}100%{opacity:0;transform:translateX(560px)}}
+.ck{flex:none;margin-left:18px;font-size:15px;font-weight:800;letter-spacing:.04em;color:var(--mira-primary);border:1.5px solid rgba(255,201,21,.5);background:var(--mira-primary-soft);padding:6px 10px;border-radius:30px;white-space:nowrap}
+.js .ck{opacity:0;transform:scale(.6)}
+.js .is-active .ck{animation:ckPop .5s var(--ease) forwards}
+@keyframes ckPop{to{opacity:1;transform:none}}
 .ctx-note{font-size:18px;color:var(--mira-text-soft);margin-top:4px;line-height:1.35}
 .ctx-note b{color:var(--mira-text)}
 
@@ -240,6 +263,10 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .focus-sub{font-size:19px;color:var(--mira-text-soft);margin-top:8px}
 .focus-r{padding-left:40px;flex:1}
 .focus-r .label{font-size:14px;color:var(--mira-primary);margin-bottom:14px}
+.tac{list-style:none}
+.tac li{font-size:20px;color:var(--mira-text-soft);line-height:1.3;padding:6px 0 6px 28px;position:relative;white-space:nowrap}
+.tac li:before{content:"→";position:absolute;left:0;top:6px;color:var(--mira-primary);font-weight:800}
+.tac b{color:var(--mira-text);font-weight:700}
 .tactics{display:flex;flex-wrap:wrap}
 .tactics span{font-size:19px;color:var(--mira-text-soft);padding:10px 16px;border:1px solid rgba(255,201,21,.3);border-radius:30px;margin:0 10px 10px 0;background:rgba(10,10,10,.6);white-space:nowrap}
 .tactics b{color:var(--mira-text);font-weight:700}
@@ -391,41 +418,14 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 
   <div class="col c3">
     <div class="col-title in" style="animation-delay:.4s"><span class="n n-ghost">5</span><span class="label">Gestão da equipe → 5 de 5 na Meta 3</span></div>
-    <!-- pilares: altura proporcional ao faturamento (escala a partir de zero) -->
-    <svg class="pillars-svg tnum" viewBox="0 0 580 470">
-      <defs><linearGradient id="plateG" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-      <clipPath id="plateClip"><rect x="0" y="36" width="580" height="44" rx="4"/></clipPath></defs>
-      <g class="plate">
-        <rect class="f-pri" x="0" y="36" width="580" height="44" rx="4"/>
-        <text class="f-ink" x="290" y="67" text-anchor="middle" font-size="24" font-weight="800">Equipe completa sustenta o resultado</text>
-      </g>
-      <g clip-path="url(#plateClip)"><rect class="plate-shine" x="-120" y="36" width="120" height="44" fill="url(#plateG)"/></g>
-      <!-- base y=380; altura máx. 300 = R$ 74.416,50 -->
-      <g class="pillar-breath" style="animation-delay:3s"><rect class="bar-grow f-pri" style="animation-delay:.7s" x="14" y="80" width="92" height="300"/></g>
-      <g class="pillar-breath" style="animation-delay:3.35s"><rect class="bar-grow f-bar" style="animation-delay:.85s" x="130" y="86.3" width="92" height="293.7"/></g>
-      <g class="pillar-breath" style="animation-delay:3.7s"><rect class="bar-grow f-bar" style="animation-delay:1s" x="246" y="86.7" width="92" height="293.3"/></g>
-      <g class="pillar-breath" style="animation-delay:4.05s"><rect class="bar-grow f-bar" style="animation-delay:1.15s" x="362" y="89.3" width="92" height="290.7"/></g>
-      <g class="pillar-breath" style="animation-delay:4.4s"><rect class="bar-grow f-bar" style="animation-delay:1.3s" x="478" y="92.4" width="92" height="287.6"/></g>
-      <rect x="0" y="379" width="580" height="2" style="fill:var(--mira-line)"/>
-      <g class="fade-svg" style="animation-delay:1.5s" text-anchor="middle">
-        <text class="f-txt" x="60"  y="410" font-size="19" font-weight="800">Gabriela</text>
-        <text class="f-txt" x="176" y="410" font-size="19" font-weight="800">Felipe</text>
-        <text class="f-txt" x="292" y="410" font-size="19" font-weight="800">Carolaine</text>
-        <text class="f-txt" x="408" y="410" font-size="19" font-weight="800">Nayara</text>
-        <text class="f-txt" x="524" y="410" font-size="19" font-weight="800">Ana Paula</text>
-        <text class="f-soft" x="60"  y="436" font-size="17">74,4 mil</text>
-        <text class="f-soft" x="176" y="436" font-size="17">72,9 mil</text>
-        <text class="f-soft" x="292" y="436" font-size="17">72,8 mil</text>
-        <text class="f-soft" x="408" y="436" font-size="17">72,1 mil</text>
-        <text class="f-soft" x="524" y="436" font-size="17">71,3 mil</text>
-        <text class="f-pri" x="60" y="463" font-size="16" font-weight="800">✓ Meta 3</text>
-        <text class="f-pri" x="176" y="463" font-size="16" font-weight="800">✓ Meta 3</text>
-        <text class="f-pri" x="292" y="463" font-size="16" font-weight="800">✓ Meta 3</text>
-        <text class="f-pri" x="408" y="463" font-size="16" font-weight="800">✓ Meta 3</text>
-        <text class="f-pri" x="524" y="463" font-size="16" font-weight="800">✓ Meta 3</text>
-      </g>
-    </svg>
-    <div class="ctx-note in tnum" style="animation-delay:1.7s;font-size:20px">Acompanhamento diário e feedback individual:<br><b>todos os 5 vendedores bateram a Meta 3.</b></div>
+    <div class="rank tnum">
+      <div class="rk first"><span class="av">G</span><div class="rk-b"><div class="rk-t"><b>Gabriela</b><span>R$ 74,4 mil</span></div><div class="rk-bar"><i style="--w:100%;transition-delay:0.90s"></i></div></div><span class="ck" style="animation-delay:1.60s">✓ Meta 3</span></div>
+      <div class="rk"><span class="av">F</span><div class="rk-b"><div class="rk-t"><b>Felipe</b><span>R$ 72,9 mil</span></div><div class="rk-bar"><i style="--w:97.9%;transition-delay:1.05s"></i></div></div><span class="ck" style="animation-delay:1.75s">✓ Meta 3</span></div>
+      <div class="rk"><span class="av">C</span><div class="rk-b"><div class="rk-t"><b>Carolaine</b><span>R$ 72,8 mil</span></div><div class="rk-bar"><i style="--w:97.77%;transition-delay:1.20s"></i></div></div><span class="ck" style="animation-delay:1.90s">✓ Meta 3</span></div>
+      <div class="rk"><span class="av">N</span><div class="rk-b"><div class="rk-t"><b>Nayara</b><span>R$ 72,1 mil</span></div><div class="rk-bar"><i style="--w:96.91%;transition-delay:1.35s"></i></div></div><span class="ck" style="animation-delay:2.05s">✓ Meta 3</span></div>
+      <div class="rk"><span class="av">A</span><div class="rk-b"><div class="rk-t"><b>Ana Paula</b><span>R$ 71,3 mil</span></div><div class="rk-bar"><i style="--w:95.86%;transition-delay:1.50s"></i></div></div><span class="ck" style="animation-delay:2.20s">✓ Meta 3</span></div>
+    </div>
+    <div class="ctx-note in" style="animation-delay:1.9s;font-size:20px">Acompanhamento diário e feedback individual:<br><b>todos os 5 vendedores bateram a Meta 3.</b></div>
   </div>
 
   <div class="message in" style="top:922px;animation-delay:2.1s"><div class="bar"></div><p>O crescimento veio de gestão. <span>O que travou foi o seguro, e ele é o</span> <span class="y" style="font-weight:700">foco nº 1 de dezembro.</span></p></div>
@@ -461,9 +461,9 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
   </div>
   <div class="focus in tnum" style="animation-delay:1.2s">
     <div class="focus-l"><span class="focus-tag">Foco nº 1 · Seguro</span><div class="focus-main"><b>1 seguro por dia</b> leva o Pitzi à Meta 3</div><div class="focus-sub">≈ 30 no mês · em novembro foram 14</div></div>
-    <div class="focus-r"><div class="label">Como vou vender</div><div class="tactics"><span>Valor por mês <b>(≈ R$ 28)</b></span><span>UME: <b>seguro no boleto</b></span><span>Cartão: <b>parcelado</b></span><span>Pouco limite: <b>seguro de Tela</b></span></div></div>
+    <div class="focus-r"><div class="label">Como vou vender</div><ul class="tac"><li><b>Em todo atendimento:</b> ofereça pela parcela, “a partir de R$ 28 por mês”</li><li><b>Financiou na UME:</b> coloque o seguro no boleto</li><li><b>Pagou no cartão:</b> parcele o seguro</li><li><b>Pouco limite:</b> ofereça o seguro de Tela</li></ul></div>
   </div>
-  <div class="resp in" style="animation-delay:1.6s">Responsável: <b>gerente da unidade</b></div>
+  <div class="resp in" style="animation-delay:1.6s">Responsável: <b>Gerente Carapicuíba</b></div>
   <div class="source">Piso: nov/26 × 1,026 (dez/25 vs nov/25) · Seguro: Meta 3 R$ 9.936 ÷ ticket R$ 336,63 ≈ 30</div>
 </section>
 
@@ -504,7 +504,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
       'Não executei a reativação da base no WhatsApp nem as provas sociais. Entram em dezembro.']],
     ['Como vou evoluir?',[
       '<b>Foco nº 1 é o seguro:</b> 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-      '<b>Como:</b> falar do valor por mês (≈ R$ 28); na UME, seguro no boleto; no cartão, parcelado; com pouco limite, o seguro de Tela.',
+      '<b>Como:</b> ofereça pela parcela (“a partir de R$ 28 por mês”); financiou na UME, seguro no boleto; pagou no cartão, parcele o seguro; pouco limite, seguro de Tela.',
       '<b>Performance (diária):</b> acessório em toda venda, ticket médio e correção de desvios no mesmo dia.',
       '<b>Equipe (feedback semanal):</b> objetivo individual e boas práticas de fechamento.',
       '<b>Natal (diária):</b> provas sociais, reativação da base no WhatsApp, escala e estoque para o pico.',
