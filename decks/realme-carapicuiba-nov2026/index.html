@@ -97,8 +97,10 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .hero-cur{font-size:64px;font-weight:700;color:var(--mira-primary);margin-right:18px;padding-bottom:20px}
 .odo{display:flex;font-size:150px;font-weight:800;letter-spacing:-.04em;height:1em;line-height:1}
 .odo-col{display:inline-block;height:1em;overflow:hidden}
-.odo-strip{display:block;-webkit-transform:translateY(0);transform:translateY(0)}
+.odo-strip{display:block;-webkit-transform:translateY(0);transform:translateY(0);transition-property:none}
 .odo-strip span{height:1em;display:block}
+.odo-sm{display:inline-flex;height:1.05em;line-height:1.05;vertical-align:top}
+.odo-sm .odo-col,.odo-sm .odo-strip span{height:1.05em}
 .js .is-active .odo-strip{-webkit-transform:translateY(var(--ty));transform:translateY(var(--ty));transition-property:transform,-webkit-transform;transition-timing-function:var(--ease);transition-delay:.35s}
 .pills{margin-top:22px;display:flex;align-items:center}
 .goal-pill{display:inline-block;font-weight:700;font-size:20px;padding:8px 16px;border-radius:30px;border:1px solid var(--mira-line);color:var(--mira-text-soft);white-space:nowrap}
@@ -402,16 +404,16 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 
   <div class="col c1">
     <div class="col-title in" style="animation-delay:.2s"><span class="n n-pri">▲</span><span class="label">O que eu fiz → resultado</span></div>
-    <div class="act in tnum" style="animation-delay:.35s"><div class="act-k">Financeira própria PayMobi</div><div class="act-v up">+333%</div><div class="act-s">de 10 para 42 vendas</div></div>
-    <div class="act in tnum" style="animation-delay:.5s"><div class="act-k">Redes sociais</div><div class="act-v up">+31,5%</div><div class="act-s">no digital · já é 54,8% do faturamento</div></div>
-    <div class="act in tnum" style="animation-delay:.65s"><div class="act-k">Indicações</div><div class="act-v up">+18,3%</div><div class="act-s">em indicações · +5 vendas pelo WhatsApp</div></div>
+    <div class="act in tnum" style="animation-delay:.35s"><div class="act-k">Financeira própria PayMobi</div><div class="act-v up"><span class="odo-sm" data-odo="+333%" data-delay=".6">+333%</span></div><div class="act-s">de 10 para 42 vendas</div></div>
+    <div class="act in tnum" style="animation-delay:.5s"><div class="act-k">Redes sociais</div><div class="act-v up"><span class="odo-sm" data-odo="+31,5%" data-delay=".85">+31,5%</span></div><div class="act-s">no digital · já é 54,8% do faturamento</div></div>
+    <div class="act in tnum" style="animation-delay:.65s"><div class="act-k">Indicações</div><div class="act-v up"><span class="odo-sm" data-odo="+18,3%" data-delay="1.1">+18,3%</span></div><div class="act-s">em indicações · +5 vendas pelo WhatsApp</div></div>
   </div>
 
   <div class="col c2">
     <div class="col-title in" style="animation-delay:.3s"><span class="n n-down">▼</span><span class="label">O que travou</span></div>
     <div class="opp in tnum" style="animation-delay:.5s">
       <div class="act-k">Seguro Pitzi</div>
-      <div class="act-v down">▼ 72,8%</div>
+      <div class="act-v down"><span class="odo-sm" data-odo="▼ 72,8%" data-delay="1.35">▼ 72,8%</span></div>
       <div class="act-s">vs outubro · a regra mudou:</div>
       <ul class="cause">
         <li><span class="was">Antes</span>mensal, sem usar o limite do cartão</li>
@@ -507,6 +509,22 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
       strip.style.transitionDuration=(1.6+idx*0.12)+'s';idx++;
       col.appendChild(strip);odo.appendChild(col);
     }else{var sp=doc.createElement('span');sp.textContent=ch;odo.appendChild(sp);}
+  });
+
+  /* Contadores do slide 2: mesmo rolo do slide 1, mais curto e em cascata */
+  [].forEach.call(doc.querySelectorAll('[data-odo]'),function(el){
+    var t=el.getAttribute('data-odo'), dl=parseFloat(el.getAttribute('data-delay'))||0, n=0;
+    el.textContent='';
+    t.split('').forEach(function(ch){
+      if(/\d/.test(ch)){
+        var col=doc.createElement('span');col.className='odo-col';
+        var strip=doc.createElement('span');strip.className='odo-strip';
+        for(var r=0;r<2;r++)for(var d=0;d<10;d++){var s=doc.createElement('span');s.textContent=d;strip.appendChild(s);}
+        strip.style.setProperty('--ty',(-(10+(+ch))*1.05)+'em');
+        strip.style.transitionDuration=(0.9+n*0.1)+'s';strip.style.transitionDelay=dl+'s';n++;
+        col.appendChild(strip);el.appendChild(col);
+      }else{var sp=doc.createElement('span');sp.textContent=ch===' '?'\u00a0':ch;el.appendChild(sp);}
+    });
   });
 
   /* ---------- Escala do palco ---------- */
