@@ -417,7 +417,7 @@ text(s3, 1494, 178, 310, 56, [[('+10% vs nov/26', {})], [('R$ 12,9 mil por dia',
 
 cards = [
     ('01', '● DIÁRIA', True, 'Performance comercial',
-     ['Acessório e seguro em toda venda', 'Elevar o ticket médio por atendimento', 'Corrigir desvios da meta no mesmo dia'],
+     ['Acompanhar a meta do dia', 'Elevar o ticket com venda completa', 'Corrigir desvios da meta no mesmo dia'],
      ['Faturamento', 'Ticket médio', 'Acessórios por venda']),
     ('02', '◆ FEEDBACK SEMANAL', False, 'Desenvolvimento da equipe',
      ['Objetivo individual para cada vendedor', 'Feedback individual toda semana', 'Simulação de vendas semanal no horário calmo'],

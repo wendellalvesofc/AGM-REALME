@@ -56,7 +56,7 @@
 > Cliente com **pouco limite**: ofereço o seguro de Tela.
 >
 > Além disso, três frentes:
-> **Performance, todo dia:** acessório e seguro em toda venda, ticket médio e correção de desvio no mesmo dia.
+> **Performance, todo dia:** acompanho a meta do dia, uns 12,9 mil, subo o ticket com venda completa, aparelho, acessório e seguro, e corrijo o desvio no mesmo dia.
 > **Equipe, toda semana:** objetivo individual, feedback e **simulação de vendas** no horário de menor movimento, um faz o cliente e o outro pratica a oferta.
 > **Natal, todo dia:** provas sociais, reativar a base pelo WhatsApp, escala planejada para os picos e gestão da ruptura, pedindo os mais vendidos antes de acabar.
 >
