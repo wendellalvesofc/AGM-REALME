@@ -461,7 +461,7 @@ text(s3, 1000, 804, 800, 150, [[('→  ', {'bold': True, 'color': YEL}), (k, {'b
     ('PayJoy e PayMobi: ', 'acessório no boleto, seguro no cartão'),
     ('Cliente com pouco limite: ', 'ofereça o seguro de Tela')]], size=20, color=SOFT, line=1.3)
 text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('Gerente Carapicuíba', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
-source(s3, 'Seguro: ≈ 30 no mês para a Meta 3, pelo ticket médio de novembro')
+source(s3, 'Seguro: ≈ 30 no mês para a Meta 3, pelo valor médio do seguro em novembro')
 notes(s3, ['Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
            'Como: em toda venda, ofereça acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Cliente com pouco limite: seguro de Tela.',
            'Performance (diária): acessório e seguro em toda venda, ticket médio e correção de desvios no mesmo dia.',
