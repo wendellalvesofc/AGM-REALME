@@ -114,6 +114,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
 .odo-sm{display:inline-flex;height:1.05em;line-height:1.05;vertical-align:top}
 .odo-sm .odo-col,.odo-sm .odo-strip span{height:1.05em}
 .js .is-active .odo-strip{-webkit-transform:translateY(var(--ty));transform:translateY(var(--ty));transition-property:transform,-webkit-transform;transition-timing-function:var(--ease);transition-delay:.35s}
+.js .is-active .odo .odo-strip{transition-timing-function:cubic-bezier(.22,1,.36,1)}
 .pills{margin-top:22px;display:flex;align-items:center}
 .goal-pill{display:inline-block;font-weight:700;font-size:20px;padding:8px 16px;border-radius:30px;border:1px solid var(--mira-line);color:var(--mira-text-soft);white-space:nowrap}
 .delta-pill{display:inline-block;margin-right:12px;font-weight:800;font-size:22px;padding:8px 16px;border-radius:30px;background:var(--mira-up-soft);color:var(--mira-up);white-space:nowrap}
@@ -459,7 +460,7 @@ html,body{background:#0a0a0a;background:var(--mira-bg);color:#fff;color:var(--mi
       var strip=doc.createElement('span');strip.className='odo-strip';
       for(var r=0;r<3;r++)for(var d=0;d<10;d++){var s=doc.createElement('span');s.textContent=d;strip.appendChild(s);}
       strip.style.setProperty('--ty',(-(20+(+ch)))+'em');
-      strip.style.transitionDuration=(1.6+idx*0.12)+'s';idx++;
+      strip.style.transitionDuration=(2.2+idx*0.14)+'s';idx++;
       col.appendChild(strip);odo.appendChild(col);
     }else{var sp=doc.createElement('span');sp.textContent=ch;odo.appendChild(sp);}
   });
