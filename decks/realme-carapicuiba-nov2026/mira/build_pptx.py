@@ -333,7 +333,7 @@ def brl(v):
 
 message(s1, 906, [('Crescemos pelo volume. ', {'bold': True}),
                    ('Para dezembro, as alavancas são ', {'color': SOFT}), ('ticket médio e seguro.', {'bold': True, 'color': YEL})])
-source(s1, 'Fonte: PDV Nalu, 01–30/11/2026 · Carta Meta Gerente, Novembro/2026')
+source(s1, 'Fonte: PDV Nalu, 01–30/11/2026 · Carta Meta Gerente, novembro/2026')
 notes(s1, ['Novembro fechou em R$ 363,5 mil: +13,9% sobre outubro e +18,9% sobre novembro do ano passado.',
            'Ficamos em 88,7% da meta desafio de R$ 410 mil: o recorde não veio, mas o salto sobre 2025 foi real.',
            'Superamos a Meta 3 em Aparelhos (113,5%) e Acessórios (111,7%): 2 das 3 categorias.',
@@ -423,7 +423,7 @@ cards = [
      ['Objetivo individual para cada vendedor', 'Feedback individual toda semana', 'Simulação de vendas semanal no horário calmo'],
      ['Atingimento individual', 'Produtividade', 'Venda agregada']),
     ('03', '● DIÁRIA', True, 'Operação de Natal',
-     ['Provas sociais nas redes', 'Reativar a base de clientes pelo WhatsApp', 'Escala planejada para os picos', 'Gerenciar a ruptura antes de acabar'],
+     ['Provas sociais nas redes', 'Reativar a base de clientes pelo WhatsApp', 'Escala planejada para os picos', 'Antecipar a ruptura dos mais vendidos'],
      ['Faturamento diário', 'Clientes reativados', 'Ruptura de estoque']),
 ]
 CW, CG, CY, CH = (1720 - 60) / 3, 30, 282, 430
@@ -456,14 +456,14 @@ text(s3, 140, 880, 800, 28, '≈ 30 no mês · em novembro foram 14', size=19, c
 box(s3, 960, 770, 1, 160, fill=RGBColor(0x8A, 0x70, 0x12))
 text(s3, 1000, 776, 780, 20, 'COMO VOU VENDER', size=14, bold=True, color=YEL, spacing=.2)
 text(s3, 1000, 804, 800, 150, [[('→  ', {'bold': True, 'color': YEL}), (k, {'bold': True, 'color': WHITE}), (t, {})] for k, t in [
-    ('Em toda venda: ', 'ofereça acessório e seguro'),
+    ('Em toda venda: ', 'oferecer acessório e seguro'),
     ('UME: ', 'seguro no boleto, acessório no cartão ou PIX'),
     ('PayJoy e PayMobi: ', 'acessório no boleto, seguro no cartão'),
-    ('Cliente com pouco limite: ', 'ofereça o seguro de Tela')]], size=20, color=SOFT, line=1.3)
+    ('Cliente com pouco limite: ', 'oferecer o seguro de Tela')]], size=20, color=SOFT, line=1.3)
 text(s3, 100, 1016, 1200, 28, [('Responsável: ', {}), ('Gerente Carapicuíba', {'bold': True, 'color': WHITE})], size=18, color=SOFT)
 source(s3, 'Seguro: ≈ 30 no mês para a Meta 3, pelo valor médio do seguro em novembro')
 notes(s3, ['Foco nº 1 é o seguro: 1 por dia leva o Pitzi à Meta 3 (≈ 30 no mês; em novembro foram 14).',
-           'Como: em toda venda, ofereça acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Cliente com pouco limite: seguro de Tela.',
+           'Como: em toda venda, oferecer acessório e seguro. UME: seguro no boleto e acessório no cartão ou PIX. PayJoy e PayMobi: acessório no boleto e seguro no cartão. Cliente com pouco limite: seguro de Tela.',
            'Performance (diária): acessório e seguro em toda venda, ticket médio e correção de desvios no mesmo dia.',
            'Equipe (feedback semanal): objetivo individual e simulação de vendas uma vez por semana, no horário de menor movimento: um faz o cliente, o outro pratica a oferta de acessório e seguro.',
            'Natal (diária): provas sociais, reativação da base no WhatsApp, escala planejada para os picos (sexta à noite e sábado) e gestão da ruptura: pedir os mais vendidos antes de acabar.',
