@@ -371,7 +371,7 @@ text(s2, 660, 386, 520, 72, '▼ 72,8%', size=60, bold=True, color=DOWN, spacing
 text(s2, 660, 460, 520, 26, 'vs outubro · a regra mudou:', size=18, color=SOFT)
 for i, (tag, col, t) in enumerate([('ANTES', SOFTER, 'mensal, sem usar o limite do cartão'),
                                    ('AGORA', DOWN, 'anual, consome o limite do cartão'),
-                                   ('SÓ UME', DOWN, 'financia junto, e o acessório sai do boleto')]):
+                                   ('SÓ UME', DOWN, 'financia o seguro + combo de acessório à parte')]):
     yy = 498 + i * 33
     text(s2, 660, yy + 3, 86, 22, tag, size=13, bold=True, color=col, spacing=.12)
     text(s2, 746, yy, 434, 26, t, size=18, color=SOFT)

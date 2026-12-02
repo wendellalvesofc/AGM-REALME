@@ -38,7 +38,7 @@
 > **Indicações**: cresceram 18%, e o WhatsApp trouxe mais 5 vendas por indicação.
 > **Equipe**: com acompanhamento diário e feedback individual, **os 5 vendedores bateram a Meta 3**.
 >
-> O que travou foi o **seguro**, que caiu 72,8%. A regra mudou: antes o cliente pagava por mês, sem usar o limite do cartão. Agora é anual e consome o limite. E só a UME financia o seguro junto, mas aí o acessório não entra no mesmo boleto.
+> O que travou foi o **seguro**, que caiu 72,8%. A regra mudou: antes o cliente pagava por mês, sem usar o limite do cartão. Agora é anual e consome o limite. E só a UME financia o seguro; nela eu ofereço o combo de acessório no PIX ou no cartão, os dois andam juntos.
 >
 > E sendo transparente: **duas ações eu não executei**, a reativação da base pelo WhatsApp e as provas sociais. As duas entram no plano de dezembro."
 
