@@ -15,7 +15,7 @@
 >
 > Batemos a **Meta 3 em aparelhos e em acessórios**. O ponto fraco foi o **seguro**, que ficou em 47%.
 >
-> A meta desafio era 410 mil e chegamos a 88,7%. O recorde não veio, mas o salto sobre o ano passado foi real.
+> A meta desafio era 410 mil e chegamos a 88,7%. Não bati o desafio, mas o salto sobre o ano passado foi real.
 >
 > Crescemos pelo **volume**: 247 vendas, 43% a mais. Só que cada venda saiu menor, o ticket caiu 20%. Por isso, para dezembro, as alavancas são **ticket médio e seguro**."
 
