@@ -101,6 +101,11 @@
 **"Por que as devoluções subiram em novembro?"**
 > "Foram trocas de aparelho por defeito e lançamentos errados no PDV. Tudo foi relançado, então não é venda perdida."
 
+**"Por que não vendeu seguro nos primeiros dias de dezembro?"**
+> "Nos primeiros dias, três em cada quatro vendas foram em PayJoy e PayMobi, com entrada em PIX ou débito, sem cartão de crédito para passar o seguro. Mas também tivemos vendas na UME e no cartão em que o seguro cabia e não saiu, e isso é execução. Já alinhei com a equipe: seguro oferecido em 100% das vendas, e na UME ele vai no boleto. Confiro no fechamento de cada dia."
+
+*Base (1 e 2/12): 19 vendas de aparelho, 14 em PayJoy/PayMobi. O seguro cabia em 4: 3 na UME e 1 no crédito 12x. A venda em dinheiro foi para uma empresa que já é seguradora, então não conta como oportunidade perdida. Em novembro, o seguro saiu em só 2% das vendas PayJoy/PayMobi, contra 19% no cartão/PIX e 9% na UME.*
+
 **"E se o seguro não bater 1 por dia?"**
 > "O que eu controlo e garanto é a oferta em toda venda e o acompanhamento diário. Se o ritmo cair, eu corrijo na mesma semana: 2 seguros nos dias de pico, sexta e sábado, para recuperar."
 
