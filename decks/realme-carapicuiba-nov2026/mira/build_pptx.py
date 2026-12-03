@@ -331,8 +331,14 @@ def brl(v):
     return 'R$ ' + s
 
 
+# por que o ticket caiu (ação Black do fone a R$ 1)
+box(s1, 100, 786, 980, 98, fill=CARD if 'CARD' in globals() else RGBColor(0x15, 0x15, 0x15), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.12, name='Por que o ticket caiu')
+box(s1, 100, 786, 4, 98, fill=YEL)
+text(s1, 126, 798, 900, 20, 'POR QUE O TICKET CAIU', size=13, bold=True, color=YEL, spacing=.2)
+text(s1, 126, 822, 930, 56, [('47 vendas do fone a R$ 1', {'bold': True, 'color': WHITE}), (' (ação Black para quem comprou na pré-Black) entram na conta. Sem elas, o ticket é ', {}), ('R$ 1.842,87', {'bold': True, 'color': YEL}), (', praticamente igual a outubro.', {})], size=19, color=SOFT, line=1.1)
+
 message(s1, 906, [('Crescemos pelo volume. ', {'bold': True}),
-                   ('Para dezembro, as alavancas são ', {'color': SOFT}), ('ticket médio e seguro.', {'bold': True, 'color': YEL})])
+                   ('Para dezembro, as alavancas são ', {'color': SOFT}), ('ticket médio e acessórios.', {'bold': True, 'color': YEL})])
 source(s1, 'Fonte: PDV Nalu, 01–30/11/2026 · Carta Meta Gerente, novembro/2026')
 notes(s1, ['Novembro fechou em R$ 363,5 mil: +13,9% sobre outubro e +18,9% sobre novembro do ano passado.',
            'Ficamos em 88,7% da meta desafio de R$ 410 mil: o recorde não veio, mas o salto sobre 2025 foi real.',
@@ -397,8 +403,8 @@ hline(s2, 1240, base_y, 580, LINE, 2)
 text(s2, 1240, 816, 580, 56, [[('Acompanhamento diário e feedback individual:', {})], [('todos os 5 vendedores bateram a Meta 3.', {'bold': True, 'color': WHITE})]], size=20, color=SOFT, line=1.1)
 
 message(s2, 922, [('O crescimento veio de gestão. ', {'bold': True}),
-                  ('O que travou foi o seguro, e ele é o ', {'color': SOFT}),
-                  ('foco nº 1 de dezembro.', {'bold': True, 'color': YEL})])
+                  ('O que travou foi o seguro, e ele ', {'color': SOFT}),
+                  ('tem plano próprio para dezembro.', {'bold': True, 'color': YEL})])
 source(s2, 'Fonte: PDV Nalu, comparativos vs 01–30/10/2026 · Meta 3 dos vendedores: informada pelo gerente')
 notes(s2, ['O crescimento veio de gestão: PayMobi, nossa financeira própria, foi de 10 para 42 vendas (+333%).',
            'Redes sociais: o digital cresceu 31,5% e já é 54,8% do faturamento. Indicações: +18,3%.',
@@ -449,8 +455,8 @@ for ci, (num, freq, filled, name, acts, kpis) in enumerate(cards):
         cx_ += w_ + 8
 
 # faixa do foco nº 1: seguro
-box(s3, 100, 740, 1720, 220, fill=RGBColor(0x26, 0x20, 0x08), line=RGBColor(0x8A, 0x70, 0x12), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08, lw=1, name='Foco nº 1 · Seguro')
-pill(s3, 140, 772, 'FOCO Nº 1 · SEGURO', size=15)
+box(s3, 100, 740, 1720, 220, fill=RGBColor(0x26, 0x20, 0x08), line=RGBColor(0x8A, 0x70, 0x12), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08, lw=1, name='Meta 3 · Seguro')
+pill(s3, 140, 772, 'META 3 · SEGURO', size=15)
 text(s3, 140, 812, 800, 64, [('1 seguro por dia', {'bold': True, 'color': YEL}), (' leva o Pitzi à Meta 3', {'bold': True})], size=44, spacing=-.02, anchor='m')
 text(s3, 140, 880, 800, 28, '≈ 30 no mês · em novembro foram 14', size=19, color=SOFT)
 box(s3, 960, 770, 1, 160, fill=RGBColor(0x8A, 0x70, 0x12))

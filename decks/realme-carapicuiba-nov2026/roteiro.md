@@ -18,12 +18,17 @@
 >
 > A meta desafio era 410 mil e chegamos a 88,7%. Não bati o desafio, mas o salto sobre o ano passado foi real.
 >
-> Crescemos pelo **volume**: 247 vendas, 43% a mais. Só que cada venda saiu menor: o ticket caiu uns 20%. Por isso, para dezembro, as alavancas são **ticket médio e seguro**."
+> Crescemos pelo **volume**: vendemos 22% mais aparelhos que em outubro.
+>
+> O ticket oficial caiu 20%, e eu fui entender o porquê: na Black fizemos a ação do **fone a 1 real** para quem comprou na pré-Black. Foram 47 vendas que entram na conta e quase não somam faturamento. Sem elas, o ticket é **R$ 1.842**, praticamente igual a outubro. O aparelho médio ficou em uns R$ 1.830.
+>
+> Por isso, para dezembro, as alavancas são **ticket médio e acessórios**."
 
 **Números para ter na cabeça:**
 - Faturamento: R$ 363.480,75 (+13,9% vs out · +18,9% vs nov/25)
 - Aparelhos 113,5% · Acessórios 111,7% · Pitzi 47,4% da Meta 3
 - Vendas 247 (+43,6%) · Ticket R$ 1.471,58 (−20,7%)
+- Ação do fone a R$ 1: 47 vendas · ticket sem elas R$ 1.842,87 · aparelhos +22%
 - Margem 46,8% (−1,5 p.p.) · Lucro bruto R$ 169,9 mil (+10,3%)
 
 ---
@@ -46,9 +51,9 @@
 >
 > Na **equipe**, com acompanhamento diário e feedback individual, **os 5 vendedores bateram a Meta 3**.
 >
-> Resumindo: o crescimento veio de gestão. O que travou foi o seguro, e ele é o meu **foco número 1 de dezembro**."
+> Resumindo: o crescimento veio de gestão. O que travou foi o seguro, e ele tem **plano próprio para dezembro**."
 
-*A última frase já leva para o slide 3.*
+*A última frase já leva para o slide 3, que começa pela meta e termina no plano do seguro.*
 
 **Números para ter na cabeça:**
 - PayMobi +333% (10 → 42 vendas) · Redes sociais +31,5% · Indicações +18,3%
@@ -60,19 +65,18 @@
 
 **Fale assim:**
 
-> "Meu **foco número 1 é o seguro**. Um seguro por dia leva o Pitzi à Meta 3. São uns 30 no mês, e em novembro foram 14.
+> "A **meta desafio de dezembro é 400 mil**: 10% acima de novembro, uns 12,9 mil por dia. Quem faz esse número são **aparelhos e acessórios**.
 >
-> **Como vou vender:** em toda venda, oferecer acessório e seguro, encaixando cada um onde o pagamento permite.
-> Na **UME**, o seguro vai no boleto e o acessório no cartão ou PIX.
-> Na **PayJoy e na PayMobi**, o acessório vai no boleto e o seguro no cartão.
-> Cliente com **pouco limite**: o seguro de Tela.
->
-> Além disso, três frentes:
-> **Performance, todo dia:** acompanho a meta do dia, subo o ticket com venda completa, aparelho, acessório e seguro, e corrijo o desvio no mesmo dia.
+> Para isso, três frentes:
+> **Performance, todo dia:** acompanho a meta do dia, subo o ticket com acessório em toda venda e corrijo o desvio no mesmo dia.
 > **Equipe, toda semana:** objetivo individual, feedback e **simulação de vendas** no horário de menor movimento: um faz o cliente e o outro pratica a oferta.
 > **Natal, todo dia:** provas sociais, reativar a base pelo WhatsApp, escala planejada para os picos e antecipar a ruptura: acompanho o estoque dos mais vendidos e aviso antes de acabar.
 >
-> Tudo isso para bater a **meta desafio de dezembro: 400 mil**, 10% acima de novembro, uns 12,9 mil por dia.
+> E o **seguro** tem plano próprio: o seguro não entra nos 400 mil, mas tem a meta dele. Um seguro por dia leva o Pitzi à Meta 3. São uns 30 no mês, e em novembro foram 14.
+> **Em toda venda**, oferecer acessório e seguro, encaixando cada um onde o pagamento permite.
+> Na **UME**, o seguro vai no boleto e o acessório no cartão ou PIX.
+> Na **PayJoy e na PayMobi**, o acessório vai no boleto e o seguro no cartão.
+> Cliente com **pouco limite**: o seguro de Tela.
 >
 > Obrigado."
 
@@ -88,7 +92,13 @@
 > "A regra mudou. O seguro deixou de ser mensal: agora é anual e consome o limite do cartão. E só a UME financia junto. Por isso montei a oferta por forma de pagamento: em cada venda, seguro e acessório entram onde o pagamento permite."
 
 **"Por que o ticket caiu?"**
-> "Vendemos muito mais, 43% a mais, mas cada venda saiu menor, principalmente com menos seguro junto. Por isso o plano é vender completo: aparelho, acessório e seguro."
+> "Por causa da ação da Black: o fone a 1 real para quem comprou na pré-Black. Foram 47 vendas que contam no número de vendas e quase não somam faturamento. Sem elas, o ticket é R$ 1.842, praticamente igual a outubro, e o aparelho médio ficou em uns R$ 1.830. A troca do C71 de 256 GB pelo de 128 GB pesou só 2%."
+
+**"Então as 247 vendas também estão infladas?"**
+> "Estão. O crescimento real foi de aparelhos: 22% a mais que em outubro."
+
+**"O seguro entra nos 363 mil?"**
+> "Não. O seguro entra como serviço, separado. Os 363 mil são aparelhos e acessórios, e o seguro tem a meta própria do Pitzi."
 
 **"E a margem, que caiu?"**
 > "Caiu pouco, 1,5 ponto. E o lucro bruto em reais cresceu 10,3%, porque vendemos muito mais."
