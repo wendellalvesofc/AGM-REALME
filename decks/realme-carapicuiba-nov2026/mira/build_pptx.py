@@ -335,7 +335,7 @@ def brl(v):
 box(s1, 100, 786, 980, 98, fill=CARD if 'CARD' in globals() else RGBColor(0x15, 0x15, 0x15), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.12, name='Por que o ticket caiu')
 box(s1, 100, 786, 4, 98, fill=YEL)
 text(s1, 126, 798, 900, 20, 'POR QUE O TICKET CAIU', size=13, bold=True, color=YEL, spacing=.2)
-text(s1, 126, 822, 930, 56, [('47 vendas do fone a R$ 1', {'bold': True, 'color': WHITE}), (' (ação Black para quem comprou na pré-Black) entram na conta. Sem elas, o ticket é ', {}), ('R$ 1.842,87', {'bold': True, 'color': YEL}), (', praticamente igual a outubro.', {})], size=19, color=SOFT, line=1.1)
+text(s1, 126, 822, 930, 56, [('47 vendas do fone a R$ 1', {'bold': True, 'color': WHITE}), (' (ação Black para quem comprou na pré-Black) entram na conta. Sem elas, o ticket é ', {}), ('R$ 1.842,87', {'bold': True, 'color': YEL}), (': só ', {}), ('0,7% abaixo', {'bold': True, 'color': WHITE}), (' de outubro.', {})], size=19, color=SOFT, line=1.1)
 
 message(s1, 906, [('Crescemos pelo volume. ', {'bold': True}),
                    ('Para dezembro, as alavancas são ', {'color': SOFT}), ('ticket médio e acessórios.', {'bold': True, 'color': YEL})])

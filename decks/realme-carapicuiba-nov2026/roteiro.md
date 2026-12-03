@@ -20,7 +20,7 @@
 >
 > Crescemos pelo **volume**: vendemos 22% mais aparelhos que em outubro.
 >
-> O ticket oficial caiu 20%, e eu fui entender o porquê: na Black fizemos a ação do **fone a 1 real** para quem comprou na pré-Black. Foram 47 vendas que entram na conta e quase não somam faturamento. Sem elas, o ticket é **R$ 1.842**, praticamente igual a outubro. O aparelho médio ficou em uns R$ 1.830.
+> O ticket oficial caiu 20%, e eu fui entender o porquê: na Black fizemos a ação do **fone a 1 real** para quem comprou na pré-Black. Foram 47 vendas que entram na conta e quase não somam faturamento. Sem elas, o ticket é **R$ 1.842**: só **0,7% abaixo** de outubro. O aparelho médio ficou em uns R$ 1.830.
 >
 > Por isso, para dezembro, as alavancas são **ticket médio e acessórios**."
 
@@ -28,7 +28,7 @@
 - Faturamento: R$ 363.480,75 (+13,9% vs out · +18,9% vs nov/25)
 - Aparelhos 113,5% · Acessórios 111,7% · Pitzi 47,4% da Meta 3
 - Vendas 247 (+43,6%) · Ticket R$ 1.471,58 (−20,7%)
-- Ação do fone a R$ 1: 47 vendas · ticket sem elas R$ 1.842,87 · aparelhos +22%
+- Ação do fone a R$ 1: 47 vendas · ticket sem elas R$ 1.842,87 (−0,7% vs out.) · aparelhos +22%
 - Margem 46,8% (−1,5 p.p.) · Lucro bruto R$ 169,9 mil (+10,3%)
 
 ---
@@ -92,10 +92,13 @@
 > "A regra mudou. O seguro deixou de ser mensal: agora é anual e consome o limite do cartão. E só a UME financia junto. Por isso montei a oferta por forma de pagamento: em cada venda, seguro e acessório entram onde o pagamento permite."
 
 **"Por que o ticket caiu?"**
-> "Por causa da ação da Black: o fone a 1 real para quem comprou na pré-Black. Foram 47 vendas que contam no número de vendas e quase não somam faturamento. Sem elas, o ticket é R$ 1.842, praticamente igual a outubro, e o aparelho médio ficou em uns R$ 1.830. A troca do C71 de 256 GB pelo de 128 GB pesou só 2%."
+> "Por causa da ação da Black: o fone a 1 real para quem comprou na pré-Black. Foram 47 vendas que contam no número de vendas e quase não somam faturamento. Sem elas, o ticket é R$ 1.842, só 0,7% abaixo de outubro, e o aparelho médio ficou em uns R$ 1.830. A troca do C71 de 256 GB pelo de 128 GB pesou só 2%."
 
 **"Então as 247 vendas também estão infladas?"**
 > "Estão. O crescimento real foi de aparelhos: 22% a mais que em outubro."
+
+**"Por que as devoluções subiram em novembro?"**
+> "Foram trocas de aparelho por defeito e lançamentos errados no PDV. Tudo foi relançado, então não é venda perdida."
 
 **"O seguro entra nos 363 mil?"**
 > "Não. O seguro entra como serviço, separado. Os 363 mil são aparelhos e acessórios, e o seguro tem a meta própria do Pitzi."
