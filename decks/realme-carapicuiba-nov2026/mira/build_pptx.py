@@ -419,7 +419,7 @@ box(s3, 1220, 128, 600, 118, line=YEL, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius
     dash=MSO_LINE_DASH_STYLE.DASH, lw=1.5, name='Objetivo dezembro')
 text(s3, 1248, 150, 560, 24, 'META DESAFIO DE DEZEMBRO', size=16, bold=True, color=YEL, spacing=.2)
 text(s3, 1248, 178, 230, 56, 'R$ 400 mil', size=40, bold=True, anchor='m', name='Meta dezembro')
-text(s3, 1494, 178, 310, 56, [[('+10% vs nov/26', {})], [('R$ 12,9 mil por dia', {})]], size=17, bold=True, color=SOFT, anchor='m', line=1.05)
+text(s3, 1494, 178, 310, 56, [[('+10% vs nov/26', {})], [('R$ 13,3 mil por dia aberto', {})]], size=17, bold=True, color=SOFT, anchor='m', line=1.05)
 
 cards = [
     ('01', '● DIÁRIA', True, 'Performance comercial',
@@ -458,7 +458,7 @@ for ci, (num, freq, filled, name, acts, kpis) in enumerate(cards):
 box(s3, 100, 740, 1720, 220, fill=RGBColor(0x26, 0x20, 0x08), line=RGBColor(0x8A, 0x70, 0x12), shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.08, lw=1, name='Meta 3 · Seguro')
 pill(s3, 140, 772, 'META 3 · SEGURO', size=15)
 text(s3, 140, 812, 800, 64, [('1 seguro por dia', {'bold': True, 'color': YEL}), (' leva o Pitzi à Meta 3', {'bold': True})], size=44, spacing=-.02, anchor='m')
-text(s3, 140, 880, 800, 28, '≈ 30 no mês · em novembro foram 14', size=19, color=SOFT)
+text(s3, 140, 880, 800, 28, '≈ 30 no mês · seguro oferecido em 100% das vendas · acompanhamento diário', size=19, color=SOFT)
 box(s3, 960, 770, 1, 160, fill=RGBColor(0x8A, 0x70, 0x12))
 text(s3, 1000, 776, 780, 20, 'COMO VOU VENDER', size=14, bold=True, color=YEL, spacing=.2)
 text(s3, 1000, 804, 800, 150, [[('→  ', {'bold': True, 'color': YEL}), (k, {'bold': True, 'color': WHITE}), (t, {})] for k, t in [

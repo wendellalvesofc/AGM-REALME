@@ -65,14 +65,14 @@
 
 **Fale assim:**
 
-> "A **meta desafio de dezembro é 400 mil**: 10% acima de novembro, uns 12,9 mil por dia. Quem faz esse número são **aparelhos e acessórios**.
+> "A **meta desafio de dezembro é 400 mil**: 10% acima de novembro, uns 13,3 mil por dia de loja aberta, já que no Natal a loja fecha. Quem faz esse número são **aparelhos e acessórios**.
 >
 > Para isso, três frentes:
 > **Performance, todo dia:** acompanho a meta do dia, subo o ticket com acessório em toda venda e corrijo o desvio no mesmo dia.
 > **Equipe, toda semana:** objetivo individual, feedback e **simulação de vendas** no horário de menor movimento: um faz o cliente e o outro pratica a oferta.
 > **Natal, todo dia:** provas sociais, reativar a base pelo WhatsApp, escala planejada para os picos e antecipar a ruptura: acompanho o estoque dos mais vendidos e aviso antes de acabar.
 >
-> E o **seguro** tem plano próprio: o seguro não entra nos 400 mil, mas tem a meta dele. Um seguro por dia leva o Pitzi à Meta 3. São uns 30 no mês, e em novembro foram 14.
+> E o **seguro** tem plano próprio: ele não entra nos 400 mil, mas tem a meta dele. A régua da Meta 3 é **um seguro por dia**, uns 30 no mês. O que eu garanto é o **seguro oferecido em toda venda** e o **acompanhamento diário**; se o ritmo cair, eu corrijo na mesma semana, puxando 2 seguros nos dias de pico.
 > **Em toda venda**, oferecer acessório e seguro, encaixando cada um onde o pagamento permite.
 > Na **UME**, o seguro vai no boleto e o acessório no cartão ou PIX.
 > Na **PayJoy e na PayMobi**, o acessório vai no boleto e o seguro no cartão.
@@ -81,8 +81,9 @@
 > Obrigado."
 
 **Números para ter na cabeça:**
-- Meta de dezembro R$ 400 mil · +10% vs nov/26 · R$ 12,9 mil por dia
-- Seguro: 1 por dia · ≈ 30 no mês · em novembro foram 14
+- Meta de dezembro R$ 400 mil · +10% vs nov/26 · R$ 13,3 mil por dia aberto (30 dias, a loja fecha no dia 25)
+- Os R$ 13,3 mil são a **média** por dia aberto: a régua sobe nos dias de horário estendido e nos domingos estendidos, e desce em 24 e 31/12, que têm horário reduzido
+- Seguro: 1 por dia · ≈ 30 no mês · em novembro foram 14 · oferta em 100% das vendas
 
 ---
 
@@ -99,6 +100,9 @@
 
 **"Por que as devoluções subiram em novembro?"**
 > "Foram trocas de aparelho por defeito e lançamentos errados no PDV. Tudo foi relançado, então não é venda perdida."
+
+**"E se o seguro não bater 1 por dia?"**
+> "O que eu controlo e garanto é a oferta em toda venda e o acompanhamento diário. Se o ritmo cair, eu corrijo na mesma semana: 2 seguros nos dias de pico, sexta e sábado, para recuperar."
 
 **"O seguro entra nos 363 mil?"**
 > "Não. O seguro entra como serviço, separado. Os 363 mil são aparelhos e acessórios, e o seguro tem a meta própria do Pitzi."
@@ -118,8 +122,11 @@
 **"Qual é o pico da loja?"**
 > "Pelo meu acompanhamento, sexta à noite e sábado, das 11h às 21h."
 
+**"Como fica a meta diária com o horário de fim de ano?"**
+> "Os 13,3 mil são a média por dia aberto. Nos dias com 1 hora a mais e nos domingos estendidos a régua é maior; na véspera de Natal e de Ano-Novo, com horário reduzido, é menor. Acompanho o acumulado do mês todo dia."
+
 **"Por que 400 e não 410 mil?"**
-> "É uma meta desafio que a equipe enxerga como possível: uns 800 reais a mais por dia do que fizemos em novembro. E em 2025 dezembro vendeu mais que novembro, então dezembro não costuma cair."
+> "É uma meta desafio que a equipe enxerga como possível: uns 1.200 reais a mais por dia aberto do que fizemos em novembro. E em 2025 dezembro vendeu mais que novembro, então dezembro não costuma cair."
 
 **"Os 18,3% de indicações são só da Black Friday?"**
 > "Não, é o mês inteiro contra outubro."
