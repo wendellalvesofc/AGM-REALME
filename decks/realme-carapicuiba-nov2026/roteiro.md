@@ -39,7 +39,7 @@
 
 **Fale assim:**
 
-> "O resultado veio de **ações de gestão**.
+> "O resultado veio do **time**, com **gestão de perto**.
 >
 > **PayMobi**, nossa financeira própria: saímos de 10 para 42 vendas.
 > **Redes sociais**: o digital cresceu 31% e já é mais da metade do faturamento.
@@ -51,7 +51,7 @@
 >
 > Na **equipe**, com acompanhamento diário e feedback individual, **os 5 vendedores bateram a Meta 3**.
 >
-> Resumindo: o crescimento veio de gestão. O que travou foi o seguro, e ele tem **plano próprio para dezembro**."
+> Resumindo: o crescimento veio do time, com gestão de perto. O que travou foi o seguro, e ele tem **plano próprio para dezembro**."
 
 *A última frase já leva para o slide 3, que começa pela meta e termina no plano do seguro.*
 

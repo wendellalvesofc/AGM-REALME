@@ -402,7 +402,7 @@ for i, (nm, v) in enumerate(team):
 hline(s2, 1240, base_y, 580, LINE, 2)
 text(s2, 1240, 816, 580, 56, [[('Acompanhamento diário e feedback individual:', {})], [('todos os 5 vendedores bateram a Meta 3.', {'bold': True, 'color': WHITE})]], size=20, color=SOFT, line=1.1)
 
-message(s2, 922, [('O crescimento veio de gestão. ', {'bold': True}),
+message(s2, 922, [('O crescimento veio do time, com gestão de perto. ', {'bold': True}),
                   ('O que travou foi o seguro, e ele ', {'color': SOFT}),
                   ('tem plano próprio para dezembro.', {'bold': True, 'color': YEL})])
 source(s2, 'Fonte: PDV Nalu, comparativos vs 01–30/10/2026 · Meta 3 dos vendedores: informada pelo gerente')
